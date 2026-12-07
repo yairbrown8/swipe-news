@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<meta name="theme-color" content="#0e0f13">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Swipe News">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -13,8 +13,8 @@
 <title>Swipe News</title>
 <style>
   :root {
-    --bg: #0e0f13; --panel: #181a21; --line: #2a2d37; --text: #f3f4f6; --muted: #a3a8b5;
-    --accent: #ffb547; --save: #2ecc71; --skip: #ff5a5f;
+    --bg: #f4f5f7; --panel: #ffffff; --line: #e3e5ea; --text: #15171c; --muted: #6b7180;
+    --accent: #e8900c; --accent-soft: #fff4e2; --save: #1fa85a; --skip: #e5484d;
     --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px);
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -34,33 +34,40 @@
 
   /* card stack */
   #deck { position: absolute; inset: 4px 12px 84px 12px; }
-  .card { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; background: #222 center/cover no-repeat;
-    box-shadow: 0 10px 30px rgba(0,0,0,.45); touch-action: none; user-select: none; will-change: transform;
-    transition: transform .3s ease; }
+  .card { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; background: var(--panel);
+    box-shadow: 0 8px 28px rgba(20,25,40,.14); border: 1px solid var(--line); touch-action: none; user-select: none;
+    will-change: transform; transition: transform .3s ease; display: flex; flex-direction: column; }
   .card.dragging { transition: none; }
-  .card::after { content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,.55) 48%, rgba(0,0,0,.93) 75%, #000 100%); }
-  .card.noimg { background: linear-gradient(150deg, #2b3245, #12141b); }
-  .card .top { position: absolute; top: 14px; inset-inline: 14px; display: flex; gap: 6px; z-index: 2; flex-wrap: wrap; }
+  .card .img { position: relative; flex: 0 0 33%; background: #cfd5e2 center/cover no-repeat; }
+  .card.noimg .img { background: linear-gradient(150deg, #3b4560, #1d2230); }
+  .card .img::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,.35) 55%, rgba(0,0,0,.85) 100%); }
+  .card .top { position: absolute; top: 12px; inset-inline: 12px; display: flex; gap: 6px; z-index: 2; flex-wrap: wrap; }
   .chip { background: rgba(0,0,0,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-    padding: 5px 10px; border-radius: 999px; font-size: 12px; color: #fff; }
-  .chip.src { background: var(--accent); color: #1b1300; font-weight: 700; }
-  .card .body { position: absolute; bottom: 0; inset-inline: 0; padding: 18px 18px 20px; z-index: 2; }
-  .card h2 { font-size: 23px; line-height: 1.25; margin: 0 0 8px; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
-  .card .sub { font-size: 14.5px; line-height: 1.45; color: #dfe2ea; margin: 0 0 12px;
+    padding: 4px 10px; border-radius: 999px; font-size: 12px; color: #fff; }
+  .chip.src { background: var(--accent); color: #fff; font-weight: 700; }
+  .card h2 { position: absolute; bottom: 0; inset-inline: 0; z-index: 2; margin: 0; padding: 0 16px 12px;
+    font-size: 21px; line-height: 1.28; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.5);
     display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .essence { background: rgba(255,181,71,.14); border-inline-start: 3px solid var(--accent); border-radius: 10px;
-    padding: 9px 11px; font-size: 14.5px; line-height: 1.45; }
+  .card .body { flex: 1; min-height: 0; padding: 14px 16px 10px; display: flex; flex-direction: column; gap: 10px; }
+  .card .sub { font-size: 15px; line-height: 1.45; color: #3a3f4b; font-weight: 600; margin: 0;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; flex: none; }
+  .card .sum { flex: 1; min-height: 0; overflow: hidden; font-size: 14.5px; line-height: 1.55; color: #2b2f38;
+    -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent); mask-image: linear-gradient(180deg, #000 80%, transparent); }
+  .card .sum .essence { margin-bottom: 8px; }
+  .card .sum p { margin: 0; }
+  .essence { background: var(--accent-soft); border-inline-start: 3px solid var(--accent); border-radius: 10px;
+    padding: 8px 11px; font-size: 14.5px; line-height: 1.45; color: var(--text); }
   .essence b { color: var(--accent); font-size: 12px; display: block; margin-bottom: 2px; }
-  .more { margin-top: 10px; font-size: 13px; color: var(--muted); text-align: center; }
-  .stamp { position: absolute; top: 40px; z-index: 3; font-size: 30px; font-weight: 800; padding: 4px 14px;
+  .more { font-size: 12.5px; color: var(--muted); text-align: center; flex: none; }
+  .stamp { position: absolute; top: 40px; z-index: 3; background: rgba(255,255,255,.9); font-size: 30px; font-weight: 800; padding: 4px 14px;
     border: 4px solid; border-radius: 12px; opacity: 0; transform: rotate(-12deg); }
   .stamp.save { inset-inline-end: 22px; color: var(--save); border-color: var(--save); transform: rotate(12deg); }
   .stamp.skip { inset-inline-start: 22px; color: var(--skip); border-color: var(--skip); }
 
   #actions { position: absolute; bottom: 10px; inset-inline: 0; display: flex; justify-content: center; gap: 22px; }
   #actions button { width: 60px; height: 60px; border-radius: 50%; background: var(--panel); border: 1px solid var(--line);
-    font-size: 26px; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
+    font-size: 26px; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(20,25,40,.12); }
   #actions .undo { width: 46px; height: 46px; font-size: 19px; align-self: center; }
   #actions .sv { color: var(--save); } #actions .sk { color: var(--skip); }
 
@@ -72,7 +79,7 @@
   #savedView { overflow-y: auto; padding: 4px 12px 20px; }
   .row { display: flex; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
     padding: 10px; margin-bottom: 10px; align-items: center; }
-  .row .th { width: 74px; height: 74px; border-radius: 10px; background: #2b3245 center/cover; flex: none; }
+  .row .th { width: 74px; height: 74px; border-radius: 10px; background: #cfd5e2 center/cover; flex: none; }
   .row h4 { margin: 0 0 4px; font-size: 15px; line-height: 1.3; }
   .row .meta { font-size: 12px; color: var(--muted); }
 
@@ -81,25 +88,25 @@
 
   /* tabs */
   nav { position: fixed; bottom: 0; inset-inline: 0; height: calc(64px + var(--safe-b)); padding-bottom: var(--safe-b);
-    display: flex; background: rgba(14,15,19,.96); border-top: 1px solid var(--line); z-index: 5; }
+    display: flex; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); z-index: 5; }
   nav button { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
     font-size: 11.5px; color: var(--muted); }
   nav button .i { font-size: 21px; }
   nav button.on { color: var(--accent); }
 
   /* detail sheet */
-  #sheet { position: fixed; inset: 0; z-index: 20; display: none; background: rgba(0,0,0,.55); }
+  #sheet { position: fixed; inset: 0; z-index: 20; display: none; background: rgba(0,0,0,.35); }
   #sheet.on { display: block; }
   #sheetInner { position: absolute; inset: calc(var(--safe-t) + 30px) 0 0 0; background: var(--bg); border-radius: 22px 22px 0 0;
     overflow-y: auto; animation: up .25s ease; }
   @keyframes up { from { transform: translateY(40px); opacity: .4 } to { transform: none; opacity: 1 } }
-  .hero { height: 220px; background: #2b3245 center/cover; position: relative; }
+  .hero { height: 220px; background: #cfd5e2 center/cover; position: relative; }
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, var(--bg)); }
   .close { position: absolute; top: 12px; inset-inline-end: 12px; z-index: 2; width: 38px; height: 38px; border-radius: 50%;
-    background: rgba(0,0,0,.6); font-size: 18px; }
+    background: rgba(0,0,0,.55); color: #fff; font-size: 18px; }
   .content { padding: 0 18px calc(var(--safe-b) + 30px); margin-top: -40px; position: relative; }
   .content h2 { font-size: 22px; line-height: 1.3; margin: 8px 0; }
-  .content .sub { color: #cfd3dc; line-height: 1.5; font-size: 15px; }
+  .content .sub { color: #3a3f4b; line-height: 1.5; font-size: 15px; }
   .sec { margin-top: 18px; }
   .sec h5 { margin: 0 0 8px; color: var(--accent); font-size: 13px; letter-spacing: .3px; }
   .sec p { margin: 0; line-height: 1.6; font-size: 15.5px; }
@@ -107,11 +114,11 @@
   .names { display: grid; gap: 8px; }
   .name { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
   .name b { font-size: 15px; } .name .t { font-size: 11px; color: var(--muted); margin-inline-start: 6px; }
-  .name div { font-size: 13.5px; color: #cfd3dc; margin-top: 2px; }
+  .name div { font-size: 13.5px; color: #4a4f5c; margin-top: 2px; }
   .btns { display: flex; gap: 10px; margin-top: 22px; }
   .btns a, .btns button { flex: 1; text-align: center; padding: 13px; border-radius: 12px; background: var(--panel);
     border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: 15px; }
-  .btns a { background: var(--accent); color: #1b1300; font-weight: 700; border: 0; }
+  .btns a { background: var(--accent); color: #fff; font-weight: 700; border: 0; }
   .note { font-size: 12px; color: var(--muted); margin-top: 6px; }
 </style>
 </head>
@@ -182,15 +189,21 @@ function updateCounter() {
 }
 
 function cardHTML(a) {
+  const img = a.image ? `style="background-image:url('${a.image.replace(/'/g, "%27")}')"` : "";
   return `
     <div class="stamp save">שמור</div><div class="stamp skip">דלג</div>
-    <div class="top"><span class="chip src">${esc(a.source)}</span>
-      ${a.topic ? `<span class="chip">${esc(a.topic)}</span>` : ""}<span class="chip">${ago(a.published)}</span></div>
-    <div class="body">
+    <div class="img" ${img}>
+      <div class="top"><span class="chip src">${esc(a.source)}</span>
+        ${a.topic ? `<span class="chip">${esc(a.topic)}</span>` : ""}<span class="chip">${ago(a.published)}</span></div>
       <h2>${esc(a.title)}</h2>
+    </div>
+    <div class="body">
       ${a.subtitle ? `<p class="sub">${esc(a.subtitle)}</p>` : ""}
-      ${a.essence ? `<div class="essence"><b>מהות העניין</b>${esc(a.essence)}</div>` : ""}
-      <div class="more">הקש לסיכום המלא ↑</div>
+      <div class="sum">
+        ${a.essence ? `<div class="essence"><b>מהות העניין</b>${esc(a.essence)}</div>` : ""}
+        ${a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+      </div>
+      <div class="more">הקש לנקודות, לשמות ולכתבה המלאה ↑</div>
     </div>`;
 }
 
@@ -209,7 +222,6 @@ function renderDeck() {
     const depth = arr.length - 1 - i;
     const el = document.createElement("div");
     el.className = "card" + (a.image ? "" : " noimg");
-    if (a.image) el.style.backgroundImage = `url("${a.image.replace(/"/g, "%22")}")`;
     el.style.transform = `translateY(${depth * 10}px) scale(${1 - depth * 0.04})`;
     el.style.zIndex = 10 - depth;
     el.innerHTML = cardHTML(a);
