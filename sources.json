@@ -1,6 +1,6 @@
 {
   "max_age_hours": 36,
-  "max_new_per_run": 40,
+  "max_new_per_run": 60,
   "sources": [
     {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2"},
     {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585"},
