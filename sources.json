@@ -1,6 +1,6 @@
 {
   "max_age_hours": 36,
-  "max_new_per_run": 100,
+  "max_new_per_run": 150,
   "sources": [
     {
       "name": "גלובס",
@@ -76,5 +76,6 @@
       "id": "geektime",
       "url": "https://www.geektime.co.il/feed/"
     }
-  ]
+  ],
+  "per_run_pick": 17
 }
