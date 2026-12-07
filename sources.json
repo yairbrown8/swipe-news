@@ -75,6 +75,21 @@
       "name": "גיקטיים",
       "id": "geektime",
       "url": "https://www.geektime.co.il/feed/"
+    },
+    {
+      "name": "Globes English",
+      "id": "globes_en",
+      "url": "https://en.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1725"
+    },
+    {
+      "name": "TechCrunch",
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/category/venture/feed/"
+    },
+    {
+      "name": "TechCrunch",
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/tag/israel/feed/"
     }
   ],
   "per_run_pick": 6

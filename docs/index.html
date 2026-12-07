@@ -191,11 +191,11 @@ function updateCounter() {
 }
 
 // True when most of `text` already appears in `other` (e.g. a summary that only repeats the subtitle).
-function repeats(text, other) {
+function repeats(text, other, limit = 0.6) {
   if (!text || !other) return false;
   const words = t => t.replace(/[^\p{L}\p{N}%]+/gu, " ").split(" ").filter(w => w.length > 1);
   const have = new Set(words(other)), w = words(text);
-  return w.length > 0 && w.filter(x => have.has(x)).length / w.length > 0.6;
+  return w.length > 0 && w.filter(x => have.has(x)).length / w.length > limit;
 }
 
 function cardHTML(a) {
@@ -209,8 +209,8 @@ function cardHTML(a) {
     <div class="head"><h2>${esc(a.title)}</h2></div>
     <div class="body">
       ${a.subtitle ? `<p class="sub">${esc(a.subtitle)}</p>` : ""}
-      ${a.essence && !repeats(a.essence, a.title + " " + a.subtitle) ? `<div class="essence"><b>מהות העניין</b>${esc(a.essence)}</div>` : ""}
-      ${a.summary && !repeats(a.summary, a.title + " " + a.subtitle) ? `<p class="sum">${esc(a.summary)}</p>` : ""}
+      ${a.essence && !repeats(a.essence, a.subtitle, 0.85) ? `<div class="essence"><b>מהות העניין</b>${esc(a.essence)}</div>` : ""}
+      ${a.summary && !repeats(a.summary, a.subtitle, 0.75) ? `<p class="sum">${esc(a.summary)}</p>` : ""}
       <div class="more">הקש לנקודות, לשמות ולכתבה המלאה</div>
     </div>`;
 }
