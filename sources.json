@@ -1,0 +1,16 @@
+{
+  "max_age_hours": 36,
+  "max_new_per_run": 40,
+  "sources": [
+    {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2"},
+    {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585"},
+    {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=594"},
+    {"name": "גלובס", "id": "globes", "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=607"},
+    {"name": "אייס", "id": "ice", "url": "https://www.ice.co.il/rss",
+     "include_paths": ["/finance/", "/realestate/", "/consumerism/", "/digital", "/law/"]},
+    {"name": "TheMarker", "id": "themarker", "url": "https://www.themarker.com/srv/tm-all-articles",
+     "include_paths": ["/news/", "/wallstreet/", "/markets/", "/technation/", "/realestate/", "/consumer/", "/career/", "/law/", "/magazine/"],
+     "paywalled_marker": ".premium"},
+    {"name": "גיקטיים", "id": "geektime", "url": "https://www.geektime.co.il/feed/"}
+  ]
+}
