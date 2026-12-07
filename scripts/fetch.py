@@ -82,6 +82,55 @@ def entry_time(e):
     return datetime.now(timezone.utc)
 
 
+def meta(page, prop):
+    m = re.search(r'property="%s"\s+content="([^"]*)"' % re.escape(prop), page) or \
+        re.search(r'content="([^"]*)"\s+property="%s"' % re.escape(prop), page)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def homepage_items(src, seen, pending, cutoff):
+    """For sites without RSS: read article links from the homepage, then each new article's page."""
+    page = get(src["url"])
+    links = []
+    for u in re.findall(src["link_pattern"], page):
+        u = norm_url(u)
+        if u not in links:
+            links.append(u)
+    items = []
+    for url in links[: src.get("max_links", 30)]:
+        if url in seen or url in pending:
+            continue
+        if len(items) >= src.get("max_new", 12):
+            break
+        try:
+            art = get(url)
+        except Exception as ex:
+            print(f"! article failed {url}: {ex}", file=sys.stderr)
+            continue
+        time.sleep(0.5)
+        raw = meta(art, "article:published_time")
+        try:
+            ts = datetime.fromisoformat(raw.replace("Z", "+00:00")) if raw else datetime.now(timezone.utc)
+        except ValueError:
+            ts = datetime.now(timezone.utc)
+        if ts < cutoff:
+            seen.add(url)  # old article: never look at it again this run
+            continue
+        title = meta(art, "og:title")
+        if src.get("strip_suffix") and title.endswith(src["strip_suffix"]):
+            title = title[: -len(src["strip_suffix"])]
+        if not title:
+            continue
+        items.append({
+            "id": url, "url": url, "source": src["name"], "source_id": src["id"],
+            "title": title, "subtitle": meta(art, "og:description")[:1200],
+            "image": upgrade_image(meta(art, "og:image")) or None,
+            "published": ts.isoformat(), "paywalled": False, "headline_only": False,
+            "text": (trafilatura.extract(art) or "")[:MAX_TEXT],
+        })
+    return items
+
+
 def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     seen = set(load(SEEN, []))
@@ -90,6 +139,14 @@ def main():
     found = []
 
     for src in cfg["sources"]:
+        if src.get("type") == "homepage":
+            try:
+                for a in homepage_items(src, seen, pending, cutoff):
+                    found.append(a)
+                    pending[a["id"]] = None
+            except Exception as ex:
+                print(f"! homepage failed {src['url']}: {ex}", file=sys.stderr)
+            continue
         try:
             feed = feedparser.parse(get(src["url"]))
         except Exception as ex:  # one broken feed must not stop the run
@@ -137,6 +194,8 @@ def main():
     found = sorted(picked, key=lambda a: a["published"], reverse=True)
 
     for a in found:
+        if "text" in a:  # already read (homepage sources)
+            continue
         if a["paywalled"] or a["headline_only"]:
             a["text"] = ""
         else:
