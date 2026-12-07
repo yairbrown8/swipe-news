@@ -105,16 +105,22 @@ def main():
             ts = entry_time(e)
             if ts < cutoff:
                 continue
+            title = clean(e.get("title"))
+            if src.get("strip_suffix") and title.endswith(src["strip_suffix"]):
+                title = title[: -len(src["strip_suffix"])]
+            if not title.strip(" -"):
+                continue
             found.append({
                 "id": url,
                 "url": url,
                 "source": src["name"],
                 "source_id": src["id"],
-                "title": clean(e.get("title")),
-                "subtitle": re.split(r"\s*\[(?:…|&#8230;|\.\.\.)\]|The post ", clean(e.get("summary")))[0][:1200],
+                "title": title,
+                "subtitle": "" if src.get("headline_only") else re.split(r"\s*\[(?:…|&#8230;|\.\.\.)\]|The post ", clean(e.get("summary")))[0][:1200],
                 "image": upgrade_image(entry_image(e)),
                 "published": ts.isoformat(),
                 "paywalled": bool(src.get("paywalled_marker") and src["paywalled_marker"] in url),
+                "headline_only": bool(src.get("headline_only")),
             })
             pending[url] = None  # dedupe across feeds
 
@@ -131,7 +137,7 @@ def main():
     found = sorted(picked, key=lambda a: a["published"], reverse=True)
 
     for a in found:
-        if a["paywalled"]:
+        if a["paywalled"] or a["headline_only"]:
             a["text"] = ""
         else:
             try:

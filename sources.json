@@ -90,6 +90,13 @@
       "name": "TechCrunch",
       "id": "techcrunch",
       "url": "https://techcrunch.com/tag/israel/feed/"
+    },
+    {
+      "name": "כלכליסט",
+      "id": "calcalist",
+      "url": "https://news.google.com/rss/search?q=site:calcalist.co.il+when:1d&hl=he&gl=IL&ceid=IL:he",
+      "headline_only": true,
+      "strip_suffix": " - כלכליסט"
     }
   ],
   "per_run_pick": 6

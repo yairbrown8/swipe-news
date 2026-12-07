@@ -205,7 +205,7 @@ function cardHTML(a) {
     <div class="img" ${img}></div>
     <div class="top"><span class="chip src">${esc(a.source)}</span>
       ${a.topic ? `<span class="chip">${esc(a.topic)}</span>` : ""}<span class="chip">${ago(a.published)}</span>
-      ${a.paywalled ? `<span class="chip">🔒 בתשלום</span>` : ""}</div>
+      ${a.paywalled ? `<span class="chip">🔒 בתשלום</span>` : ""}${a.headline_only ? `<span class="chip">כותרת בלבד</span>` : ""}</div>
     <div class="head"><h2>${esc(a.title)}</h2></div>
     <div class="body">
       ${a.subtitle ? `<p class="sub">${esc(a.subtitle)}</p>` : ""}
@@ -305,6 +305,7 @@ function openSheet(a, fromDeck) {
       ${names ? `<div class="sec"><h5>מי בסיפור</h5><div class="names">${names}</div></div>` : ""}
       ${a.why_it_matters ? `<div class="sec"><h5>למה זה חשוב</h5><p>${esc(a.why_it_matters)}</p></div>` : ""}
       ${a.paywalled ? `<div class="note">* כתבה בתשלום: הסיכום מבוסס על הכותרת ותת-הכותרת בלבד.</div>` : ""}
+      ${a.headline_only ? `<div class="note">* מכלכליסט מגיעה רק הכותרת (דרך Google News). לחץ לקריאת הכתבה המלאה.</div>` : ""}
       <div class="btns">
         <a href="${esc(a.url)}" target="_blank" rel="noopener">לכתבה המלאה ↗</a>
         ${fromDeck ? `<button onclick="closeSheet();swipe('save')">♥ שמור</button>`

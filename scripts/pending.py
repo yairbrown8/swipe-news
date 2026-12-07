@@ -17,12 +17,12 @@ def main():
     if cmd == "list":
         print(f"{len(items)} candidates")
         for i, a in enumerate(items):
-            paid = " [בתשלום]" if a.get("paywalled") else ""
+            paid = " [בתשלום]" if a.get("paywalled") else " [כותרת בלבד]" if a.get("headline_only") else ""
             print(f"{i}. [{a['source']}]{paid} {a['title']} | {a['subtitle'][:160]}")
     elif cmd == "show":
         for n in sys.argv[2:]:
             a = items[int(n)]
-            print(f"=== {n} | id: {a['id']}\n[{a['source']}] {a['title']}\n{a['subtitle']}\n\n{a.get('text') or '(אין טקסט מלא, כתבה בתשלום)'}\n")
+            print(f"=== {n} | id: {a['id']}\n[{a['source']}] {a['title']}\n{a['subtitle']}\n\n{a.get('text') or '(אין טקסט מלא)'}\n")
     else:
         sys.exit(__doc__)
 
