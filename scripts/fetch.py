@@ -102,8 +102,6 @@ def main():
             inc = src.get("include_paths")
             if inc and not any(p in url for p in inc):
                 continue
-            if src.get("paywalled_marker") and src["paywalled_marker"] in url:
-                continue  # paywalled: no full text to summarize
             ts = entry_time(e)
             if ts < cutoff:
                 continue

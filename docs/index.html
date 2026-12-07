@@ -182,8 +182,6 @@ async function init() {
     const r = await fetch("data/articles.json?t=" + Date.now(), { cache: "no-store" });
     articles = await r.json();
   } catch { articles = []; }
-  // Paywalled articles with no real summary add nothing beyond their subtitle: leave them out.
-  articles = articles.filter(a => !(a.paywalled && (!a.summary || repeats(a.summary, a.title + " " + a.subtitle))));
   queue = articles.filter(a => !seen.has(a.id));
   renderDeck(); renderSaved();
 }
@@ -206,7 +204,8 @@ function cardHTML(a) {
     <div class="stamp save">שמור</div><div class="stamp skip">דלג</div>
     <div class="img" ${img}></div>
     <div class="top"><span class="chip src">${esc(a.source)}</span>
-      ${a.topic ? `<span class="chip">${esc(a.topic)}</span>` : ""}<span class="chip">${ago(a.published)}</span></div>
+      ${a.topic ? `<span class="chip">${esc(a.topic)}</span>` : ""}<span class="chip">${ago(a.published)}</span>
+      ${a.paywalled ? `<span class="chip">🔒 בתשלום</span>` : ""}</div>
     <div class="head"><h2>${esc(a.title)}</h2></div>
     <div class="body">
       ${a.subtitle ? `<p class="sub">${esc(a.subtitle)}</p>` : ""}
