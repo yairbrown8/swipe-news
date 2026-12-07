@@ -111,7 +111,7 @@ def main():
                 "source": src["name"],
                 "source_id": src["id"],
                 "title": clean(e.get("title")),
-                "subtitle": re.split(r"\s*\[(?:…|&#8230;|\.\.\.)\]|The post ", clean(e.get("summary")))[0][:600],
+                "subtitle": re.split(r"\s*\[(?:…|&#8230;|\.\.\.)\]|The post ", clean(e.get("summary")))[0][:1200],
                 "image": upgrade_image(entry_image(e)),
                 "published": ts.isoformat(),
                 "paywalled": bool(src.get("paywalled_marker") and src["paywalled_marker"] in url),
