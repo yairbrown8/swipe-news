@@ -1,13 +1,13 @@
 # הוראות סיכום (למשימה המתוזמנת)
 
 1. הרץ `pip install -q -r requirements.txt` ואז `python3 scripts/fetch.py`.
-2. קרא את `state/pending.json`. אם הרשימה ריקה, עצור (אין מה לעשות, אל תעשה commit).
+2. קרא את `state/pending.json`. אם הרשימה ריקה, עצור (אין מה לעשות, אל תעשה commit). בכל ריצה סכם לכל היותר 40 כתבות. מה שנשאר יסוכם בריצה הבאה.
 3. לכל כתבה כתוב סיכום בעברית לפי הסכמה למטה, ושמור את כולם כמערך JSON אחד ב-`state/summaries.json`.
    - בסס את הסיכום רק על `title`, `subtitle` ו-`text` של הכתבה. אל תמציא עובדות, שמות או מספרים.
    - אם `text` ריק (כתבה בתשלום), סכם רק לפי הכותרת ותת-הכותרת, בקצרה, ואל תוסיף פרטים שלא מופיעים שם.
    - אם הכתבה אינה חדשות עסקיות/כלכליות/טכנולוגיה (למשל ספורט, תרבות, פוליטיקה טהורה בלי היבט כלכלי), כתוב רק `{"id": ..., "skip": true}`.
 4. הרץ `python3 scripts/merge.py`.
-5. `git add -A && git commit -m "Update articles" && git push`.
+5. `git add -A && git commit -m "Update articles" && git push origin main`. אם ה-push נכשל, הרץ `git pull --rebase origin main` ונסה שוב.
 
 ## הסכמה לכל כתבה
 
