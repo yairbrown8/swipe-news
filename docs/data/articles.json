@@ -1,5 +1,106 @@
 [
  {
+  "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BSTItY29tWXhjVkdLcEh3MWQwSGlQbW5DUWZUcEZja1Y3MUxPbk1EbUJPSDdfdFVjRHNnaXZ4bklVVkhWelJkQ0VaczJYWU9nWkNxRlFDZ1VjQUw2Vm1RcEZ4MGxoM1Z2?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BSTItY29tWXhjVkdLcEh3MWQwSGlQbW5DUWZUcEZja1Y3MUxPbk1EbUJPSDdfdFVjRHNnaXZ4bklVVkhWelJkQ0VaczJYWU9nWkNxRlFDZ1VjQUw2Vm1RcEZ4MGxoM1Z2?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "מתקפת סייבר על הענקית הגרמנית Munich Re, שמבטחת את חברות הביטוח הגדולות בישראל",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-08T21:04:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "מתקפת סייבר על Munich Re, הענקית הגרמנית שמבטחת חברות ביטוח גדולות.",
+  "summary": "",
+  "key_points": [
+   "מתקפת סייבר על Munich Re",
+   "החברה מבטחת חברות ביטוח גדולות"
+  ],
+  "names": [
+   {
+    "name": "Munich Re",
+    "type": "company",
+    "who": "ענקית ביטוח מחדש גרמנית"
+   }
+  ],
+  "why_it_matters": "פגיעה במבטחת מחדש עלולה להשפיע על חברות ביטוח רבות שתלויות בה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1140620",
+  "url": "https://www.ice.co.il/finance/news/article/1140620",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "הדולר מזנק והשקל נחלש: מומחה ההשקעות חושף לאן השוק הולך מכאן",
+  "subtitle": "אור פוריה מנתח את הירידות בבורסה המקומית בעקבות הקמת הממשלה הצרה ואת החששות מהאטה בתחום ה-AI בעולם – ומסביר מדוע השקל צפוי לחזור ולהתחזק מול הדולר למרות העלאת הריבית הצפויה בארה\"ב",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_556/rsz_615_346_5ice19082025.jpg",
+  "published": "2026-12-08T20:42:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אור פוריה מסביר מדוע הירידות בבורסה נבעו מהקמת הממשלה הצרה ומחששות מהאטה ב-AI, ומדוע השקל צפוי להתחזק מחדש.",
+  "summary": "אור פוריה מנתח את הירידות בבורסה המקומית בעקבות הקמת הממשלה הצרה ואת החששות מהאטה בתחום ה-AI בעולם. לפי הכתבה, הסיבות לירידות בתל אביב שונות מאלו שטלטלו את הבורסות בעולם. פוריה מסביר מדוע השקל צפוי לחזור ולהתחזק מול הדולר, למרות העלאת הריבית הצפויה בארה\"ב.",
+  "key_points": [
+   "ירידות בבורסה בעקבות הקמת הממשלה הצרה",
+   "חששות מהאטה בתחום ה-AI",
+   "השקל צפוי להתחזק למרות העלאת ריבית בארה\"ב"
+  ],
+  "names": [
+   {
+    "name": "אור פוריה",
+    "type": "person",
+    "who": "מומחה השקעות, מנתח את השוק"
+   }
+  ],
+  "why_it_matters": "הערכה לגבי כיוון השקל והבורסה משפיעה על משקיעים ישראלים בשבועות הקרובים.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HOUxISDc1Z2JqYmFIU1o0bjdDVF9PVkJjRVdqZjkwSkVwNVpaZGo5ZDF0NXIxXzhSTmZnY25NUFlYXzloQjU5dkd4a1F0NkhQU1JRSDNNc3ZsQkR1U0RkTVROSy1uT1EyS0xJ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HOUxISDc1Z2JqYmFIU1o0bjdDVF9PVkJjRVdqZjkwSkVwNVpaZGo5ZDF0NXIxXzhSTmZnY25NUFlYXzloQjU5dkd4a1F0NkhQU1JRSDNNc3ZsQkR1U0RkTVROSy1uT1EyS0xJ?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "מי יהיה הסטארט־אפ שיחולל שינוי ברפואה בישראל?",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-08T20:12:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "הכותרת שואלת איזה סטארטאפ יחולל שינוי ברפואה בישראל, ללא פרטים נוספים בתקציר.",
+  "summary": "",
+  "key_points": [
+   "שאלה על סטארטאפים שיחוללו שינוי ברפואה בישראל"
+  ],
+  "names": [],
+  "why_it_matters": "תחום הרפואה הדיגיטלית בישראל מתפתח, אך התקציר אינו מפרט יותר.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92a0tqbjQ0RkYzeldVZW5jTHM3VE96dXJmVWw0MGs4MGRzX19QbWJwTWxoUUlwWDRWVlZZclBGaG5Db1ljSzkzc3F1bUMybWhDbmhaXzhHbEp5dENEN3MxMHJ3SU1XNmZtaHlYVw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92a0tqbjQ0RkYzeldVZW5jTHM3VE96dXJmVWw0MGs4MGRzX19QbWJwTWxoUUlwWDRWVlZZclBGaG5Db1ljSzkzc3F1bUMybWhDbmhaXzhHbEp5dENEN3MxMHJ3SU1XNmZtaHlYVw?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "נשיא מיקרוסופט מזהיר: \"הבינה המלאכותית חומקת משליטתנו\"",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-08T20:08:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "נשיא מיקרוסופט מזהיר שהבינה המלאכותית חומקת משליטתה של החברה.",
+  "summary": "",
+  "key_points": [
+   "נשיא מיקרוסופט מזהיר מפני חוסר שליטה ב-AI"
+  ],
+  "names": [
+   {
+    "name": "מיקרוסופט",
+    "type": "company",
+    "who": "ענקית תוכנה אמריקאית"
+   }
+  ],
+  "why_it_matters": "אזהרה מבפנים מסמנת את החשש מהתקדמות AI מהירה מדי לשליטה אנושית.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.calcalistech.com/ctechnews/article/3tlwz3k3w",
   "url": "https://www.calcalistech.com/ctechnews/article/3tlwz3k3w",
   "source": "CTech",
