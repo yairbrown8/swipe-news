@@ -1,5 +1,114 @@
 [
  {
+  "id": "https://www.ice.co.il/finance/news/article/1140585",
+  "url": "https://www.ice.co.il/finance/news/article/1140585",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "וול סטריט במבחן: הריבית תמשיך לעלות ב-2027?",
+  "subtitle": "לקראת החלטת הריבית האחרונה של הפד לשנת 2026, כלכלני דויטשה בנק צופים העלאת ריבית נוספת כבר ברבעון הראשון של השנה הבאה. בבנק הזהירו מפני לחץ מחודש על שוקי המניות, לצד תחזית חיובית להשקעות בבינה מלאכותית",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_617/rsz_615_346_250820260030.png",
+  "published": "2026-12-08T05:22:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "לקראת החלטת הפד ב-8–9 בדצמבר, דויטשה בנק צופה העלאת ריבית נוספת כבר ברבעון הראשון של 2027.",
+  "summary": "לפי הסקירה השבועית של דויטשה בנק, העלאת הריבית הצפויה בארה\"ב השבוע לא תהיה האחרונה, ומגמת ההידוק צפויה להימשך בתחילת 2027. ועדת השוק הפתוח של הפדרל ריזרב תתכנס ב-8 וב-9 בדצמבר, והשווקים מתמחרים סבירות גבוהה להעלאה של 0.25%. הבנק מזהיר מפני לחץ מחודש על שוקי המניות, לצד תחזית חיובית להשקעות בבינה מלאכותית.",
+  "key_points": [
+   "ועדת הפד מתכנסת ב-8–9 בדצמבר",
+   "השווקים מתמחרים העלאה של 0.25%",
+   "דויטשה בנק צופה העלאה נוספת ברבעון הראשון של 2027"
+  ],
+  "names": [
+   {
+    "name": "דויטשה בנק",
+    "type": "company",
+    "who": "בנק השקעות גרמני"
+   },
+   {
+    "name": "הפדרל ריזרב",
+    "type": "org",
+    "who": "הבנק המרכזי של ארה\"ב"
+   }
+  ],
+  "why_it_matters": "העלאות ריבית בארה\"ב משפיעות על שוקי המניות, על שער הדולר ועל תנאי האשראי גם בישראל.",
+  "topic": "מאקרו וכלכלה"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566619",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566619",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "יהלומים ונגמ\"שים: שלושה שותפים יצאו למסע רכישות של 1.5 מיליארד שקל",
+  "subtitle": "לאחר אקזיט מהיר בחברה הביטחונית אר.פי אופטיקל, פצחה קרן מנור אוורגרין בסדרת רכישות - כולל שתי ההשקעות הגדולות בתולדותיה • בקרן שהקימו בכירי לאומי פרטנרס לשעבר צופים הצפות ערך קרובות מהנפקתן של חברות הפורטפוליו פלסן סאסא וסינרג'י כבלים",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1595017688/old/1782226.jpg",
+  "published": "2026-12-08T03:54:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "קרן מנור אוורגרין, שמנוהלת בידי יוצאי לאומי פרטנרס, בנתה מסע רכישות של יותר מ-1.5 מיליארד שקל.",
+  "summary": "לאחר אקזיט מהיר בחברה הביטחונית ארפי אופטיקל, פתחה מנור אוורגרין בסדרת רכישות, כולל שתי ההשקעות הגדולות בתולדותיה. בשבוע שעבר חתמה הקרן על הסכם לרכישת 50% ממניות BL (בי.אל) מערכות מתקדמות תמורת 400 מיליון שקל, מידי המייסד רפי ביבאס, שימשיך לנהל את החברה. הקרן מובלת על ידי ד\"ר אבי אורטל, לשעבר מנכ\"ל לאומי פרטנרס.",
+  "key_points": [
+   "מסע רכישות של יותר מ-1.5 מיליארד שקל",
+   "רכישת 50% מ-BL תמורת 400 מיליון שקל",
+   "אקזיט מהיר בארפי אופטיקל"
+  ],
+  "names": [
+   {
+    "name": "מנור אוורגרין",
+    "type": "company",
+    "who": "קרן השקעות שמנוהלת בידי יוצאי לאומי פרטנרס"
+   },
+   {
+    "name": "אבי אורטל",
+    "type": "person",
+    "who": "מוביל הקרן, לשעבר מנכ\"ל לאומי פרטנרס"
+   },
+   {
+    "name": "BL מערכות מתקדמות",
+    "type": "company",
+    "who": "חברה ביטחונית"
+   },
+   {
+    "name": "רפי ביבאס",
+    "type": "person",
+    "who": "מייסד BL"
+   }
+  ],
+  "why_it_matters": "קרנות פרטיות שרוכשות חברות ביטחוניות מעידות על עניין הולך וגובר בענף הביטחוני הישראלי.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566590",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566590",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "ישראל בצמרת העולמית של ירידת מחירי הדירות, והמגמה צפויה להתחזק",
+  "subtitle": "מחקר של בנק BIS להסדרי סליקה בינלאומיים, הנחשב ל\"בנק של הבנקים\" מציב את ישראל בין שמונה המדינות שרשמו את הירידות הריאליות החדות ביותר השנה • הכלכלן הראשי של הפניקס מעריך שהמלאי העצום אצל הקבלנים יאלץ גם את הבנקים להתגמש",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1704892983/direct/1287860_qwj8yj.jpg",
+  "published": "2026-12-08T03:51:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "לפי מחקר BIS, ישראל נמנית עם שמונה המדינות שרשמו את הירידות הריאליות החדות ביותר במחירי הדירות השנה.",
+  "summary": "לפי מחקר של בנק BIS, מחירי הדירות בישראל ירדו ברמה ריאלית בכ-5% בשנים האחרונות, רובה מאז 2025. במרבית המדינות שנבדקו המחירים עלו, ופורטוגל הובילה בעלייה של 13% והונג קונג בעלייה של 10%. הכלכלן הראשי של הפניקס, מתן שטרית, מעריך שהירידות הכבדות עוד לפנינו, ושהן עשויות להימשך שנים, בשל המלאי הגדול אצל הקבלנים.",
+  "key_points": [
+   "ירידה ריאלית של כ-5%, רובה מאז 2025",
+   "ישראל בין שמונה המדינות עם הירידה החדה ביותר",
+   "מתן שטרית: הירידות עשויות להימשך שנים"
+  ],
+  "names": [
+   {
+    "name": "BIS",
+    "type": "org",
+    "who": "בנק הסדרי הסליקה הבינלאומיים"
+   },
+   {
+    "name": "מתן שטרית",
+    "type": "person",
+    "who": "כלכלן ראשי של קבוצת הפניקס"
+   }
+  ],
+  "why_it_matters": "ירידת מחירים ממושכת משפיעה על רוכשי דירות, על משקיעים ועל מאזני הבנקים.",
+  "topic": "נדל\"ן"
+ },
+ {
   "id": "https://www.globes.co.il/news/article.aspx?did=1001566508",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001566508",
   "source": "גלובס",
@@ -1008,6 +1117,49 @@
   "topic": "שוק ההון"
  },
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/4s24wse7b",
+  "url": "https://www.calcalistech.com/ctechnews/article/4s24wse7b",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "After $1 billion in exits, Ofer Ben-Noon returns with record $150 million Seed round",
+  "subtitle": "The former Talon and Argus CEO is seeking the largest Seed round ever reported in the cybersecurity sector. Index Ventures, Team8 and Merlin Ventures are among the investors.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/13/HyVGg8sY1l/HyVGg8sY1l_0_0_2853_1606_0_large.jpg",
+  "published": "2026-12-07T14:34:16.521009+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "עופר בן־נון, שייסד את Argus ו-Talon, מגייס לפי דיווח כ-150 מיליון דולר בסבב Seed, שיא לחברת סייבר.",
+  "summary": "לפי כלכליסט, בן־נון, יוצא יחידה 8200 שהקים את Argus Cyber Security ב-2013, מגייס סבב Seed של כ-150 מיליון דולר. הסבב יהיה שיא בגודל ובמהירות לחברת סייבר בשלב הזה. השיא הקודם החזיק בו Tenzai של פבל גורביץ', שגייסה 75 מיליון דולר. בין המשקיעים: Index Ventures, שהייתה משקיעה מוקדמת ב-Wiz, וכן Team8 ו-Merlin Ventures.",
+  "key_points": [
+   "כ-150 מיליון דולר בסבב Seed",
+   "שיא לסייבר: הקודם היה Tenzai עם 75 מיליון דולר",
+   "משקיעים: Index Ventures, Team8, Merlin Ventures"
+  ],
+  "names": [
+   {
+    "name": "עופר בן־נון",
+    "type": "person",
+    "who": "מייסד Argus ו-Talon, יוצא יחידה 8200"
+   },
+   {
+    "name": "Index Ventures",
+    "type": "company",
+    "who": "קרן הון סיכון, משקיעה מוקדמת ב-Wiz"
+   },
+   {
+    "name": "Team8",
+    "type": "company",
+    "who": "קבוצה בתחום הסייבר והטכנולוגיה"
+   },
+   {
+    "name": "Tenzai",
+    "type": "company",
+    "who": "חברת סייבר שגייסה 75 מיליון דולר בסבב Seed"
+   }
+  ],
+  "why_it_matters": "סכומי שיא כאלה למייסדים מנוסים מראים עד כמה המשקיעים מוכנים להשקיע בסייבר מוקדם.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/",
   "url": "https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/",
   "source": "גיקטיים",
@@ -1057,6 +1209,44 @@
    }
   ],
   "why_it_matters": "תשלומים שמבצעים סוכני AI בעצמם הם תחום חדש ומתפתח, וישראל ממשיכה להוביל בו.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+  "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Chainalysis acquires Israeli startup still operating in stealth in estimated $100 million deal",
+  "subtitle": "Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will join Chainalysis’s global leadership team, alongside more than 30 employees.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/07/HkvUQGVlXg/HkvUQGVlXg_1_149_2000_1126_0_large.jpg",
+  "published": "2026-12-07T14:00:00.240000+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Chainalysis רוכשת את Gen Labs, סטארטאפ ישראלי שפעל בסטלת, בעסקה שמוערכת בכ-100 מיליון דולר.",
+  "summary": "Gen Labs פיתחה תשתית בלוקצ'יין לתשלומים שמבצעים סוכני AI, וגייסה 34 מיליון דולר ממשקיעים, כולל a16z crypto, לפני הרכישה. שלושת המייסדים מצטרפים להנהלה הגלובלית של Chainalysis, וכ-30 אנשי מוצר והנדסה נוספים מצטרפים לחברה, רובם צפויים להתבסס במרכז הטכנולוגי בתל אביב. איתי מלינגר ודן ידלין הקימו בעבר את Curv, שנרכשה על ידי PayPal ב-2021. שווי העסקה לא פורסם, והוא מוערך בכ-100 מיליון דולר במניות החברה הרוכשת.",
+  "key_points": [
+   "שווי מוערך של כ-100 מיליון דולר, במניות",
+   "גיוס קודם של 34 מיליון דולר",
+   "כ-30 אנשי הנדסה ומוצר מצטרפים לתל אביב"
+  ],
+  "names": [
+   {
+    "name": "Chainalysis",
+    "type": "company",
+    "who": "חברת אנליטיקה לבלוקצ'יין"
+   },
+   {
+    "name": "Gen Labs",
+    "type": "company",
+    "who": "סטארטאפ ישראלי שפעל בסטלת"
+   },
+   {
+    "name": "איתי מלינגר",
+    "type": "person",
+    "who": "מייסד Gen Labs, כעת סמנכ\"ל אסטרטגיה ב-Chainalysis"
+   }
+  ],
+  "why_it_matters": "רכישה של סטארטאפ ישראלי בשלב סטלת מראה את הביקוש לתשתיות תשלום של סוכני AI.",
   "topic": "הייטק וסטארטאפים"
  },
  {
@@ -1117,6 +1307,39 @@
   ],
   "why_it_matters": "אם תאושר, התרופה עשויה להשפיע על שוק טיפולי ההשמנה.",
   "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/s10jyvelmg",
+  "url": "https://www.calcalistech.com/ctechnews/article/s10jyvelmg",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "QIZ raises $19 million Series A as AI accelerates the race to replace vulnerable encryption",
+  "subtitle": "The Israeli startup’s platform maps cryptographic assets across enterprise systems and helps security teams identify risks, enforce policies and replace vulnerable encryption methods.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/07/r1Zk11gNxXe/r1Zk11gNxXe_0_35_1536_865_0_large.jpg",
+  "published": "2026-12-07T13:12:02.841714+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "QIZ Security גייסה 19 מיליון דולר בסבב Series A בהובלת Team8, לטובת פלטפורמה שממפה הצפנה בארגונים.",
+  "summary": "QIZ פועלת בתחום ה-Cryptographic Posture Management: היא מזהה מפתחות, אישורים ואלגוריתמים ברשתות ארגוניות, באפליקציות ובענן, ועוזרת להחליף שיטות הצפנה פגיעות. סבב הגיוס מביא את סך הגיוסים של החברה ל-36 מיליון דולר, ולצדו השתתפו משקיעים קיימים כמו Bessemer ו-Merlin, וכן Qino Cyber Capital כמשקיעה חדשה. החברה נוסדה ב-2025, ומכוונת לאיום שמציבים AI ומחשוב קוונטי על ההצפנה.",
+  "key_points": [
+   "19 מיליון דולר בסבב Series A",
+   "סך הגיוסים של החברה: 36 מיליון דולר",
+   "נוסדה ב-2025"
+  ],
+  "names": [
+   {
+    "name": "QIZ Security",
+    "type": "company",
+    "who": "סטארטאפ ישראלי בתחום הסייבר"
+   },
+   {
+    "name": "Team8",
+    "type": "company",
+    "who": "קבוצה בתחום הסייבר והטכנולוגיה, הובילה את הסבב"
+   }
+  ],
+  "why_it_matters": "ככל שההצפנה הקיימה נחשבת לפגיעה, ארגונים צפויים להשקיע יותר בכלים שמחליפים אותה.",
+  "topic": "הייטק וסטארטאפים"
  },
  {
   "id": "https://www.geektime.co.il/qiz-security-raises-19m-series-a/",
