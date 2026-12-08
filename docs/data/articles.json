@@ -1,5 +1,187 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/3tlwz3k3w",
+  "url": "https://www.calcalistech.com/ctechnews/article/3tlwz3k3w",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"We cannot entrust our future to others\": Merav Bahat calls for Israeli AI independence",
+  "subtitle": "The Stardust Ventures co-founder says Israel's reliance on foreign governments and technology companies could undermine its ability to innovate. Despite missing the first wave of large-scale model development, she told Maya Eisen Zafrir that she sees opportunities in deep tech, cybersecurity and physical AI.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/07/Byvp0011ElQl/Byvp0011ElQl_0_205_2000_1126_0_large.jpg",
+  "published": "2026-12-08T19:23:13.011095+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מרב בהט, שותפה ב-Stardust Ventures, קוראת לעצמאות ישראלית ב-AI, ואומרת שתלות בחברות ובממשלות זרות עלולה לפגוע ביכולת החדשנות.",
+  "summary": "מרב בהט, שותפה ב-Stardust Ventures, אומרת שתלות של ישראל בממשלות ובחברות טכנולוגיה זרות עלולה לפגוע ביכולת שלה לחדש. לדבריה, ישראל החמיצה את הגל הראשון של פיתוח מודלי שפה גדולים, אבל היא רואה הזדמנויות בתחומי ה-deep tech, הסייבר וה-physical AI.",
+  "key_points": [
+   "חשש מתלות בחברות וממשלות זרות",
+   "ישראל החמיצה את הגל הראשון של מודלי השפה הגדולים",
+   "הזדמנויות ב-deep tech, סייבר ו-physical AI"
+  ],
+  "names": [
+   {
+    "name": "מרב בהט",
+    "type": "person",
+    "who": "שותפה ב-Stardust Ventures"
+   },
+   {
+    "name": "Stardust Ventures",
+    "type": "company",
+    "who": "קרן הון סיכון"
+   }
+  ],
+  "why_it_matters": "עמדה כזו מעלה את השאלה אם ישראל צריכה לבנות יכולות AI מקומיות, ולא רק להשתמש בכלים זרים.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1140624",
+  "url": "https://www.ice.co.il/finance/news/article/1140624",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "הדולר בדרך לשפל חדש? התחזית לשנת 2027",
+  "subtitle": "בקבוצת הראל מעריכים כי הקמת הממשלה תתמוך בהתחזקות השקל, צופים ירידה במדד המחירים לצרכן ומסמנים את הרבעון שבו עשוי בנק ישראל להפחית את הריבית. במקביל, נתונים מדאיגים מגיעים משוק התעסוקה בהייטק",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_537/rsz_615_346_F250520NS19_pr.jpg",
+  "published": "2026-12-08T19:00:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "בהראל מעריכים שהקמת הממשלה תתמוך בהתחזקות השקל, וצופים ירידה במדד המחירים לצרכן ב-2027.",
+  "summary": "בקבוצת הראל מעריכים כי הקמת הממשלה תתמוך בהתחזקות השקל, צופים ירידה במדד המחירים לצרכן, ומסמנים את הרבעון שבו עשוי בנק ישראל להפחית את הריבית. במקביל, לפי הכתבה, נתונים מדאיגים מגיעים משוק התעסוקה בהייטק.",
+  "key_points": [
+   "הקמת הממשלה עשויה לתמוך בשקל",
+   "צפי לירידה במדד המחירים לצרכן",
+   "הרבעון שבו עשויה להיות הפחתת ריבית"
+  ],
+  "names": [
+   {
+    "name": "קבוצת הראל",
+    "type": "company",
+    "who": "קבוצת פיננסים ישראלית"
+   }
+  ],
+  "why_it_matters": "תחזית השקל והריבית משפיעה על מחירי המוצרים, על ההלוואות ועל ההשקעות בשנה הבאה.",
+  "topic": "מאקרו וכלכלה"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1140673",
+  "url": "https://www.ice.co.il/finance/news/article/1140673",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "לקראת 2027: בנק UBS מסמן את אפיק ההשקעה המועדף",
+  "subtitle": "בענק הבנקאות השווייצרי מעריכים כי תשואות איגרות החוב הממשלתיות בגוש האירו ככל הנראה הגיעו לשיאן, למרות הצפי להעלאות ריבית נוספות. מנהל ההשקעות הראשי של הבנק סימן את האפיקים שעשויים להגדיל את ההכנסה השוטפת של המשקיעים",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_548/rsz_615_346_6ice10072025.jpg",
+  "published": "2026-12-08T18:57:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "בנק UBS מעריך שתשואות איגרות החוב הממשלתיות בגוש האירו הגיעו ככל הנראה לשיאן, ומסמן את האפיקים שיגדילו את ההכנסה השוטפת.",
+  "summary": "בבנק UBS, ענק הבנקאות השוויצרי, מעריכים כי תשואות איגרות החוב הממשלתיות בגוש האירו הגיעו ככל הנראה לשיאן, למרות הצפי להעלאות ריבית נוספות. מנהל ההשקעות הראשי של הבנק סימן את האפיקים שעשויים להגדיל את ההכנסה השוטפת של המשקיעים.",
+  "key_points": [
+   "תשואות איגרות חוב באירו הגיעו ככל הנראה לשיא",
+   "צפי להעלאות ריבית נוספות",
+   "הבנק מסמן אפיקים להכנסה שוטפת"
+  ],
+  "names": [
+   {
+    "name": "UBS",
+    "type": "company",
+    "who": "בנק השקעות ובנקאות שוויצרי"
+   }
+  ],
+  "why_it_matters": "המסר של הבנק מסייע למשקיעים לתכנן את תיק ההשקעות לקראת 2027.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xNEdEOE5VRktTWWc2cWhYY0VKNUd3RVhCRWhYOGUxcFNENXBQRUJXb3V6bHJjdHRQc2VyQVUxbmhPV2hZUzVtc0wwc0ZFQ2oteTJUZmd0X3lMYXJsc0l0ZjdB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xNEdEOE5VRktTWWc2cWhYY0VKNUd3RVhCRWhYOGUxcFNENXBQRUJXb3V6bHJjdHRQc2VyQVUxbmhPV2hZUzVtc0wwc0ZFQ2oteTJUZmd0X3lMYXJsc0l0ZjdB?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "אנתרופיק מגבילה את השימוש בקלוד לפיצוח הצפנות: \"למנוע שימוש לרעה\"",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-08T18:42:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "Anthropic מגבילה את השימוש ב-Claude לפיצוח הצפנות, כדי למנוע שימוש לרעה.",
+  "summary": "",
+  "key_points": [
+   "הגבלה על שימוש ב-Claude לפיצוח הצפנות",
+   "המטרה: למנוע שימוש לרעה"
+  ],
+  "names": [
+   {
+    "name": "Anthropic",
+    "type": "company",
+    "who": "חברת בינה מלאכותית, מפתחת את Claude"
+   }
+  ],
+  "why_it_matters": "ההגבלה משקפת את החשש מכלי AI שמסוגלים לתקוף הצפנה בקנה מידה רחב.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566774",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566774",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "אחרי קופות הגמל וסוכנויות הביטוח: הכשרה נכנסת לייעוץ משכנתאות",
+  "subtitle": "לגלובס נודע כי חברת הביטוח בשליטת אלי אלעזרא תקים פעילות ייעוץ, אשר צפויה לפעול במודל של תשלום בעת הצלחה",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1613202841/old/1578989.jpg",
+  "published": "2026-12-08T18:23:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "קבוצת הביטוח הכשרה, בשליטת אלי אלעזרא, נכנסת לתחום ייעוץ משכנתאות, במודל של תשלום בעת הצלחה.",
+  "summary": "לפי הכתבה, קבוצת הביטוח והפיננסים הכשרה, בניהול שמעון מירון ובשליטת אלי אלעזרא, נכנסת לתחום ייעוץ המשכנתאות. הפעילות צפויה לפעול במודל של תשלום בעת הצלחה, ותהיה חלק מניסיונות ההתרחבות של החברה, לצד כניסה לתחום הגמל, סוכנויות הביטוח והשקת \"ברוקר אשראי\".",
+  "key_points": [
+   "כניסה לייעוץ משכנתאות",
+   "מודל תשלום בעת הצלחה",
+   "לצד הגמל, סוכנויות ביטוח וברוקר אשראי"
+  ],
+  "names": [
+   {
+    "name": "הכשרה",
+    "type": "company",
+    "who": "קבוצת ביטוח ופיננסים"
+   },
+   {
+    "name": "אלי אלעזרא",
+    "type": "person",
+    "who": "בעל השליטה בהכשרה"
+   },
+   {
+    "name": "שמעון מירון",
+    "type": "person",
+    "who": "מנהל הקבוצה"
+   }
+  ],
+  "why_it_matters": "ייעוץ משכנתאות בתשלום בעת הצלחה עשוי להשפיע על עלויות ההלוואות שהלקוחות מקבלים.",
+  "topic": "צרכנות"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/bbdpobvif",
+  "url": "https://www.calcalistech.com/ctechnews/article/bbdpobvif",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+  "subtitle": "The company anticipates fewer than 3,000 departures as its U.S. deadline arrives Wednesday. The expected participation is far below the 30% who accepted Microsoft's earlier retirement program.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/10/27/HyHKtJD8F/HyHKtJD8F_0_0_992_558_0_large.jpg",
+  "published": "2026-12-08T18:02:03.493149+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מיקרוסופט מצפה שפחות מ-5% מכ-60 אלף עובדים זכאים יקבלו את הצעת הפרישה, מתחת לשיעור של 30% בתוכנית הקודמת.",
+  "summary": "מיקרוסופט הציעה הצעת יציאה מרצון לכ-60 אלף עובדים בארבע מדינות, ולפי הכתבה, מצפה שפחות מ-3,000 יעזבו. המועד האחרון לעובדים בארה\"ב להחליט הוא יום רביעי, 9 בדצמבר. שיעור ההשתתפות הצפוי נמוך בהרבה מהשיעור של 30% שקיבל את תוכנית הפרישה הקודמת של החברה.",
+  "key_points": [
+   "כ-60 אלף עובדים זכאים בארבע מדינות",
+   "צפי ליציאה של פחות מ-3,000 איש",
+   "לעומת 30% בתוכנית הקודמת"
+  ],
+  "names": [
+   {
+    "name": "Microsoft",
+    "type": "company",
+    "who": "ענקית תוכנה אמריקאית"
+   }
+  ],
+  "why_it_matters": "שיעור היציאה הנמוך מעיד על שינוי בהתנהגות העובדים, ועל הקשיים לפתור את צמצום כוח האדם בענקיות הטכנולוגיה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.calcalistech.com/ctechnews/article/s1smo3slqx",
   "url": "https://www.calcalistech.com/ctechnews/article/s1smo3slqx",
   "source": "CTech",
