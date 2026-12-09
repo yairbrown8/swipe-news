@@ -1,5 +1,180 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/2ko1e4ita",
+  "url": "https://www.calcalistech.com/ctechnews/article/2ko1e4ita",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "CrowdStrike says AI finally makes its $44 billion Zscaler deal possible",
+  "subtitle": "CFO Burt Podbere says advances in technology have made it possible to combine endpoint and network security, something he argues the industry has struggled to achieve. The acquisition is intended to close a major gap in CrowdStrike's platform as companies expand their use of AI.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/11/23/H1X3tib1Xg/H1X3tib1Xg_0_0_1500_845_0_large.jpg",
+  "published": "2026-12-09T11:27:46.305016+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "CrowdStrike אומרת שהתקדמות ב-AI מאפשרת את רכישת Zscaler בשווי 44 מיליארד דולר, שמשלבת אבטחת קצה ורשת.",
+  "summary": "לפי ה-CFO של CrowdStrike, ברט פודברה, התקדמות הטכנולוגיה אפשרה לשלב אבטחת קצה (endpoint) ואבטחת רשת, תחום שלדבריו התעשייה התקשה להשיג. הרכישה נועדה לסגור פער משמעותי בפלטפורמה של CrowdStrike, בזמן שחברות מרחיבות את השימוש שלהן ב-AI.",
+  "key_points": [
+   "רכישת Zscaler בשווי 44 מיליארד דולר",
+   "שילוב אבטחת קצה ואבטחת רשת",
+   "סגירת פער בפלטפורמה"
+  ],
+  "names": [
+   {
+    "name": "CrowdStrike",
+    "type": "company",
+    "who": "חברת סייבר אמריקאית"
+   },
+   {
+    "name": "Zscaler",
+    "type": "company",
+    "who": "חברת אבטחת רשת בענן"
+   },
+   {
+    "name": "ברט פודברה",
+    "type": "person",
+    "who": "CFO של CrowdStrike"
+   }
+  ],
+  "why_it_matters": "עסקה בהיקף כזה מעידה על ריכוז גובר בשוק הסייבר, ומשקפת את השפעת ה-AI על אסטרטגיית המיזוגים.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts",
+  "url": "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Rafael turns to India as defense manufacturing moves closer to its overseas customers",
+  "subtitle": "The Israeli government-owned company will establish a 70%-owned joint venture with Indian manufacturer Centum Electronics. The partnership is intended to localize production and connect India more deeply to Rafael's global supply chain.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/12/24/SyitnGK7Zx/SyitnGK7Zx_0_155_2500_1408_0_large.jpg",
+  "published": "2026-12-09T11:04:30.842502+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "רפאל תקים מיזם משותף בשיעור 70% עם היצרנית ההודית Centum Electronics, כדי לייצר בהודו ולחבר אותה לשרשרת האספקה העולמית שלה.",
+  "summary": "חברת הביטחון הממשלתית רפאל תקים מיזם משותף, בשליטה של 70%, עם היצרנית ההודית Centum Electronics. לפי הכתבה, השותפות נועדה לייצר באופן מקומי ולחבר את הודו עמוק יותר לשרשרת האספקה העולמית של רפאל.",
+  "key_points": [
+   "מיזם משותף בשליטה של 70%",
+   "מטרה: ייצור מקומי בהודו",
+   "חיבור לשרשרת האספקה העולמית של רפאל"
+  ],
+  "names": [
+   {
+    "name": "רפאל",
+    "type": "company",
+    "who": "חברת ביטחון ממשלתית"
+   },
+   {
+    "name": "Centum Electronics",
+    "type": "company",
+    "who": "יצרנית הודית"
+   }
+  ],
+  "why_it_matters": "ייצור משותף עם הודו מעמיק את קשרי הביטחון ומאפשר לרפאל להתקרב ללקוחותיה.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "חשמל ב-450 מיליון שקל: העסקה הגדולה הראשונה של סטארטאפ ניהול החשמל",
+  "subtitle": "nGrid חתמה על עסקה משמעותית עם קיבוץ חצרים וערבה פאוור להקמת מתקן אגירת אנרגיה בהיקף של יותר מ־60 מגהוואט-שעה • החברה תשתמש באלגוריתם מבוסס בינה מלאכותית כדי לייעל את טעינת הסוללות בשעות שבהן החשמל זול ואת פריקתן בשעות הביקוש הגבוה",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_for%20web%20with%20AI/v1776345890/direct/%D7%A2%D7%93%D7%99_%D7%97%D7%9B%D7%9E%D7%95%D7%9F._%D7%A7%D7%A8%D7%93%D7%99%D7%98_%D7%A6%D7%99%D7%9C%D7%95%D7%9D-%D7%93%D7%A0%D7%99%D7%90%D7%9C_%D7%90%D7%93%D7%A8%D7%99__w7ck4g.jpg",
+  "published": "2026-12-09T10:59:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "nGrid חתמה על עסקה של 450 מיליון שקל עם קיבוץ חצרים וערבה פאוור להקמת מתקן אגירת אנרגיה של יותר מ-60 מגהוואט-שעה.",
+  "summary": "הסטארטאפ nGrid, ששואף להקים \"תחנת כוח\" וירטואלית, חתם על עסקה משמעותית עם קיבוץ חצרים וערבה פאוור להקמת מתקן אגירת אנרגיה בהיקף של יותר מ-60 מגהוואט-שעה. החברה תשתמש באלגוריתם מבוסס בינה מלאכותית כדי לטעון את הסוללות בשעות שבהן החשמל זול, ולפרוק אותן בשעות הביקוש הגבוה.",
+  "key_points": [
+   "עסקה בשווי של 450 מיליון שקל",
+   "יותר מ-60 מגהוואט-שעה של אגירה",
+   "אלגוריתם AI לטעינה ופריקה של סוללות"
+  ],
+  "names": [
+   {
+    "name": "nGrid",
+    "type": "company",
+    "who": "סטארטאפ לניהול חשמל"
+   },
+   {
+    "name": "קיבוץ חצרים",
+    "type": "org",
+    "who": "קיבוץ שהשתתף בעסקה"
+   },
+   {
+    "name": "ערבה פאוור",
+    "type": "company",
+    "who": "שותפה לעסקה"
+   }
+  ],
+  "why_it_matters": "אגירת אנרגיה היא תחום מרכזי בשוק החשמל הישראלי, ועסקה כזו מעידה על התקדמות של סטארטאפים בתחום.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566854",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566854",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "כדור השלג של חיים כצמן: ג'י סיטי מתחת לשווי של מיליארד שקל, והאג\"ח בתשואות זבל",
+  "subtitle": "מחריפות הירידות בניירות הערך של חברות הנדל\"ן ג'י סיטי ונורסטאר • הטריגר הנוכחי: חלוקת דיבידנד של רבע מיליארד שקל ע\"י ג'י סיטי, שנועדה לתמוך בחברה האם נורסטאר • גורם בשוק: \"חשש שקצב המימושים לא יספיק כדי להעמיד את כל המזומן הדרוש בזמן\"",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1706433203/direct/%D7%97%D7%99%D7%99%D7%9D_%D7%9B%D7%A6%D7%9E%D7%9F_%D7%9E%D7%99%D7%99%D7%A1%D7%93_%D7%95%D7%9E%D7%A0%D7%9B%D7%9C_%D7%92_%D7%99_%D7%A1%D7%99%D7%98%D7%99_%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%90%D7%A8%D7%99%D7%A7_%D7%A1%D7%95%D7%9C%D7%98%D7%9F_vohnlx.jpg",
+  "published": "2026-12-09T10:35:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מניית ג'י סיטי ירדה מתחת לשווי של מיליארד שקל, לאחר חלוקת דיבידנד של רבע מיליארד שקל שנועדה לתמוך בנורסטאר.",
+  "summary": "הירידות בניירות הערך של חברות הנדל\"ן ג'י סיטי ונורסטאר מחריפות. הטריגר הנוכחי הוא חלוקת דיבידנד של רבע מיליארד שקל של ג'י סיטי, שנועדה לתמוך בחברה האם נורסטאר. לפי גורם בשוק, יש חשש שקצב המימושים לא יספיק כדי להעמיד את כל המזומן הדרוש בזמן.",
+  "key_points": [
+   "ג'י סיטי מתחת לשווי של מיליארד שקל",
+   "דיבידנד של רבע מיליארד שקל לתמיכה בנורסטאר",
+   "חשש מקצב מימושים לא מספק"
+  ],
+  "names": [
+   {
+    "name": "ג'י סיטי",
+    "type": "company",
+    "who": "חברת נדל\"ן"
+   },
+   {
+    "name": "נורסטאר",
+    "type": "company",
+    "who": "חברה האם של ג'י סיטי"
+   },
+   {
+    "name": "חיים כצמן",
+    "type": "person",
+    "who": "בעל השליטה בקבוצה"
+   }
+  ],
+  "why_it_matters": "קשיי נזילות בחברות נדל\"ן גדולות עלולים להשפיע על איגרות החוב שלהן ועל משקיעים.",
+  "topic": "נדל\"ן"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566710",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566710",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "המכירות ברובע החדש והיוקרתי של תל אביב תקועות",
+  "subtitle": "דוחות חברות הנדל\"ן מלמדים על המצוקה שבה נמצאות החברות שבונות בשדה דב: המכירות ב־2026 צנחו, ובמיוחד ברבעון השלישי, ולבעיית זיהום הקרקע לא נראה פתרון באופק • יצאנו לבדוק מה קורה ברובע החדש והיוקרתי של תל אביב, חמש שנים לאחר תחילת שיווק הקרקעות",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796744067/800_cgczxb.jpg",
+  "published": "2026-12-09T10:00:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מכירות הדירות בשדה דב, הרובע החדש והיוקרתי של תל אביב, נתקעו, ונכנסו לירידה חדה ב-2026.",
+  "summary": "דוחות חברות הנדל\"ן מלמדים על המצוקה שבה נמצאות החברות הבונות בשדה דב: המכירות ב-2026 צנחו, ובמיוחד ברבעון השלישי. לבעיית זיהום הקרקע, לפי הכתבה, לא נראה פתרון באופק. הכתבה בודקת מה קורה ברובע, חמש שנים לאחר תחילת שיווק הקרקעות הראשונות.",
+  "key_points": [
+   "מכירות ב-2026 צנחו, במיוחד ברבעון השלישי",
+   "בעיית זיהום קרקע ללא פתרון באופק",
+   "חמש שנים מאז שיווק הקרקעות הראשונות"
+  ],
+  "names": [
+   {
+    "name": "שדה דב",
+    "type": "org",
+    "who": "רובע מגורים חדש בתל אביב"
+   }
+  ],
+  "why_it_matters": "מכירות נמוכות במיזם יוקרה מעידות על קושי בשוק הדיור היוקרתי ועל סיכון לחברות הבונות שם.",
+  "topic": "נדל\"ן"
+ },
+ {
   "id": "https://www.ice.co.il/consumerism/news/article/1140797",
   "url": "https://www.ice.co.il/consumerism/news/article/1140797",
   "source": "אייס",
@@ -1249,6 +1424,34 @@
    }
   ],
   "why_it_matters": "הכסף מתרכז בפחות חברות, וזה משנה את הסיכויים של סטארטאפים בסייבר לגיוס.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/r1x50drgql",
+  "url": "https://www.calcalistech.com/ctechnews/article/r1x50drgql",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Lynxight raises $15 million to bring AI lifeguard technology to more swimming pools",
+  "subtitle": "The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time. The new funding will support expansion in the U.S. and other markets, as the company seeks to grow beyond its existing network of 1,500 pools.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/SkPPerBx7l/SkPPerBx7l_0_0_2844_1601_0_large.jpg",
+  "published": "2026-12-08T12:00:00.197000+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Lynxight, חברה ישראלית, גייסה 15 מיליון דולר לטכנולוגיית AI שמזהה שחיינים בסיכון ומתריע למפעילי בריכות בזמן אמת.",
+  "summary": "החברה הישראלית משתמשת בראייה ממוחשבת ובבינה מלאכותית כדי לזהות שחיינים בסיכון ולהתריע למפעילי הבריכות בזמן אמת. הגיוס ימומן את ההתרחבות בארה\"ב ובשווקים נוספים, והחברה שואפת לצמוח מעבר לרשת הקיימת שלה של 1,500 בריכות.",
+  "key_points": [
+   "גיוס של 15 מיליון דולר",
+   "ראייה ממוחשבת לזיהוי שחיינים בסיכון",
+   "רשת קיימת של 1,500 בריכות"
+  ],
+  "names": [
+   {
+    "name": "Lynxight",
+    "type": "company",
+    "who": "חברה ישראלית בתחום ראייה ממוחשבת ו-AI"
+   }
+  ],
+  "why_it_matters": "טכנולוגיית בטיחות בבריכות היא שוק בעל פוטנציאל בארה\"ב ובשווקים נוספים.",
   "topic": "הייטק וסטארטאפים"
  },
  {
