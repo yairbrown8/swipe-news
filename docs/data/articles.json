@@ -1,5 +1,170 @@
 [
  {
+  "id": "https://www.ice.co.il/finance/news/article/1140843",
+  "url": "https://www.ice.co.il/finance/news/article/1140843",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "713 מיליון שקל לאנרגיה ואגירה: השותפות החדשה של הפניקס וסולאיר",
+  "subtitle": "חברת סולאיר אנרגיות מתחדשות חתמה על הסכם השקעה אסטרטגי עם הפניקס חברה לביטוח והפניקס פנסיה וגמל להעמדת עד 200 מיליון אירו לשותפות מוגבלת ייעודית לפרויקטי אנרגיה ואגירה באירופה, עם אופציה לפרויקטים באוסטרליה",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_518/rsz_615_346_13ice13032025.jpg",
+  "published": "2026-12-09T13:07:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "סולאיר חתמה על הסכם השקעה אסטרטגי עם הפניקס, שיעמיד עד 200 מיליון יורו לשותפות לפרויקטי אנרגיה ואגירה באירופה.",
+  "summary": "סולאיר אנרגיות מתחדשות חתמה על הסכם השקעה אסטרטגי עם הפניקס חברה לביטוח והפניקס פנסיה וגמל. לפי ההסכם, הפניקס תעמיד עד 200 מיליון יורו לשותפות מוגבלת ייעודית לפרויקטי אנרגיה ואגירה באירופה, עם אופציה לפרויקטים באוסטרליה. הסכום המצטבר בשקלים מוערך בכ-713 מיליון שקל.",
+  "key_points": [
+   "עד 200 מיליון יורו לשותפות ייעודית",
+   "פרויקטי אנרגיה ואגירה באירופה",
+   "אופציה לפרויקטים באוסטרליה"
+  ],
+  "names": [
+   {
+    "name": "סולאיר",
+    "type": "company",
+    "who": "חברת אנרגיות מתחדשות"
+   },
+   {
+    "name": "הפניקס",
+    "type": "company",
+    "who": "קבוצת ביטוח ופנסיה ישראלית"
+   }
+  ],
+  "why_it_matters": "השקעה של גוף פנסיוני בפרויקטי אנרגיה מעידה על מעבר של כסף ציבורי לתשתיות אנרגיה בחו\"ל.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566874",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566874",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "חוקרי רשות ניירות ערך פשטו על ברק בית השקעות במסגרת חקירה",
+  "subtitle": "חיפוש של חוקרי רשות ניירות ערך נערך במשרדי ברק בית השקעות במסגרת חקירה בחשד לעבירות בתחום ההשקעות וניירות הערך • מנכ\"ל החברה עוכב לחקירה",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1705240835/COT_Pic/800_hjnggb.jpg",
+  "published": "2026-12-09T12:21:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "חוקרי רשות ניירות ערך ערכו חיפוש במשרדי ברק בית השקעות בחשד לעבירות בתחום ההשקעות, והמנכ\"ל עוכב לחקירה.",
+  "summary": "חוקרי רשות ניירות ערך ערכו חיפוש במשרדי ברק בית השקעות, חברה בורסאית בשווי של כ-17 מיליון שקל, במסגרת חקירה בחשד לעבירות בתחום ההשקעות וניירות הערך. לפי הכתבה, המנכ\"ל של החברה עוכב לחקירה.",
+  "key_points": [
+   "חיפוש של חוקרי רשות ני\"ע במשרדי ברק",
+   "חשד לעבירות השקעות וניירות ערך",
+   "המנכ\"ל עוכב לחקירה"
+  ],
+  "names": [
+   {
+    "name": "ברק בית השקעות",
+    "type": "company",
+    "who": "חברה בורסאית בשווי של כ-17 מיליון שקל"
+   },
+   {
+    "name": "רשות ניירות ערך",
+    "type": "org",
+    "who": "הרשות המפקחת על שוק ההון"
+   }
+  ],
+  "why_it_matters": "חקירה של חברת השקעות מעלה שאלות על אמון המשקיעים בתיווך ובשוק ההון.",
+  "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/rjj8l6ulme",
+  "url": "https://www.calcalistech.com/ctechnews/article/rjj8l6ulme",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Who will be the next startup to transform healthcare in Israel?",
+  "subtitle": "Clalit and Calcalist are launching the HealthNXT 2027 competition to identify Israeli startups using AI to address pressing challenges in healthcare. Eight companies will advance to the next stage, with four finalists presenting their solutions to healthcare executives, investors and technology leaders at the AI.HEALTH conference on January 20.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/03/20/rJElTmUx3/rJElTmUx3_0_49_3000_1689_0_large.jpg",
+  "published": "2026-12-09T12:05:30.328148+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "כללית וכלכליסט משיקות את תחרות HealthNXT 2027 לאיתור סטארטאפים ישראליים שמשתמשים ב-AI לפתרון אתגרי בריאות.",
+  "summary": "כללית וכלכליסט מציגות את תחרות HealthNXT 2027, שמטרתה לאתר סטארטאפים ישראליים שמשתמשים ב-AI כדי לפתור אתגרים דחופים בבריאות. שמונה חברות יעברו לשלב הבא, וארבע מהן ייצגו את הפתרונות שלהן בפני מנהלי בריאות, משקיעים ואנשי טכנולוגיה בכנס AI.HEALTH ב-20 בינואר.",
+  "key_points": [
+   "תחרות HealthNXT 2027 לסטארטאפים ב-AI לבריאות",
+   "שמונה חברות יעברו לשלב הבא",
+   "ארבעה גמר יציגו ב-AI.HEALTH ב-20 בינואר"
+  ],
+  "names": [
+   {
+    "name": "כללית",
+    "type": "org",
+    "who": "קופת חולים"
+   },
+   {
+    "name": "כלכליסט",
+    "type": "company",
+    "who": "עיתון כלכלי"
+   }
+  ],
+  "why_it_matters": "התחרות מחברת בין סטארטאפים לגופי בריאות גדולים, ועשויה לקדם פתרונות AI בבתי החולים והקופות.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1140826",
+  "url": "https://www.ice.co.il/finance/news/article/1140826",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "מזרחי טפחות לקראת החלטת הפד הערב: השוק חושש מ-2027",
+  "subtitle": "רוב הכלכלנים צופים כי הריבית בארה\"ב תעלה הערב ל-4.25%, אך רונן מנחם, כלכלן השווקים הראשי של מזרחי טפחות, מעריך כי מוקד העניין יהיה דווקא בתחזית הריבית לשנה הבאה. ואיך כל זה משפיע על בנק ישראל?",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_621/rsz_615_346_shutterstock_2787853543.jpg",
+  "published": "2026-12-09T11:42:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "רוב הכלכלנים צופים שהפד יעלה את הריבית ל-4.25% הערב, אך מזרחי טפחות מעריך שהעניין יהיה בתחזית לשנה הבאה.",
+  "summary": "רוב הכלכלנים צופים כי הריבית בארה\"ב תעלה הערב ל-4.25%. רונן מנחם, כלכלן השווקים הראשי של מזרחי טפחות, מעריך כי מוקד העניין יהיה דווקא בתחזית הריבית לשנה הבאה. הכתבה בוחנת גם איך כל זה משפיע על בנק ישראל.",
+  "key_points": [
+   "צפי להעלאה ל-4.25% באותו ערב",
+   "מוקד העניין: תחזית הריבית לשנה הבאה",
+   "השפעה על בנק ישראל"
+  ],
+  "names": [
+   {
+    "name": "מזרחי טפחות",
+    "type": "company",
+    "who": "בנק ישראלי"
+   },
+   {
+    "name": "רונן מנחם",
+    "type": "person",
+    "who": "כלכלן השווקים הראשי של מזרחי טפחות"
+   }
+  ],
+  "why_it_matters": "תחזית הריבית האמריקאית משפיעה על שער השקל ועל החלטות הריבית בישראל.",
+  "topic": "מאקרו וכלכלה"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/g66dplg6b",
+  "url": "https://www.calcalistech.com/ctechnews/article/g66dplg6b",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Israel's restaurants are losing diners as war and rising prices reshape the industry",
+  "subtitle": "Tabit data show that restaurants focused on the dining experience suffered declines of up to 20% in customer numbers, while takeaway and delivery proved more resilient. Ontopo's figures suggest that consumers are also changing how and when they spend on eating out.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/07/S1Oku8ElXe/S1Oku8ElXe_0_0_945_532_0_large.jpg",
+  "published": "2026-12-09T11:35:08.801368+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מסעדות שמתמקדות בחוויית הישיבה איבדו עד 20% מהלקוחות, בעוד שטייק-אווי ומשלוחים עמדו טוב יותר.",
+  "summary": "לפי נתוני Tabit, מסעדות שמתמקדות בחוויית הסעודה ספגו ירידות של עד 20% במספר הלקוחות, בעוד שטייק-אווי ומשלוחים עמדו טוב יותר. נתוני Ontopo מעידים כי הצרכנים משנים גם את הדרך ואת הזמן שבו הם אוכלים בחוץ. הכתבה מקשרת את השינוי למלחמה ולעליית המחירים.",
+  "key_points": [
+   "ירידה של עד 20% במסעדות ישיבה",
+   "טייק-אווי ומשלוחים עמידים יותר",
+   "מלחמה ועליית מחירים משנים את התחום"
+  ],
+  "names": [
+   {
+    "name": "Tabit",
+    "type": "company",
+    "who": "חברת מערכות לניהול מסעדות"
+   },
+   {
+    "name": "Ontopo",
+    "type": "company",
+    "who": "פלטפורמה להזמנת מסעדות"
+   }
+  ],
+  "why_it_matters": "שינוי בהרגלי האכילה בחוץ משפיע על מסעדות, על רשתות ועל מחירי המזון לצרכן.",
+  "topic": "צרכנות"
+ },
+ {
   "id": "https://www.calcalistech.com/ctechnews/article/2ko1e4ita",
   "url": "https://www.calcalistech.com/ctechnews/article/2ko1e4ita",
   "source": "CTech",
@@ -36,6 +201,34 @@
   ],
   "why_it_matters": "עסקה בהיקף כזה מעידה על ריכוז גובר בשוק הסייבר, ומשקפת את השפעת ה-AI על אסטרטגיית המיזוגים.",
   "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://en.globes.co.il/en/article-1001566865",
+  "url": "https://en.globes.co.il/en/article-1001566865",
+  "source": "Globes English",
+  "source_id": "globes_en",
+  "title": "Tel Aviv to widen seafront promenade",
+  "subtitle": "Tel Aviv Municipality is moving ahead with plans to widen about 1.8 kilometers of the promenade, removing the eastern service road and its parking spaces.",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796807907/%D7%94%D7%93%D7%9E%D7%99%D7%94_%D7%A9%D7%9C_%D7%94%D7%98%D7%99%D7%99%D7%9C%D7%AA_%D7%91%D7%AA%D7%90_xgwrcu.jpg",
+  "published": "2026-12-09T11:14:07+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "עיריית תל אביב ממשיכה בתוכנית להרחיב את טיילת הים לאורך 1.8 ק\"מ, על ידי צמצום הכביש ברחוב הרברט סמואל ל-שני נתיבים בלבד.",
+  "summary": "עיריית תל אביב-יפו ממשיכה בתוכנית לצמצם את הכביש ברחוב הרברט סמואל ולתת יותר מקום להולכי רגל לאורך הטיילת. הכביש יצומצם לשני נתיבים, והמדרכות יורחבו מ-5 מטרים ל-16 מטרים. דרך השירות המזרחית והחניות לאורכה יוחלפו במסלול הליכה עם עצים.",
+  "key_points": [
+   "כ-1.8 ק\"מ של טיילת",
+   "המדרכות מתרחבות מ-5 ל-16 מטרים",
+   "הכביש יצומצם לשני נתיבים"
+  ],
+  "names": [
+   {
+    "name": "עיריית תל אביב-יפו",
+    "type": "org",
+    "who": "הרשות המקומית שמובילה את התוכנית"
+   }
+  ],
+  "why_it_matters": "השינוי משפיע על חניה, על תנועה ועל השימוש הציבורי בטיילת.",
+  "topic": "נדל\"ן"
  },
  {
   "id": "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts",
