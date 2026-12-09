@@ -1,5 +1,165 @@
 [
  {
+  "id": "https://www.ice.co.il/consumerism/news/article/1140861",
+  "url": "https://www.ice.co.il/consumerism/news/article/1140861",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "לא רק קרפור: אורן ספיר בדרך להשתלט על ענקית המשלוחים",
+  "subtitle": "ברקע ההערכות להנפקה בבורסה, איש העסקים אורן ספיר במגעים לרכישת ענק. העסקה המתגבשת טרם נחשפה במלואה, אך ככל שתצא לפועל היא תעניק לקבוצת ספיר דריסת רגל משמעותית בעולם האונליין",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_574/rsz_615_346_24ice25112025.jpg",
+  "published": "2026-12-09T14:51:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אורן ספיר במגעים לרכישת ענקית משלוחים, והעסקה טרם נחשפה במלואה.",
+  "summary": "לפי הכתבה, בברקע ההערכות להנפקה בבורסה, איש העסקים אורן ספיר במגעים לרכישת ענק. העסקה המתגבשת טרם נחשפה במלואה, אך אם תצא לפועל, היא תעניק לקבוצת ספיר דריסת רגל משמעותית בעולם האונליין.",
+  "key_points": [
+   "מגעים לרכישת ענקית משלוחים",
+   "העסקה טרם נחשפה במלואה",
+   "דריסת רגל משמעותית בעולם האונליין"
+  ],
+  "names": [
+   {
+    "name": "אורן ספיר",
+    "type": "person",
+    "who": "איש עסקים"
+   }
+  ],
+  "why_it_matters": "שינוי בבעלות על ענקית משלוחים משפיע על התחרות בשוק המקוון.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566891",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566891",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "הבעלים של סופר ספיר במגעים לרכישת יאנגו דלי",
+  "subtitle": "לגלובס נודע כי איש העסקים אורן ספיר מעוניין לרכוש את חברת משלוחי הסופר המהירים יאנגו דלי, שנמכרה ביוני אשתקד בעסקה שהוערכה בכ־40 מיליון דולר • המהלך מגיע על רקע תנופת ההתרחבות של קבוצת ספיר, הנערכת להנפקה בבורסה לפי שווי של כ־1.5 מיליארד שקל",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796828583/63f20ebb-4892-4e97-bd1d-060bc6133638.png",
+  "published": "2026-12-09T14:43:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אורן ספיר מעוניין לרכוש את יאנגו דלי, חברת משלוחי הסופר המהירים, בזמן שקבוצת ספיר נערכת להנפקה בבורסה בשווי של כ-1.5 מיליארד שקל.",
+  "summary": "לגלובס נודע כי איש העסקים אורן ספיר מעוניין לרכוש את חברת משלוחי הסופר המהירים יאנגו דלי, שנמכרה ביוני אשתקד בעסקה שהוערכה בכ-40 מיליון דולר. המהלך מגיע על רקע התרחבות קבוצת ספיר, שנערכת להנפקה בבורסה לפי שווי של כ-1.5 מיליארד שקל.",
+  "key_points": [
+   "עניין ברכישת יאנגו דלי",
+   "העסקה הקודמת של החברה: כ-40 מיליון דולר",
+   "קבוצת ספיר נערכת להנפקה בשווי של כ-1.5 מיליארד שקל"
+  ],
+  "names": [
+   {
+    "name": "אורן ספיר",
+    "type": "person",
+    "who": "איש עסקים, בעלים של סופר ספיר"
+   },
+   {
+    "name": "יאנגו דלי",
+    "type": "company",
+    "who": "חברת משלוחי סופר מהירים"
+   },
+   {
+    "name": "קבוצת ספיר",
+    "type": "company",
+    "who": "קבוצה שנערכת להנפקה בבורסה"
+   }
+  ],
+  "why_it_matters": "רכישה כזו תחזק את מעמדה של קבוצת ספיר בשוק המשלוחים לפני ההנפקה.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1140852",
+  "url": "https://www.ice.co.il/finance/news/article/1140852",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "ההסכם הקואליציוני נחתם אך הבורסה כבר לא חוגגת",
+  "subtitle": "בדרך כלל, התקרבות ליציבות פוליטית היא בשורה חיובית לשוק ההון. אלא שגם לאחר חתימת ההסכם הקואליציוני עם יהדות התורה, הירידות בבורסה בתל אביב נמשכות. האם המשקיעים כבר תמחרו את הקמת הממשלה החדשה - ומתחילים לבחון את המחיר הכלכלי שלה?",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_629/rsz_615_346_F261027AVS809.jpg",
+  "published": "2026-12-09T14:16:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "הסכם הקואליציה עם יהדות התורה נחתם, אך הירידות בבורסה בתל אביב נמשכות, והמשקיעים מתחילים לבחון את המחיר הכלכלי של הממשלה.",
+  "summary": "בדרך כלל התקרבות ליציבות פוליטית היא בשורה חיובית לשוק ההון. אלא שגם לאחר חתימת ההסכם הקואליציוני עם יהדות התורה, הירידות בבורסה בתל אביב נמשכות. לפי הכתבה, המשקיעים כבר תמחרו את הקמת הממשלה, ומתחילים לבחון את המחיר הכלכלי שלה.",
+  "key_points": [
+   "הירידות נמשכות אחרי חתימת ההסכם",
+   "המשקיעים כבר תמחרו את הקמת הממשלה",
+   "המחיר הכלכלי של הממשלה נבחן"
+  ],
+  "names": [
+   {
+    "name": "יהדות התורה",
+    "type": "org",
+    "who": "מפלגה חרדית שחתמה על הסכם קואליציוני"
+   }
+  ],
+  "why_it_matters": "המחיר הכלכלי של הממשלה עשוי להשפיע על ההשקעות ועל מחירי הנכסים בישראל.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/r4teqb8nl",
+  "url": "https://www.calcalistech.com/ctechnews/article/r4teqb8nl",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Former Meta security chief Guy Rosen joins Check Point's board",
+  "subtitle": "Rosen, who served as Meta's first chief information security officer and later led product strategy in several areas, is joining the Israeli cybersecurity company's board. His appointment follows his recent addition to the board of healthtech startup Hello Heart.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/06/H1kU4pGgmg/H1kU4pGgmg_0_0_1280_721_0_large.jpg",
+  "published": "2026-12-09T14:05:17.871686+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "גיא רוזן, לשעבר ה-CISO הראשון של Meta, מצטרף לדירקטוריון צ'ק פוינט.",
+  "summary": "גיא רוזן, שכיהן כ-CISO הראשון של Meta ומאוחר יותר הוביל אסטרטגיית מוצר בתחומים שונים, מצטרף לדירקטוריון צ'ק פוינט. מינויו מגיע לאחר שנוסף לדירקטוריון של סטארטאפ הבריאות הדיגיטלית Hello Heart.",
+  "key_points": [
+   "מצטרף לדירקטוריון צ'ק פוינט",
+   "לשעבר ה-CISO הראשון של Meta",
+   "חבר גם בדירקטוריון של Hello Heart"
+  ],
+  "names": [
+   {
+    "name": "גיא רוזן",
+    "type": "person",
+    "who": "לשעבר CISO ראשון של Meta"
+   },
+   {
+    "name": "צ'ק פוינט",
+    "type": "company",
+    "who": "חברת סייבר ישראלית"
+   },
+   {
+    "name": "Hello Heart",
+    "type": "company",
+    "who": "סטארטאפ בתחום הבריאות הדיגיטלית"
+   }
+  ],
+  "why_it_matters": "מינוי של בכיר אבטחה לשעבר ממטא לדירקטוריון מעיד על הדגש של צ'ק פוינט על אבטחה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566725",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566725",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "בסייבר מאנדיי רכישות הישראלים זינקו, אבל השבוע הסתכם בירידות",
+  "subtitle": "גלובס מציג מדד הבוחן את היקף הקניות בכרטיסי אשראי בישראל • נתוני הפניקס גמא מצביעים על ירידה במחזורי הקניות ברוב ענפי הצריכה, למעט ענף המזון",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1634831189/direct/shutterstock_1578853621_pip5wc.jpg",
+  "published": "2026-12-09T13:47:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אחרי מבצעי נובמבר ובסייבר מאנדיי, מחזורי הקניות בישראל ירדו בשבוע הראשון של דצמבר, למעט ענף המזון.",
+  "summary": "חודש נובמבר התאפיין בריבוי מבצעים, שהוביל להקדמת הרכישות, ולכך שהשבוע הראשון של דצמבר הסתכם בירידה במחזורי הקניות. לפי נתוני הפניקס גמא, המחזורים ירדו ברוב ענפי הצריכה, למעט ענף המזון.",
+  "key_points": [
+   "ירידה במחזורי הקניות בשבוע הראשון של דצמבר",
+   "הקדמת רכישות בגלל מבצעי נובמבר",
+   "המזון היה הענף היחיד שלא ירד"
+  ],
+  "names": [
+   {
+    "name": "הפניקס גמא",
+    "type": "company",
+    "who": "נתוני מחזורי הקניות בהם השתמשה הכתבה"
+   }
+  ],
+  "why_it_matters": "ירידה במחזורי הקניות מעידה על שינוי בהתנהגות הצרכנים לקראת סוף השנה.",
+  "topic": "צרכנות"
+ },
+ {
   "id": "https://www.ice.co.il/finance/news/article/1140843",
   "url": "https://www.ice.co.il/finance/news/article/1140843",
   "source": "אייס",
@@ -1132,6 +1292,33 @@
   ],
   "why_it_matters": "שיעור היציאה הנמוך מעיד על שינוי בהתנהגות העובדים, ועל הקשיים לפתור את צמצום כוח האדם בענקיות הטכנולוגיה.",
   "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84bzhjS1hNUlR0U1c0dzl3TXppVUlESFotUVRXdHUzSDVkRGotb0dzQURjV3lORFJzeGVDcnJkQ1p2SWRiNkU3WktuTEJPdXhpajBTU2RXLUJsU3A4UGZmdGEyUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84bzhjS1hNUlR0U1c0dzl3TXppVUlESFotUVRXdHUzSDVkRGotb0dzQURjV3lORFJzeGVDcnJkQ1p2SWRiNkU3WktuTEJPdXhpajBTU2RXLUJsU3A4UGZmdGEyUQ?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "לאחר ירידה קלה ברבעון השני - מור גמל מעלה את תחזית הרווח",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-08T17:38:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "מור גמל מעלה את תחזית הרווח שלה לאחר ירידה קלה ברבעון השני.",
+  "summary": "",
+  "key_points": [
+   "העלאת תחזית הרווח",
+   "ירידה קלה ברבעון השני"
+  ],
+  "names": [
+   {
+    "name": "מור גמל",
+    "type": "company",
+    "who": "חברת גמל ופנסיה"
+   }
+  ],
+  "why_it_matters": "העלאת תחזית רווח של גוף פנסיוני משפיעה על ההערכות לגבי החברה.",
+  "topic": "שוק ההון"
  },
  {
   "id": "https://www.calcalistech.com/ctechnews/article/s1smo3slqx",
