@@ -40,5 +40,12 @@ for s in sums:
     if full and (not s.get("summary") or overlap(s["summary"], a["subtitle"]) > 0.6):
         problems.append(f"[{t}] summary is missing or repeats the subtitle: add details from the full text")
 
+META = ("הכתבה מציינת", "לפי הכתבה", "הכתבה עוסקת", "הכתבה מתארת", "בכתבה מצוין", "הכתבה מזכירה")
+for s in sums:
+    text = " ".join([s.get("essence") or "", s.get("summary") or ""] + list(s.get("key_points") or []))
+    hit = [m for m in META if m in text]
+    if hit:
+        problems.append(f"[{s.get('id')}] describes the article ('{hit[0]}') instead of stating the facts: write what was actually said")
+
 print("\n".join(problems) if problems else "OK")
 sys.exit(1 if problems else 0)
