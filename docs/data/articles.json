@@ -1,5 +1,184 @@
 [
  {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001567126",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001567126",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "אליסף פרץ ושרון שרעבי הצביעו בניגוד לעמדת סיעתם. מה קורה עכשיו?",
+  "subtitle": "ההצבעה של שני הח\"כים נגד הממשלה בהצבעת האמון הביא רבים לקרוא להכריז עליהם כח\"כים פורשים • אבל איך נראית הדרך לשם, ומה יקרה אם המהלך יצליח? • המשרוקית של גלובס",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796920289/D_ST4293_3_ubkkk3.jpg",
+  "published": "2026-12-10T20:35:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "שני חברי הכנסת אליסף פרץ ושרון שרעבי הצביעו נגד הממשלה בהצבעת האמון, בניגוד לעמדת סיעותיהם, וקוראים להכריז עליהם כפורשים.",
+  "summary": "לפי החוק, פרישה כוללת הצבעה בניגוד לעמדת הסיעה בהצבעת אמון, אך אין הגדרה מלאה לתנאי הפרישה. ההכרזה נעשית על ידי ועדת הכנסת, וח\"כ שהוכרז כפורש זכאי לערער לבית המשפט המחוזי בירושלים. פורש לא יכול להתמודד ברשימה קיימת, לכהן כשר או סגן שר בכנסת הנוכחית, או להקים סיעה חדשה. בעבר הוכרזו כפורשים אורלי לוי-אבקסיס ב-2017 ועמיחי שיקלי ב-2022.",
+  "key_points": [
+   "הוגדר כפרישה: הצבעה נגד הסיעה בהצבעת אמון",
+   "סנקציות: אין התמודדות ברשימה קיימת, אין כהונה כשר",
+   "דוגמאות: אורלי לוי-אבקסיס (2017) ועמיחי שיקלי (2022)"
+  ],
+  "names": [
+   {
+    "name": "אליסף פרץ",
+    "type": "person",
+    "who": "חבר כנסת מסיעת ישר"
+   },
+   {
+    "name": "שרון שרעבי",
+    "type": "person",
+    "who": "חברת כנסת מסיעת ישראל ביתנו"
+   },
+   {
+    "name": "אורלי לוי-אבקסיס",
+    "type": "person",
+    "who": "חברת כנסת שהוכרזה כפורשת ב-2017"
+   },
+   {
+    "name": "עמיחי שיקלי",
+    "type": "person",
+    "who": "חבר כנסת שהוכרז כפורש ב-2022"
+   }
+  ],
+  "why_it_matters": "ההכרעה תקבע אם שני הח\"כים יוכרזו כפורשים, מה שיגביל את יכולתם להתמודד בבחירות הבאות ולשמש כשרים.",
+  "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://www.themarker.com/wallstreet/2026-12-10/ty-article/.premium/000001a2-615d-ddd5-afe6-7bdf71ac0000",
+  "url": "https://www.themarker.com/wallstreet/2026-12-10/ty-article/.premium/000001a2-615d-ddd5-afe6-7bdf71ac0000",
+  "source": "TheMarker",
+  "source_id": "themarker",
+  "title": "הואנג מעיד בקונגרס בפעם השלישית בשבועיים — ומבטיח להדק פיקוח על יצוא שבבים",
+  "subtitle": "מנכ\"ל אנבידיה מעיד בפני חברי ועדת המודיעין של בית הנבחרים מאחורי דלתיים סגורות ■ בין הצעדים שחשף הואנג לפני השימוע: ביצוע בדיקות פיזיות תקופתיות כדי לוודא שהטכנולוגיה שמכרה אנבידיה נמצאת במקום הנכון",
+  "image": "https://img.haarets.co.il/bs/000001a2-6184-ddd5-afe6-7bd6a3ca0000/94/91/9f825e974472adfe6717f5cfa1af/921006.jpg?width=900",
+  "published": "2026-12-10T20:23:24+00:00",
+  "paywalled": true,
+  "headline_only": false,
+  "essence": "מנכ\"ל אנבידיה ג'נסן הואנג מעיד בפני ועדת המודיעין של בית הנבחרים בפעם השלישית בשבועיים, ומבטיח להדק את הפיקוח על יצוא שבבים.",
+  "summary": "הואנג מעיד מאחורי דלתיים סגורות. בין הצעדים שחשף לפני השימוע: בדיקות פיזיות תקופתיות כדי לוודא שהשבבים שמכרה אנבידיה נמצאים במקום הנכון.",
+  "key_points": [
+   "שלישית העדות בקונגרס תוך שבועיים",
+   "בדיקות פיזיות תקופתיות לשבבים שנמכרו"
+  ],
+  "names": [
+   {
+    "name": "ג'נסן הואנג",
+    "type": "person",
+    "who": "מנכ\"ל אנבידיה"
+   },
+   {
+    "name": "אנבידיה",
+    "type": "company",
+    "who": "חברת שבבים אמריקאית"
+   }
+  ],
+  "why_it_matters": "פיקוח הדוק על יצוא שבבים משפיע ישירות על יכולת החברות הסיניות לרכוש שבבי AI מתקדמים, ועל עתיד המסחר של אנבידיה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FamxzYzVZMmRMZmFjMEdCb1hoRG1kVngzOVJib1hPem9JMHQwMEs2dzU4eG5oVzJTcXh5TnpEWURDMEUzNW5idlc1WG1RVC1kQ01kQVNhVmJHWmp1UUJsMzZtcDh4YVlh?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FamxzYzVZMmRMZmFjMEdCb1hoRG1kVngzOVJib1hPem9JMHQwMEs2dzU4eG5oVzJTcXh5TnpEWURDMEUzNW5idlc1WG1RVC1kQ01kQVNhVmJHWmp1UUJsMzZtcDh4YVlh?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "ממשלת איזנקוט יוצאת לדרך: אושרה ברוב של 58 ח\"כים",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-10T20:16:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "גדי איזנקוט",
+    "type": "person",
+    "who": "ראש הממשלה, ממשלה ה-38"
+   }
+  ],
+  "why_it_matters": "",
+  "topic": "מאקרו וכלכלה"
+ },
+ {
+  "id": "https://www.themarker.com/consumer/2026-12-10/ty-article/.premium/000001a2-6160-d619-adb3-7d7a8c800000",
+  "url": "https://www.themarker.com/consumer/2026-12-10/ty-article/.premium/000001a2-6160-d619-adb3-7d7a8c800000",
+  "source": "TheMarker",
+  "source_id": "themarker",
+  "title": "לאחר חמש שנים: נדחתה התביעה הייצוגית נגד שופרסל בעקבות הפעלת האתר המוזל לציבור החרדי",
+  "subtitle": "התביעה הוגשה בעקבות חשיפת קיומו של אתר האינטרנט \"ישיר למהדרין\", שהציע מוצרים במחיר מוזל ביחס לאתר שופרסל אונליין ■ לפי השופט, ההבדלים בין האתרים נבעו משיקולים עסקיים לגיטימיים, ובהם \"ביקוש, מגוון המוצרים ומאפייני קהל היעד של כל אתר\"",
+  "image": "https://img.haarets.co.il/bs/000001a2-6173-dae2-a9af-6d7bb5010000/34/4f/4e7276114a4a9196506c626da13e/434477.jpg?width=900",
+  "published": "2026-12-10T20:06:17+00:00",
+  "paywalled": true,
+  "headline_only": false,
+  "essence": "בית המשפט דחה תביעה ייצוגית נגד שופרסל, שהואשמה בהפעלת האתר \"ישיר למהדרין\" במחירים זולים יותר מאתר שופרסל אונליין, לאחר חמש שנים.",
+  "summary": "השופט קבע שההבדלים בין שני האתרים נבעו משיקולים עסקיים לגיטימיים, כמו ביקוש, מגוון מוצרים ומאפייני קהל היעד של כל אתר. התביעה הוגשה לאחר שנחשף קיומו של האתר, שהציע מוצרים זולים יותר מאשר האתר המרכזי.",
+  "key_points": [
+   "התביעה הוגשה לפני חמש שנים",
+   "השופט קבע שההבדלים נבעו משיקולים עסקיים לגיטימיים"
+  ],
+  "names": [
+   {
+    "name": "שופרסל",
+    "type": "company",
+    "who": "רשת שיווק ישראלית"
+   },
+   {
+    "name": "ישיר למהדרין",
+    "type": "company",
+    "who": "אתר מסחר אלקטרוני של שופרסל, מיועד לציבור החרדי"
+   }
+  ],
+  "why_it_matters": "ההכרעה מחזקת את הגמישות של רשתות להפריד בין אתרים עם מחירים ומוצרים שונים לקהלי יעד שונים, כל עוד ההבדלים מוצדקים עסקית.",
+  "topic": "צרכנות"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/9q2uljqxm",
+  "url": "https://www.calcalistech.com/ctechnews/article/9q2uljqxm",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"Mastercard is used to being the whale. Suddenly, there is a much bigger creature\"",
+  "subtitle": "Eyal Paz says the arrival of AI agents has changed the balance of power between payment networks and technology giants such as Meta, Google and OpenAI. The company is racing to adapt its infrastructure to a new era of autonomous shopping.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/09/r1fqo1PeXl/r1fqo1PeXl_0_59_2000_1126_0_large.jpg",
+  "published": "2026-12-10T19:37:39.030757+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "בראיון עם נציג Mastercard בישראל, איתי פז: סוכני AI שקונים בשם הצרכנים משנים את מאזן הכוחות מול ענקיות כמו Meta, Google ו-OpenAI, והחברה מתאימה את התשתית לקניות אוטונומיות.",
+  "summary": "המודל הבנקאי של ארבעה צדדים (לקוח, סוחר, בנק מנפיק וחברת סליקה) עומד לפני האתגר הגדול ביותר, כשסוכני AI מבצעים רכישות בשם צרכנים. השאלה היא מי מאשר את העסקה ומי אחראי כשמשהו משתבש. לפי הראיון, ערך החברה נובע מאמון בין הצדדים, וכללי המערכת קובעים מי מחזיר כסף במקרה של מרמה או אתר שלא מספק את המוצר. בנושא הקוונטום, האיום על קריפטו מורכב יותר מאשר על כרטיסי אשראי.",
+  "key_points": [
+   "מודל ארבעה צדדים: לקוח, סוחר, מנפיק וחברת סליקה",
+   "סוכני AI מעלים שאלת אחריות ואישור עסקאות",
+   "איום הקוונטום מורכב יותר לקריפטו מאשר לכרטיסי אשראי"
+  ],
+  "names": [
+   {
+    "name": "איתי פז",
+    "type": "person",
+    "who": "נציג Mastercard בישראל"
+   },
+   {
+    "name": "Mastercard",
+    "type": "company",
+    "who": "חברת תשלומים אמריקאית, עוסקת בשירותים לעסקים"
+   },
+   {
+    "name": "Meta",
+    "type": "company",
+    "who": "חברת הענק של פייסבוק ואינסטגרם"
+   },
+   {
+    "name": "Google",
+    "type": "company",
+    "who": "ענקית הטכנולוגיה האמריקאית"
+   },
+   {
+    "name": "OpenAI",
+    "type": "company",
+    "who": "חברת הבינה המלאכותית שיצרה את ChatGPT"
+   }
+  ],
+  "why_it_matters": "אם סוכני AI יבצעו רכישות בשם הצרכנים, מי שיחזיק בתשתית האישור והסליקה יקבע את הכללים, והשאלה מי יקבל את התשלום ומי ישא באחריות תהיה מרכזית.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZSllWTHJIYUh6MTVsdUtyOVE1bG9BRjBGWU9ZT0VNQVY0ZTVHWWxmVXhqUkhvOXNETzBMWFFZVEUwLXVOOVB0ajVLNnkyZjhpdmlSTm9YRkY1dlNlTTgyNk9rMGo5UEhrY280?oc=5",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZSllWTHJIYUh6MTVsdUtyOVE1bG9BRjBGWU9ZT0VNQVY0ZTVHWWxmVXhqUkhvOXNETzBMWFFZVEUwLXVOOVB0ajVLNnkyZjhpdmlSTm9YRkY1dlNlTTgyNk9rMGo5UEhrY280?oc=5",
   "source": "כלכליסט",
@@ -460,6 +639,30 @@
    }
   ],
   "why_it_matters": "ההכרעה תקבע אם חברות משלוחים גדולות יידרשו לשאת באחריות לתנאי העסקה של שליחים, ותשפיע על מודל הקבלנים שאמזון משתמשת בו.",
+  "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4cGoxUTZ3U054Z19Db1lGd1BEaVZZRWw5QUtMV0JNa0dkQmZLQlJYSm52a1FYd2dGMzFNMUJ6Y2VUdGd0YUhXQ1pRN2JpVFIwU1RucmpBWWNHbVJPUVlYNXJIc0J6VHha?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4cGoxUTZ3U054Z19Db1lGd1BEaVZZRWw5QUtMV0JNa0dkQmZLQlJYSm52a1FYd2dGMzFNMUJ6Y2VUdGd0YUhXQ1pRN2JpVFIwU1RucmpBWWNHbVJPUVlYNXJIc0J6VHha?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "לשופטים נמאס לשאת לבד באחריות להתמשכות משפט נתניהו",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-10T14:15:06+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "בנימין נתניהו",
+    "type": "person",
+    "who": "ראש הממשלה לשעבר, משפטו מתמשך"
+   }
+  ],
+  "why_it_matters": "",
   "topic": "משפט ורגולציה"
  },
  {
