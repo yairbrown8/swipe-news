@@ -1,5 +1,76 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/zh1a37ji2",
+  "url": "https://www.calcalistech.com/ctechnews/article/zh1a37ji2",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "“We'll start out with almost nothing”: Intel faces another year of server CPU shortages",
+  "subtitle": "CFO David Zinsner says Intel has depleted its finished-goods inventory and will need to rebuild supplies while expanding production. Even a doubling of Granite Rapids output will not fully close the gap with demand.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/18/BkTMZ9Ksle/BkTMZ9Ksle_0_1024_3000_1689_0_large.jpg",
+  "published": "2026-12-11T13:45:29.947849+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אינטל מודיעה שמלאי המעבדים לשרתים כמעט אזל, ושהמחסור יימשך עד מחצית 2027, גם אחרי הכפלת הייצור של Granite Rapids.",
+  "summary": "בכנס Barclays אמר CFO של אינטל, דיוויד זינסנר, שהחברה נכנסת לשנה עם מלאי מוגמר כמעט ריק, ושהיא תכפיל את ייצור Granite Rapids, אבל זה עדיין לא יספיק לביקוש. המחסור צפוי להימשך במחצית הראשונה, והקלה צפויה במחצית השנייה, כשתגדל הקיבולת באורגון ותשתפר הזמינות של המצעים. הביקוש גדל לאורך 2026 בזכות שימוש גובר בסוכני AI ובעומסי הסקה, וחלק גדול ממנו כבר מכוסה בהסכמים ארוכי טווח. להגדלת הייצור מתוכננים תוספות ב-Intel 3 באירלנד ושכבות ייצור בארה\"ב.",
+  "key_points": [
+   "מלאי מעבדי השרת כמעט אזל לפני שנת 2027",
+   "הכפלת ייצור Granite Rapids עדיין לא תספיק",
+   "הקלה צפויה רק במחצית השנייה של 2027"
+  ],
+  "names": [
+   {
+    "name": "אינטל",
+    "type": "company",
+    "who": "יצרנית שבבים אמריקאית"
+   },
+   {
+    "name": "דיוויד זינסנר",
+    "type": "person",
+    "who": "CFO של אינטל"
+   }
+  ],
+  "why_it_matters": "המחסור בשבבי שרתים מגביל את יכולת מרכזי הנתונים להתרחב בזמן שהביקוש לבינה מלאכותית עולה, וזה משפיע על כל שרשרת האספקה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001566792",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001566792",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "האיש שמאחורי הסנקציות נגד איראן מתריע: לישראל יש שנתיים להיערך",
+  "subtitle": "80% מהדמוקרטים מחזיקים בעמדה שלילית כלפי ישראל, והקריאות להטלת סנקציות מתרחבות גם במחנה המתון • חוקרים אמריקאים, ובהם מיאד מאלקי, ממעצבי הסנקציות נגד איראן, משרטטים תרחיש עתידי שבו נשיא דמוקרטי נכנס לבית הלבן ב-2029 וההגבלות על ההתנחלויות יתגלגלו לפגיעה במשק הישראלי כולו • זו חבילת הסנקציות שמחכה במגירה",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796818449/%D7%A1%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA_pfacgu.png",
+  "published": "2026-12-11T13:30:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "ניצחון הדמוקרטים בבחירות האמצע מגביר את הסיכוי להטלת סנקציות אמריקאיות על חברות ואזרחים ישראלים, לפי תרחיש שמציגים חוקרים ב-FDD לשנת 2029.",
+  "summary": "חוקרים ב-FDD, ובהם מיאד מאלקי, לשעבר בכיר במשרד האוצר האמריקאי ומי שניסח חבילות סנקציות נגד יותר מ-5,000 אנשים וגופים, מתארים תרחיש שבו נשיא דמוקרטי ייכנס לבית הלבן ב-2029. לפי התרחיש, הצו שחתם ביידן בפברואר 2024, ושבוטל על ידי טראמפ, יחודש, ואחריו הסנקציות עשויות להתרחב בארבעה שלבים, החל מחברות ואנשים בפעילות כלכלית בהתנחלויות. בדברי מאלקי מוערך שהחידוש יהיה באותו נוסח או מחמיר מעט. בעבר, בתוך 72 שעות מהטלת הסנקציות, הקפיא בנק לאומי חשבונות של אחד הגורמים ברשימה.",
+  "key_points": [
+   "סנקציות אפשריות על ישראלים בתרחיש של 2029",
+   "הצו של ביידן מ-2024 עשוי לחזור",
+   "בנק לאומי הקפיא חשבון של גורם ברשימה ב-2024"
+  ],
+  "names": [
+   {
+    "name": "מיאד מאלקי",
+    "type": "person",
+    "who": "בכיר לשעבר במשרד האוצר האמריקאי, עמית בכיר ב-FDD"
+   },
+   {
+    "name": "FDD",
+    "type": "org",
+    "who": "קרן אמריקאית להגנה על דמוקרטיות"
+   },
+   {
+    "name": "בנק לאומי",
+    "type": "company",
+    "who": "בנק ישראלי"
+   }
+  ],
+  "why_it_matters": "סנקציות על חברות ישראליות היו משנות את הפעילות הפיננסית של הבנקים ושל החברות הפועלות מעבר לקו הירוק, וכבר נבחנות בשורה של תרחישים.",
+  "topic": "משפט ורגולציה"
+ },
+ {
   "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-64a7-d770-afb7-e4afecbe0000",
   "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-64a7-d770-afb7-e4afecbe0000",
   "source": "TheMarker",
@@ -362,6 +433,30 @@
   "topic": "עסקים ותאגידים"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ROERCTmtIaU5mazNoN1d3X1U0WjcxQVlHS2xNSXBESFRXeHNQS1hsZXJ0RTE0Ymk2ZjBpUHY2SUVVWUhzbkx4NWV6MUx3NWZFcDRWN2tWTkZHbkxEMXBvakNvQ2VFTmlLeVE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ROERCTmtIaU5mazNoN1d3X1U0WjcxQVlHS2xNSXBESFRXeHNQS1hsZXJ0RTE0Ymk2ZjBpUHY2SUVVWUhzbkx4NWV6MUx3NWZFcDRWN2tWTkZHbkxEMXBvakNvQ2VFTmlLeVE?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "בדרך לבורסה: דוד אזולאי במגעים לרכישת שלד בורסאי לפי שווי של 150 מיליון שקל",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-11T09:22:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "דוד אזולאי במגעים לרכישת שלד בורסאי בשווי של 150 מיליון שקל, כדי להיכנס לבורסה.",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "דוד אזולאי",
+    "type": "person",
+    "who": "איש עסקים ישראלי"
+   }
+  ],
+  "why_it_matters": "",
+  "topic": "שוק ההון"
+ },
+ {
   "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-63b0-dae2-a9af-6ffa195a0000",
   "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-63b0-dae2-a9af-6ffa195a0000",
   "source": "TheMarker",
@@ -384,6 +479,35 @@
   ],
   "why_it_matters": "בנקים שמחזיקים פחות הון יכולים להעניק יותר אשראי, אבל יש בכך גם סיכון לייצוב המערכת הבנקאית.",
   "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-11T07:36:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות בהיקף של 430 מיליון שקל.",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "פרטנר",
+    "type": "company",
+    "who": "חברת תקשורת ישראלית"
+   },
+   {
+    "name": "שירות הביטחון הכללי",
+    "type": "org",
+    "who": "השב\"כ"
+   }
+  ],
+  "why_it_matters": "",
+  "topic": "עסקים ותאגידים"
  },
  {
   "id": "https://www.geektime.co.il/israeli-uses-claude-to-get-encrypted-files-back/",
@@ -668,6 +792,35 @@
   ],
   "why_it_matters": "המודל מאפשר לגופי מימון לנעול מכשיר יקר, מה שמגדיל את הסיכון של הלקוח וגם את כוח הגופים המממנים עליו.",
   "topic": "צרכנות"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51djgxcjJPTnpraXFrN0VyQlV4ZnVVczVxUUhJR2xvbzlJT3VMRjdjekRGYVpUaEc5Q3FGOFVTUmlKWUVhYjVhZUFfU295c1VSTDNvWG95WGlVc1NTdFBPMlc3VnpGTVM4MGtr?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51djgxcjJPTnpraXFrN0VyQlV4ZnVVczVxUUhJR2xvbzlJT3VMRjdjekRGYVpUaEc5Q3FGOFVTUmlKWUVhYjVhZUFfU295c1VSTDNvWG95WGlVc1NTdFBPMlc3VnpGTVM4MGtr?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "לא הרומן הפיל את ג'נסן הואנג, אלא אובדן האמון",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-11T06:23:01+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "לפי כלכליסט, לא הרומן הוא שהפיל את ג'נסן הואנג, אלא אובדן האמון.",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "ג'נסן הואנג",
+    "type": "person",
+    "who": "מנכ\"ל אנבידיה"
+   },
+   {
+    "name": "אנבידיה",
+    "type": "company",
+    "who": "חברת שבבים אמריקאית"
+   }
+  ],
+  "why_it_matters": "",
+  "topic": "הייטק וסטארטאפים"
  },
  {
   "id": "https://www.globes.co.il/news/article.aspx?did=1001567136",
@@ -1083,6 +1236,40 @@
   ],
   "why_it_matters": "הממשלה החדשה נכנסת לתפקיד עם רוב של 8 קולות בלבד, והיא תצטרך לשמור עליו לאורך כהונתה.",
   "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96cU1pWHFVRlh6ZEJRa1FmZDhrVmp3WVhxNDZxSmF4bnBmOFhLblJyYkhpMFk1S21zVGFROVZ5cXZULVItcFd4RGpqSkNPQ2pKb250Q2loQkZHWEVXOW50dUNvRQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96cU1pWHFVRlh6ZEJRa1FmZDhrVmp3WVhxNDZxSmF4bnBmOFhLblJyYkhpMFk1S21zVGFROVZ5cXZULVItcFd4RGpqSkNPQ2pKb250Q2loQkZHWEVXOW50dUNvRQ?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "לא רק מגדל: גם כלל במגעים לרכישת 20% מפעילות המגורים להשכרה של אשטרום",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-11T04:00:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "כלל במגעים לרכישת 20% מפעילות המגורים להשכרה של אשטרום, לאחר עסקה דומה מול מגדל.",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "כלל",
+    "type": "company",
+    "who": "קבוצת ביטוח ופיננסים ישראלית"
+   },
+   {
+    "name": "אשטרום",
+    "type": "company",
+    "who": "חברת נדל\"ן ישראלית"
+   },
+   {
+    "name": "מגדל",
+    "type": "company",
+    "who": "קבוצת ביטוח ופיננסים ישראלית"
+   }
+  ],
+  "why_it_matters": "",
+  "topic": "נדל\"ן"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVUYzdkhoWFFUUE1vUTNnOHAtZ3RWX0YwRFpXbk8yRllYc1ljTHgzeUxhMzMyWDB3QTQzdlh6blYwNE5lb1ZFNHlNR1BaXzFmX3gwSUgtLWdkRmZlS1g4ZUhNVVJwTldqNEJR?oc=5",
