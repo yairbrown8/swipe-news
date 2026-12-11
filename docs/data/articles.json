@@ -1,5 +1,148 @@
 [
  {
+  "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-63b0-dae2-a9af-6ffa195a0000",
+  "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-63b0-dae2-a9af-6ffa195a0000",
+  "source": "TheMarker",
+  "source_id": "themarker",
+  "title": "הבנק הפדרלי אישר את הפחתת דרישות ההון מהבנקים בארה\"ב",
+  "subtitle": "ההקלה הרגולטורית צפויה להפחית את ההון המוחזק במערכת הבנקאית ב-82 מיליארד דולר - ולשחרר יותר כסף להלוואות והשקעות ■ התקנות החדשות אושרו בהצבעה מפולגת של ארבעה מול שלושה במועצת הנגידים של הבנק הפדרלי ■ המתנגדים כולם היו מי שמונו בידי נשיאים דמוקרטיים",
+  "image": "https://img.haarets.co.il/bs/000001a2-6405-ddd5-afe6-7fd7aaf60000/31/ce/acc2ac124b499c1aba8b63373b4d/196214-2.jpg?width=900",
+  "published": "2026-12-11T07:38:34+00:00",
+  "paywalled": true,
+  "headline_only": false,
+  "essence": "הבנק הפדרלי של ארה\"ב אישר הפחתה של דרישות ההון מהבנקים, בהיקף של 82 מיליארד דולר, כדי לשחרר כסף להלוואות והשקעות, בהחלטה שאושרה ברוב של 4 מול 3.",
+  "summary": "",
+  "key_points": [],
+  "names": [
+   {
+    "name": "הבנק הפדרלי",
+    "type": "org",
+    "who": "הבנק המרכזי של ארה\"ב"
+   }
+  ],
+  "why_it_matters": "בנקים שמחזיקים פחות הון יכולים להעניק יותר אשראי, אבל יש בכך גם סיכון לייצוב המערכת הבנקאית.",
+  "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://www.geektime.co.il/israeli-uses-claude-to-get-encrypted-files-back/",
+  "url": "https://www.geektime.co.il/israeli-uses-claude-to-get-encrypted-files-back/",
+  "source": "גיקטיים",
+  "source_id": "geektime",
+  "title": "בלי שקל לתוקפים: מפתח ישראלי הציל 130 גיגה-בייט ממתקפת כופר בעזרת קלוד",
+  "subtitle": "מתקפות כופר עלולות להיות מכה נוראית לקורבנות, שצריכים להחליט אם לפתוח את הארנק כדי אולי לקבל בחזרה מידע חשוב או לסרב לשלם ולדעת שהמידע שלהם יוצפן לנצח. אבל במקרה של מפתח ישראלי, שיתוף פעולה שלו ושל קלוד הצליח להחזיר לו מידע, שהוא חשב שלא יראה שוב לעולם. \"להחזיק טרה-בייט של זבל מוצפן זה בזבוז מקום\"",
+  "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/varun-gaba-jokxn-4kogA-unsplash-1024x790.jpg",
+  "published": "2026-12-11T07:35:45+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מפתח ישראלי, אורי הלוי, שחזר כ-130 גיגה-בייט מתוך 167.4 גיגה-בייט שהוצפנו בהתקפת כופר של LockBit 3.0, בעזרת Claude Opus 5, בלי לשלם לתוקפים.",
+  "summary": "ההתקפה התרחשה ביוני 2024, וכ-84 אלף קבצים ננעלו. לא היו גיבויים לחלק מהקבצים, והמפתח ויתר בשלב מסוים ומחק חלק מהם. שנתיים וחצי מאוחר יותר, בעזרת Claude Opus 5, הצליח לשחזר כ-77% מהמידע המוצפן. לפי הדיווח, כופרה מצפינה את הקובץ בחלקים ולא בשלמותו, ומפתחות של התוקפים לא היו ייחודיים לכל קובץ. הלקח שמפורסם הוא לא למחוק קבצים מוצפנים, ולשמור גיבוי קר.",
+  "key_points": [
+   "שחזור של כ-130 גיגה-בייט מתוך 167.4 גיגה-בייט",
+   "כ-25 אלף קבצים שוחזרו מתוך יותר מ-84 אלף",
+   "הלקח: לא למחוק קבצים מוצפנים, לשמור גיבוי קר"
+  ],
+  "names": [
+   {
+    "name": "אורי הלוי",
+    "type": "person",
+    "who": "מפתח ישראלי שנפגע מהתקפת כופר"
+   },
+   {
+    "name": "LockBit 3.0",
+    "type": "org",
+    "who": "קבוצת תוכנת כופר שביצעה את ההתקפה"
+   },
+   {
+    "name": "Claude Opus 5",
+    "type": "company",
+    "who": "מודל בינה מלאכותית של Anthropic"
+   }
+  ],
+  "why_it_matters": "הסיפור מראה שגם קבצים שנחשבו אבודים לחלוטין עשויים להיות ניתנים לשחזור חלקי, וגם מחזק את החשיבות של גיבוי קר.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/410oe836r",
+  "url": "https://www.calcalistech.com/ctechnews/article/410oe836r",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"Long gone are the days when the public markets had appetite for a $4B tech IPO\"",
+  "subtitle": "Lia Cromwell, Partner at UpWest, joined CTech for its 2027 VC Survey.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/01/20/HJLzm63BZl/HJLzm63BZl_0_50_2676_1507_0_large.jpg",
+  "published": "2026-12-11T07:34:23.526848+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "ליה קרומוול, שותפה בקרן UpWest, אומרת שהשוק הציבורי כבר לא מוכן לגייס הנפקה טכנולוגית בשווי 4 מיליארד דולר, ושההשקעות בישראל לא נחלשו כפי שמשתמעת מהכותרות.",
+  "summary": "קרומוול מדברת על כך שהבינה המלאכותית משנה את ערך החברות, וכי ההסתמכות על הטכנולוגיה כיתרון תחרותי פחתה. לדבריה, בחברות שהיו נמכרות בעד פחות מ-300 מיליון דולר, הצוות הפך ליתרון המרכזי. המשקיעים בשלב הזרע מוודאים יותר כיום שהיזמים מסוגלים לגייס כישרונות. לדבריה, קל יחסית לגייס הון לחברות טכנולוגיה עמוקה, כי משקיעים מחפשים טכנולוגיה חדשה. לקרן UpWest שמונה מיליון דולר מנכסים בהיקף של 160 מיליון דולר, והחברות הבולטות בתיק הן SentinelOne, HoneyBook ו-Zenity.",
+  "key_points": [
+   "הנפקה ציבורית בשווי 4 מיליארד דולר כבר אינה מציאותית, לפי קרומוול",
+   "הצוות הופך ליתרון תחרותי גם בחברות מוכרות",
+   "גיוס הון לטכנולוגיה עמוקה קל יחסית"
+  ],
+  "names": [
+   {
+    "name": "ליה קרומוול",
+    "type": "person",
+    "who": "שותפה בקרן UpWest"
+   },
+   {
+    "name": "UpWest",
+    "type": "company",
+    "who": "קרן הון סיכון, מנהלת כ-160 מיליון דולר"
+   },
+   {
+    "name": "SentinelOne",
+    "type": "company",
+    "who": "חברת סייבר אמריקאית, מהחברות בתיק UpWest"
+   },
+   {
+    "name": "Zenity",
+    "type": "company",
+    "who": "חברת אבטחת AI, מהחברות בתיק UpWest"
+   }
+  ],
+  "why_it_matters": "אם משקיעים מעדיפים צוותים על טכנולוגיה, תשתנה דרך גיוס ההון של סטארטאפים, במיוחד בשלבים המוקדמים.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/asixdhmbx",
+  "url": "https://www.calcalistech.com/ctechnews/article/asixdhmbx",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "How we’re turning a 16-year-old company into an AI-first one",
+  "subtitle": "\"The real lesson of this year is that the gains didn’t come from giving people better tools,\" writes Fiverr founder and CEO Micha Kaufman. \"They came from changing how the company works.\"",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/09/17/r1KoK8tYfg/r1KoK8tYfg_0_0_2000_1333_0_large.jpg",
+  "published": "2026-12-11T07:30:36.147741+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מנכ\"ל Fiverr, מיכה קאופמן, מסביר איך החברה בת 16 השנים הפכה ל-AI-first, והצליחה לעבוד עם כמחצית מהצוות על פרויקטים שמבוצעים בימים במקום שבועות.",
+  "summary": "לפי הטור, הצעד הראשון היה מתן כלי AI לכל הצוותים, אבל הכותב זיהה שהצוותים לא האיצו כשהתהליך נתקע בין המפרט לעיצוב ולבדיקות. לכן הוקמה צוות משימה שבנה את Alan, מערכת סוכני AI ומיומנויות פנימית שנבנתה על Claude Code. הסוכנים זמינים לכל הצוותים, ונמדדים לפי מהירות ואיכות הפלט. הטענה המרכזית היא שהמודל אינו היתרון התחרותי, אלא ההקשר העסקי שהסוכן מבין, כולל ידע של 16 שנה שרבו ממנו נמצא בראשיהם של אנשים.",
+  "key_points": [
+   "כ-50% מהצוות עובדים על פרויקטים גדולים יותר",
+   "מערכת Alan פועלת לכל הצוותים ומבוססת על Claude Code",
+   "הטענה: ההקשר העסקי הוא היתרון, לא המודל"
+  ],
+  "names": [
+   {
+    "name": "מיכה קאופמן",
+    "type": "person",
+    "who": "מייסד ומנכ\"ל Fiverr"
+   },
+   {
+    "name": "Fiverr",
+    "type": "company",
+    "who": "פלטפורמת שירותים דיגיטליים ישראלית, בת 16 שנים"
+   },
+   {
+    "name": "Claude Code",
+    "type": "company",
+    "who": "כלי פיתוח של Anthropic, שעליו בנויה מערכת Alan"
+   }
+  ],
+  "why_it_matters": "הדוגמה מראה שחברות ותיקות יכולות להפוך ל-AI-first בלי לפרק את המוצר, אם הן מחברות את הסוכנים להקשר העסקי ולתהליכי העבודה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.ice.co.il/realestate/news/article/1141066",
   "url": "https://www.ice.co.il/realestate/news/article/1141066",
   "source": "אייס",
@@ -35,6 +178,72 @@
    }
   ],
   "why_it_matters": "ההרחבה מגדירה את זפירוס כשחקנית באנרגיה מתחדשת בשוק האירופי, ומחברת את הפעילות לביקוש הגובר לחשמל ממרכזי נתונים.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/2947nsxgo",
+  "url": "https://www.calcalistech.com/ctechnews/article/2947nsxgo",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"Data centers are not only data, it's energy\"",
+  "subtitle": "Israel-Arab Gulf Chamber of Commerce and Innovation CEO Oren Helman discusses the energy demands behind AI growth and the challenges of data sovereignty for smaller nations.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/rye3IcSl7e/rye3IcSl7e_0_491_1080_608_0_large.jpg",
+  "published": "2026-12-11T07:27:55.284491+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "אורן הלמן, מנכ\"ל לשכת המסחר ישראל-מפרץ, טוען שהצמיחה של AI תלויה באנרגיה לא פחות מבנתונים, וכי מדינות קטנות מתקשות לממן מרכזי נתונים משלהן.",
+  "summary": "הלמן, לשעבר סגן נשיא בכיר בחברת החשמל, אומר שהשרתים צריכים קירור, והקירור צריך אנרגיה. להגדלת ייצור האנרגיה בלי לזהם, יש צורך בפריסת שדות סולאריים לצד מערכות אגירה. בנוסף, נושא ריבונות הנתונים רלוונטי במיוחד למדינות קטנות, כולל מזרח אירופה, שאין להן משאבים למרכזי נתונים בארץ, והבעיה העיקרית שלהן היא מימון.",
+  "key_points": [
+   "קירור השרתים דורש אנרגיה רבה",
+   "סולאר ואגירה כפתרון לייצור נקי",
+   "מדינות קטנות מתקשות לממן מרכזי נתונים מקומיים"
+  ],
+  "names": [
+   {
+    "name": "אורן הלמן",
+    "type": "person",
+    "who": "מנכ\"ל לשכת המסחר ישראל-מפרץ לחדשנות"
+   },
+   {
+    "name": "לשכת המסחר ישראל-מפרץ לחדשנות",
+    "type": "org",
+    "who": "ארגון לקידום קשרים כלכליים בין ישראל למדינות המפרץ"
+   }
+  ],
+  "why_it_matters": "צריכת החשמל של מרכזי הנתונים הופכת את האנרגיה לחלק מרכזי בתחרות על בינה מלאכותית, ואת הפתרונות לאתגר כלכלי ופוליטי.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/4evp6k6ut",
+  "url": "https://www.calcalistech.com/ctechnews/article/4evp6k6ut",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"AI is no longer a moat, differentiator or competitive advantage. It's the baseline.\"",
+  "subtitle": "Miri Fenton, Investor at Maverick Ventures Israel, joined CTech for its 2027 VC Survey.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/09/14/ryR11etx1a/ryR11etx1a_1_101_640_361_0_large.jpg",
+  "published": "2026-12-11T07:27:24.121678+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מירי פנטון, משקיעה בקרן Maverick Ventures Israel, אומרת שבינה מלאכותית כבר אינה יתרון תחרותי אלא תשתית בסיסית, וכי כמעט בלתי אפשרי להשקיע בחברות שנוסדו לפני 2025.",
+  "summary": "לדברי פנטון, חברות מבוססות AI מגיעות להכנסות גדולות במהירות עם פחות עובדים, והציפיות מהמשקיעים עלו בהתאם. היא אומרת שקשה יותר לקרנות שאינן בשורה הראשונה לגייס כסף, ושהיא מקווה לעוד עסקאות משניות ולנזילות לחברות מוצלחות. לדעתה, קרנות צריכות להיות קטנות ושיתופיות יותר. לגבי ישראל, היא טוענת שההון הזר חוזר ונכנס לישראל לאורך שנים, ושהקונפליקט משפיע יותר מבחירות. בקרן מנהלים כ-200 מיליון דולר.",
+  "key_points": [
+   "חברות AI מגיעות להכנסות גדולות עם פחות עובדים",
+   "קשה לקרנות שאינן בשורה הראשונה לגייס",
+   "הקונפליקט משפיע על השוק יותר מבחירות, לפי פנטון"
+  ],
+  "names": [
+   {
+    "name": "מירי פנטון",
+    "type": "person",
+    "who": "משקיעה בקרן Maverick Ventures Israel"
+   },
+   {
+    "name": "Maverick Ventures Israel",
+    "type": "company",
+    "who": "קרן הון סיכון ישראלית, מנהלת כ-200 מיליון דולר"
+   }
+  ],
+  "why_it_matters": "אם הבינה המלאכותית הופכת לסטנדרט, המשקיעים יחפשו יתרונות אחרים, וזה ישנה את המבנה של קרנות ההון סיכון בישראל.",
   "topic": "הייטק וסטארטאפים"
  },
  {
