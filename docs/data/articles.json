@@ -1,5 +1,48 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/hu2rb2ad9",
+  "url": "https://www.calcalistech.com/ctechnews/article/hu2rb2ad9",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "\"When the tech stops being the moat, Go-To-Market becomes the moat.\"",
+  "subtitle": "Raz Mangel, General Partner at Greenfield Partners, joined CTech for its 2027 VC Survey.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2024/12/24/r1WNkJOryg/r1WNkJOryg_0_129_1489_839_0_large.jpg",
+  "published": "2026-12-12T09:55:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "ב-Greenfield Partners, שמנהלת כ-3.6 מיליארד דולר, טוענים שטכנולוגיה כבר אינה מבצר, ושמה שמחזיק חברה הוא כניסה לשוק ביצוע מהיר ונתונים ייחודיים.",
+  "summary": "לפי הראיון, הקרן מחלקת את שוק הון הסיכון לשניים: פלטפורמות ענק רב-שלביות מצד אחד, ומומחים בתחומים או בשלבים מסוימים מצד שני, כשקרנות גנריות עם הון ומותג אבל ללא יתרון ברור נלחצות באמצע. מודלים חזקים מאפשרים לצוות קטן לשחרר בשבועות מה שנדרש בעבר שנתיים, כך שהצמיחה מגיעה מהר ויכולה להיעצר מהר. השאלה הראשונה לחברה היא מה נשאר אחרי שמודל חדש משתחרר: נתונים קנייניים, עומק ארגוני, או שיתוף פעולה עם לקוחות. הקרן נמנעת ממוצרים שחברה גדולה כמו OpenAI או Anthropic יכולה לבלוע בתכונה אחת.",
+  "key_points": [
+   "כ-3.6 מיליארד דולר בניהול הקרן",
+   "שוק הון הסיכון מתפצל בין פלטפורמות ומומחים",
+   "מוצרים שמתחרים עם מעבדות AI נפסלים על ידי הקרן"
+  ],
+  "names": [
+   {
+    "name": "Greenfield Partners",
+    "type": "company",
+    "who": "קרן הון סיכון ישראלית"
+   },
+   {
+    "name": "רז מנגל",
+    "type": "person",
+    "who": "שותף כללי בקרן Greenfield Partners"
+   },
+   {
+    "name": "OpenAI",
+    "type": "company",
+    "who": "חברת בינה מלאכותית אמריקאית"
+   },
+   {
+    "name": "Anthropic",
+    "type": "company",
+    "who": "חברת בינה מלאכותית אמריקאית"
+   }
+  ],
+  "why_it_matters": "אם הקרנות הגנריות ייעלמו, סטארטאפים יצטרכו לבחור בין ליווי עמוק של מומחים לבין פלטפורמות ענק, וזה ישנה את הדרך שבה מגייסים הון בישראל.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.themarker.com/wallstreet/2026-12-12/ty-article/.premium/000001a2-6957-d6f3-aff7-7ff764360000",
   "url": "https://www.themarker.com/wallstreet/2026-12-12/ty-article/.premium/000001a2-6957-d6f3-aff7-7ff764360000",
   "source": "TheMarker",
