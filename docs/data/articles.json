@@ -1,5 +1,200 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/s187qsl8l",
+  "url": "https://www.calcalistech.com/ctechnews/article/s187qsl8l",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Israel's privacy regulator warns smart glasses could become a \"disaster for public privacy\"",
+  "subtitle": "The Privacy Protection Authority says the devices could enable continuous, nearly invisible surveillance by anyone, anywhere. It has issued guidelines warning users against recording people in private spaces and other sensitive settings without consent.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/22/SyKVcMCVMl/SyKVcMCVMl_0_0_1920_1080_0_large.jpg",
+  "published": "2026-12-14T20:09:31.597298+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "רשות הגנת הפרטיות מזהירה שמשקפיים חכמים עלולים להפוך למעקב רציף ובלתי מורגש, והוציאה הנחיות לשימוש.",
+  "summary": "לפי הרשות, שימוש במשקפיים כאלה יכול להפוך את המעקב אחרי אנשים לשגרתי, רציף ובלתי נראה כמעט, שמבוצע על ידי כל אחד ובכל מקום. ההנחיות מזהירות מהקלטת אנשים ללא הסכמה במרחב פרטי, כמו בית, תא הלבשה או שירותים ציבוריים. הרשות ציינה במיוחד את זיהוי הפנים הביומטרי כיכולת בעייתית. המשקפיים של Meta הושקו רשמית בישראל באוקטובר האחרון, לאחר שהיו זמינים דרך רכישה פרטית ויבוא אפור.",
+  "key_points": [
+   "מעקב רציף ובלתי נראה כמעט",
+   "הקלטה ללא הסכמה במרחב פרטי אסורה לפי ההנחיות",
+   "זיהוי פנים ביומטרי מוגדר כבעייתי במיוחד"
+  ],
+  "names": [
+   {
+    "name": "רשות הגנת הפרטיות",
+    "type": "org",
+    "who": "הרשות במשרד המשפטים שהוציאה את ההנחיות"
+   },
+   {
+    "name": "Meta",
+    "type": "company",
+    "who": "יצרנית המשקפיים החכמים"
+   }
+  ],
+  "why_it_matters": "ההנחיות מגדירות מה נחשב הקלטה לא הולמת, ומראות שהטכנולוגיה מעלה שאלות פרטיות שהחוק עדיין לא מכסה במלואו.",
+  "topic": "משפט ורגולציה"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/sjmnyaaxqe",
+  "url": "https://www.calcalistech.com/ctechnews/article/sjmnyaaxqe",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "OpenAI hires Omer Arad as first engineer on its Israeli team",
+  "subtitle": "The former LinokTech CTO’s appointment marks a new phase in OpenAI’s expansion in Israel, following a series of commercial and startup-focused hires. Arad previously led R&D at robotics company Verobotics and spent seven years at IBM working on robotics, IoT and wearable technologies.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/14/rynMKTaxQg/rynMKTaxQg_1_170_800_451_0_large.jpg",
+  "published": "2026-12-14T19:57:35.787639+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "OpenAI שכרה את עומר ארד, לשעבר CTO של LinokTech, כ\"מהנדס הראשון\" בצוות הישראלי שלה, בשלב חדש בהתרחבות החברה בישראל.",
+  "summary": "ארד הכריז על המינוי בפוסט בלינקדאין, והוזכר שיעבוד לצד מייסדי סטארטאפים ישראלים וצוותי הנדסה. לפני כן ניהל את LinokTech, חברה שמפתחת כלי ניטור לחוות חלב, ו-R&D בחברת הרובוטיקה Verve. לפני כן עבד שבע שנים ב-IBM בפיתוח לבישים ו-IoT. עד כה OpenAI שכרה בישראל בעיקר אנשי קשרי מסחר, ובספטמבר נשכר מוטי הדס כמנהל ה-go-to-market הראשון.",
+  "key_points": [
+   "עומר ארד: מהנדס ראשון בצוות הישראלי של OpenAI",
+   "עבודה קודמת: LinokTech ו-IBM",
+   "עד כה נשכרו בעיקר אנשי קשרי מסחר"
+  ],
+  "names": [
+   {
+    "name": "OpenAI",
+    "type": "company",
+    "who": "חברת בינה מלאכותית אמריקאית"
+   },
+   {
+    "name": "עומר ארד",
+    "type": "person",
+    "who": "לשעבר CTO של LinokTech"
+   },
+   {
+    "name": "LinokTech",
+    "type": "company",
+    "who": "חברת אגריטק ישראלית לניטור חוות חלב"
+   },
+   {
+    "name": "IBM",
+    "type": "company",
+    "who": "חברת מחשוב אמריקאית"
+   }
+  ],
+  "why_it_matters": "המינוי מסמן שהחברה מתחילה להוסיף כוח הנדסה מקומי בישראל, ולא רק אנשי מכירות ושיווק.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.ice.co.il/finance/news/article/1141324",
+  "url": "https://www.ice.co.il/finance/news/article/1141324",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "בזק זינקה, השקל נחלש וה-S&P 500 צנח: סיכום השבוע בשווקים",
+  "subtitle": "על פי סקירת כלכלני בית ההשקעות פסטרנק שהם, העלאת הריבית של הפד והתחזיות להמשך הידוק מוניטרי, לצד קשיי מימון סביב מרכזי נתונים ל-AI, הובילו לירידות בוול סטריט ולחולשת השקל בתל אביב",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_629/rsz_615_346_1222261020266.jpg",
+  "published": "2026-12-14T19:43:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "ה-S&P 500 צנח בשבוע, בעקבות העלאת הריבית של הפד והדאגות ממימון מרכזי נתונים, בזמן שבזק זינקה והשקל נחלש.",
+  "summary": "לפי כלכלני פסטרנק, יש להבחין בין חברות המממנות את השקעות ה-AI מהון לבין חברות במינוף. ברודקום דיווחה שהכנסותיה כמעט הוכפלו ל-35.4 מיליארד דולר. התשואה ל-10 שנים סגרה את השבוע ב-4.88%. חברת Nscale הבריטית הודיעה על הקפאת בניית מרכז נתונים במערב וירג'יניה, והדבר הכביד על השוק.",
+  "key_points": [
+   "ה-S&P 500 צנח בשבוע",
+   "ברודקום: הכנסות של 35.4 מיליארד דולר",
+   "תשואת האג\"ח ל-10 שנים: 4.88%"
+  ],
+  "names": [
+   {
+    "name": "פסטרנק",
+    "type": "company",
+    "who": "בית השקעות ישראלי"
+   },
+   {
+    "name": "ברודקום",
+    "type": "company",
+    "who": "יצרנית שבבים אמריקאית"
+   },
+   {
+    "name": "Nscale",
+    "type": "company",
+    "who": "חברת תשתיות ענן בריטית"
+   }
+  ],
+  "why_it_matters": "ההבחנה בין חברות ממומנות להון לבין חברות במינוף מצביעה על מי נמצא בסיכון אם מימון הבינה המלאכותית יתייקר.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/27fi6rua9",
+  "url": "https://www.calcalistech.com/ctechnews/article/27fi6rua9",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "New Israeli airline TUS.IL lands first aircraft ahead of 2027 launch",
+  "subtitle": "Backed by the Kavei Hofsha tourism group, the low-cost carrier plans to begin selling tickets within weeks and launch commercial flights next year. Its first Airbus A320 arrived at Ben Gurion Airport from Larnaca.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/13/ryyg600hxQg/ryyg600hxQg_0_208_1167_657_0_large.jpg",
+  "published": "2026-12-14T19:30:51.317831+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "TUS.IL, חברת תעופה ישראלית חדשה בתמיכת קבוצת קווי חופשה, קיבלה את המטוס הראשון שלה, ותתחיל בטיסות מסחריות ב-2027.",
+  "summary": "המטוס הוא Airbus A320 שנחת בנתב\"ג לאחר שטס מלרנקה. לדברי מנכ\"ל TUS.IL, ניר דגן, ההכנות נמשכות כשנתיים, והפעילות המסחרית צפויה להתחיל ב-2027. החברה תהיה חברת התעופה החמישית בישראל עם רישיון ישראלי, והרביעית שמפעילה מטוסי נוסעים גדולים. לאחר ההגעה תתקיים סדרת טיסות הדגמה, ותושלם הרישוי מול רשות התעופה האזרחית. החברה תפעל במודל של מחיר נמוך.",
+  "key_points": [
+   "Airbus A320 ראשון נחת בנתב\"ג",
+   "טיסות מסחריות צפויות ב-2027",
+   "מודל מחיר נמוך, רישיון ישראלי"
+  ],
+  "names": [
+   {
+    "name": "TUS.IL",
+    "type": "company",
+    "who": "חברת תעופה ישראלית חדשה במודל מחיר נמוך"
+   },
+   {
+    "name": "קבוצת קווי חופשה",
+    "type": "company",
+    "who": "קבוצת תיירות שתומכת בחברה"
+   },
+   {
+    "name": "ניר דגן",
+    "type": "person",
+    "who": "מנכ\"ל TUS.IL"
+   }
+  ],
+  "why_it_matters": "כניסה של חברת תעופה ישראלית חדשה מגדילה את התחרות על נוסעים לחו\"ל, בשוק שבו פעלו עד כה כמה חברות בלבד.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001567476",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001567476",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "האחים ספיר בדרך לשליטה בקרפור: הושגו הסכמות על מתווה העסקה",
+  "subtitle": "על פי המתווה שגובש בין האחים ספיר לאלקטרה מוצרי צריכה, בשלב הראשון תקבל קבוצת ספיר כ-17% ממניות קרפור ישראל, ובהמשך תוכל להגדיל את החזקותיה עד ל-65% • מיזוג מלא בין הרשתות ייצור את אחת מקבוצות קמעונאות המזון הגדולות בישראל, עם יותר מ-200 סניפים • הצדדים טרם חתמו על העסקה, וכעת מנסים לגבש מתווה להזרמת ההון המיידית לקרפור מבלי להיתקל בהתנגדות רשות התחרות",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1775587731/one%20time%20use%20only/IMG_20260320_141251_gdednk.jpg",
+  "published": "2026-12-14T19:30:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "האחים ספיר הגיעו להסכמות על מתווה לרכישת השליטה בקרפור ישראל: בשלב הראשון 17% מהמניות, ובהמשך אופציה להגדלה עד 65%.",
+  "summary": "המתווה גובש בין האחים ספיר לאלקטרה מוצרי צריכה, והוא כולל גם אופציה להגדיל בהדרגה את ההחזקה עד 65%, ובהמשך מיזוג מלא. הצורך בהזרמת הון מצד האחים ספיר משקף את מצבה הפיננסי של קרפור. ההנפקה בבורסה נתקלה בקשיים, לאחר שהשווי המוערך של החברה היה כ-800 מיליון שקל. המכשול המרכזי בפני השלמת העסקה הוא רשות התחרות.",
+  "key_points": [
+   "17% בשלב הראשון, אופציה לעד 65%",
+   "שווי מוערך של כ-800 מיליון שקל לפני ההנפקה",
+   "רשות התחרות היא המכשול המרכזי"
+  ],
+  "names": [
+   {
+    "name": "קבוצת ספיר",
+    "type": "company",
+    "who": "רשת קמעונאות ישראלית, בבעלות האחים ספיר"
+   },
+   {
+    "name": "קרפור ישראל",
+    "type": "company",
+    "who": "רשת הקמעונאות הישראלית של קרפור"
+   },
+   {
+    "name": "אלקטרה צריכה",
+    "type": "company",
+    "who": "בעלת השליטה ברשת קרפור ישראל"
+   },
+   {
+    "name": "רשות התחרות",
+    "type": "org",
+    "who": "הרשות שצריכה לאשר את העסקה"
+   }
+  ],
+  "why_it_matters": "אם העסקה תיסגר, קבוצת ספיר תשלוט ברשת שמתקשה כיום להרוויח, והאישור של רשות התחרות יקבע את צורת המיזוג.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
   "id": "https://www.globes.co.il/news/article.aspx?did=1001567475",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001567475",
   "source": "גלובס",
