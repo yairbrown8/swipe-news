@@ -1,5 +1,44 @@
 [
  {
+  "id": "https://en.globes.co.il/en/article-1001568094",
+  "url": "https://en.globes.co.il/en/article-1001568094",
+  "source": "Globes English",
+  "source_id": "globes_en",
+  "title": "“There’s no Qatari involvement, period”",
+  "subtitle": "Ishay Davidi hits back after his investment firm FIMI and Hapag-Lloyd's improved bid for ZIM met with general skepticism, and opposition by the workers.",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1783935186/COT_Pic/%D7%99%D7%A9%D7%99_%D7%93%D7%95%D7%99%D7%93%D7%99-1_pb4faw_xuefz2.jpg",
+  "published": "2026-12-17T18:27:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "הצעה מתוקנת של האפאג-לויד וקרן FIMI לרכישת זים, בסכום של 4.2 מיליארד דולר, נתקלת בהתנגדות של גורמים רשמיים, ו-FIMI מכחישה מעורבות קטארית בעסקה.",
+  "summary": "הסכום והמבנה נשארו כפי שהוצגו קודם, אך נוספו הוראות: הגדלת מספר הספינות והמסלולים שהחברה המקומית תפעיל, חיזוק ההון העצמי, וערבות של ממשלת גרמניה להתחייבויות מול האפאג-לויד. לפי ההצעה, FIMI תקבל את הפעילות המקומית של זים במסגרת New ZIM, והאפאג-לויד תספוג את הפעילות הבינלאומית. ההצעה הוגשה לממשלה החדשה, והעסקה צריכה להסתיים עד יוני 2027. לדברי ישי דוידי מ-FIMI, אין מעורבות קטארית בעסקה. לפי דבריו, הבדיקה הקודמת של העסקה לא הייתה מעמיקה דיה, ולולא כן ייתכן שההצעה הייתה מאושרת.",
+  "key_points": [
+   "סכום העסקה נשאר 4.2 מיליארד דולר",
+   "ערבות ממשלת גרמניה, והגדלת מספר הספינות והמסלולים בחברה המקומית",
+   "העסקה צריכה להסתיים עד יוני 2027",
+   "FIMI מכחישה מעורבות קטארית בעסקה"
+  ],
+  "names": [
+   {
+    "name": "ZIM",
+    "type": "company",
+    "who": "חברת שייט ישראלית"
+   },
+   {
+    "name": "Hapag-Lloyd",
+    "type": "company",
+    "who": "חברת שייט גרמנית"
+   },
+   {
+    "name": "FIMI",
+    "type": "company",
+    "who": "קרן השקעות ישראלית, שותפה להצעה לצד האפאג-לויד"
+   }
+  ],
+  "why_it_matters": "לענף השילוח הישראלי: ההצעה כפופה לאישור הממשלה לפי מניית הזהב, וגורמים רשמיים התנגדו לה עד כה, לפי הדיווח.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
   "id": "https://www.geektime.co.il/change-this-setting-in-muse/",
   "url": "https://www.geektime.co.il/change-this-setting-in-muse/",
   "source": "גיקטיים",
@@ -9668,53 +9707,5 @@
   ],
   "why_it_matters": "אם סוכני AI יבצעו רכישות בשם הצרכנים, מי שיחזיק בתשתית האישור והסליקה יקבע את הכללים, והשאלה מי יקבל את התשלום ומי ישא באחריות תהיה מרכזית.",
   "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZSllWTHJIYUh6MTVsdUtyOVE1bG9BRjBGWU9ZT0VNQVY0ZTVHWWxmVXhqUkhvOXNETzBMWFFZVEUwLXVOOVB0ajVLNnkyZjhpdmlSTm9YRkY1dlNlTTgyNk9rMGo5UEhrY280?oc=5",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZSllWTHJIYUh6MTVsdUtyOVE1bG9BRjBGWU9ZT0VNQVY0ZTVHWWxmVXhqUkhvOXNETzBMWFFZVEUwLXVOOVB0ajVLNnkyZjhpdmlSTm9YRkY1dlNlTTgyNk9rMGo5UEhrY280?oc=5",
-  "source": "כלכליסט",
-  "source_id": "calcalist",
-  "title": "המרוץ מתחמם: סוכן ה-AI האישי של אנתרופיק מגיע לישראל",
-  "subtitle": "",
-  "image": null,
-  "published": "2026-12-10T19:14:00+00:00",
-  "paywalled": false,
-  "headline_only": true,
-  "essence": "",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "אנתרופיק",
-    "type": "company",
-    "who": "חברת בינה מלאכותית אמריקאית"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.themarker.com/news/energy/2026-12-10/ty-article/.premium/000001a2-613d-dae2-a9af-6d7f403f0000",
-  "url": "https://www.themarker.com/news/energy/2026-12-10/ty-article/.premium/000001a2-613d-dae2-a9af-6d7f403f0000",
-  "source": "TheMarker",
-  "source_id": "themarker",
-  "title": "טראלייט הודיעה על ביטול עסקה של 165 מיליון דולר באירופה",
-  "subtitle": "במסגרת העסקה שבוטלה הייתה אמורה טראלייט לרכוש חברה שפועלת באיטליה, אנגליה וצרפת ■ בהודעה נכתב כי החברה \"החליטה לסיים את המשא ומתן בין הצדדים ללא חתימת הסכם מחייב\"",
-  "image": "https://img.haarets.co.il/bs/000001a2-6141-d619-adb3-7d5bcaab0000/30/00/a162490b4dcaa0d9c3f7ffa514dc/388379.jpg?width=900",
-  "published": "2026-12-10T18:58:55+00:00",
-  "paywalled": true,
-  "headline_only": false,
-  "essence": "טראלייט ביטלה עסקת רכישה בהיקף 165 מיליון דולר באירופה, לפני חתימה על הסכם מחייב.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "טראלייט",
-    "type": "company",
-    "who": "החברה שביטלה את העסקה"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "עסקים ותאגידים"
  }
 ]
