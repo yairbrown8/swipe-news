@@ -1,5 +1,78 @@
 [
  {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001568115",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568115",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "ענקית בינה מלאכותית נוספת נכנסת לישראל ומגייסת צוות מכירות מקומי",
+  "subtitle": "שבועיים לאחר שהשלימה גיוס של יותר מ־3 מיליארד דולר, חברת הבינה המלאכותית האמריקאית שמפתחת סוכנים המסוגלים לבצע עבודת תכנות באופן עצמאי, מגייסת מנהל בכיר בישראל, שיקים צוות מערך מכירות מקומי • בין לקוחותיה נמנים אנבידיה, גולדמן זאקס ומרצדס בנץ, ובין משקיעיה נמצאים גם עומרי כספי כמו גם המשקיע אלעד גיל",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797609250/2026-11-19T085745Z_759542631_MT1SOPA0005KH41F_RTRMADP_3_SOPA_oniaca.jpg",
+  "published": "2026-12-18T15:55:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Cognition, חברת הבינה המלאכותית שמפתחת את Devin, פועלת להקים מערך מכירות בישראל, ומחפשת מנהל מכירות אזורי בתל אביב לבניית צוות.",
+  "summary": "החברה השלימה לפני כשבועיים גיוס של יותר מ-3 מיליארד דולר לפי שווי של 78 מיליארד דולר. המשרה מחייבת נוכחות פיזית בתל אביב, ומטרתה לבנות צוות של שישה עד שמונה מנהלי לקוחות עסקיים, שיפנו לארגונים גדולים שרוצים להטמיע כלי AI בפיתוח התוכנה שלהם, בהיקף ממוצע של חצי מיליון דולר בשנה לפחות ללקוח. לפי הדיווח, המנהל שיגויס יידרש לגייס בעצמו את אנשי המכירות, ועדיין לא ברור אם תוקם בישראל גם פעילות הנדסית או מרכז מחקר ופיתוח. Devin מבצע משימות פיתוח תוכנה באופן עצמאי, ומתחרה ב-Codex של OpenAI וב-Claude Code של Anthropic. החברה רכשה ביולי אשתקד את Windsurf. בין לקוחותיה נמנים Nvidia, Goldman Sachs ו-Mercedes-Benz.",
+  "key_points": [
+   "גיוס של יותר מ-3 מיליארד דולר לפי שווי של 78 מיליארד דולר",
+   "מנהל מכירות אזורי בתל אביב לבניית צוות של 6 עד 8 מנהלי לקוחות",
+   "עסקאות בהיקף ממוצע של חצי מיליון דולר בשנה לפחות ללקוח",
+   "לקוחות כוללים את Nvidia, Goldman Sachs ו-Mercedes-Benz"
+  ],
+  "names": [
+   {
+    "name": "Cognition",
+    "type": "company",
+    "who": "חברת בינה מלאכותית אמריקאית, מפתחת את Devin"
+   },
+   {
+    "name": "OpenAI",
+    "type": "company",
+    "who": "חברת בינה מלאכותית, מפתחת את Codex"
+   },
+   {
+    "name": "Anthropic",
+    "type": "company",
+    "who": "חברת בינה מלאכותית, מפתחת את Claude Code"
+   }
+  ],
+  "why_it_matters": "לשוק הבינה המלאכותית בישראל: לפי הדיווח, חברה גדולה נכנסת לשוק עם מערך מכירות, ועשויה להרחיב את פעילותה בהמשך.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.geektime.co.il/microsoft-israel-models-agents-red-team/",
+  "url": "https://www.geektime.co.il/microsoft-israel-models-agents-red-team/",
+  "source": "גיקטיים",
+  "source_id": "geektime",
+  "title": "מיקרוסופט מקימה בישראל צוות תקיפה חדש לסוכני AI",
+  "subtitle": "מה קורה כשהאייג'נט שאמור להגן על הארגון שלכם מפישינג מקבל פקודות סודיות דווקא מהתוקף? מיקרוסופט לא רוצה שתגלו את זה בדרך הקשה, ומקימה בישראל קבוצת מחקר חדשה שתפקידה לנסות ולהפיל את מודלי הסייבר הבאים עוד לפני שהם מגיעים למשתמשים. \"מביאים את נקודת המבט של התוקף לשלבי התכנון והאימון\" הקבוצה החדשה, שנקראת Models & Agents Red",
+  "image": "https://cdn.geektime.co.il/wp-content/uploads/2021/06/microsoft-israel-building-logo-geektime-1624427977-1024x582.jpg",
+  "published": "2026-12-18T15:37:11+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "מיקרוסופט הקימה בישראל את Models & Agents Red Team, קבוצה שתפקידה לתקוף מודלי AI וסוכנים לפני שהם מגיעים למשתמשים.",
+  "summary": "הקבוצה תפעל מישראל בהובלת החוקרת ג'וליה דיאמנט, ותשלב גם חוקרים ומהנדסים מארה\"ב. היא תפעל תחת חטיבת האבטחה של מיקרוסופט ותעבוד ישירות מול המפתחים של המודלים הבאים, כדי להביא את נקודת המבט של התוקף לשלבי התכנון והאימון. החוקרים יבחנו גם את הכלים שאליהם מתחברים הסוכנים ואת מנגנוני הבידוד של סביבות האימון. לפי מיקרוסופט, עבודה עם חברות חיצוניות כמו Irregular, שבודקות מודלים עבור ענקיות AI, יכולה להשלים את הפעילות של הקבוצה. הקבוצה נמצאת בשלבי הקמה, ומגייסת כעת עובדים. במחקר PRISM, שפורסם יחד עם חוקרים מאוניברסיטת בן גוריון, הוכח שניתן להטות המלצה של מודל שפה באמצעות הוראה סמויה בתמלול, ולשחזר את ההנחיה בלי גישה אליה.",
+  "key_points": [
+   "הקבוצה Models & Agents Red Team תפעל מישראל",
+   "תעבוד ישירות מול המפתחים של מודלי הסייבר העתידיים של מיקרוסופט",
+   "מחקר PRISM: הוראה סמויה בתמלול הטתה המלצה של מודל שפה",
+   "הקבוצה בשלבי הקמה ומגייסת עובדים"
+  ],
+  "names": [
+   {
+    "name": "Microsoft",
+    "type": "company",
+    "who": "ענקית טכנולוגיה אמריקאית"
+   },
+   {
+    "name": "Irregular",
+    "type": "company",
+    "who": "סטארטאפ ישראלי לבדיקת מודלי AI עבור חברות גדולות"
+   }
+  ],
+  "why_it_matters": "לארגונים שמשתמשים בסוכני AI: לפי הדיווח, בדיקות תקיפה בשלב האימון עשויות להפחית פגיעויות לפני שהמוצר מגיע ללקוחות.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.globes.co.il/news/article.aspx?did=1001568111",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001568111",
   "source": "גלובס",
@@ -8311,134 +8384,5 @@
   ],
   "why_it_matters": "",
   "topic": "מדיה ושיווק"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVnA5VzJIb3ZycC16Y2ZPSlN0bWJCMS1DUE1rc255b0J2S3NqdnNSa3dsS01ZSXZPOHN6SzByOVhqZ0ZuLThPcDFPODd0TmlWb1FNeHg2YzJpX2lORGVqOXpQT3Rsd2Y3bHdUNk9B?oc=5",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVnA5VzJIb3ZycC16Y2ZPSlN0bWJCMS1DUE1rc255b0J2S3NqdnNSa3dsS01ZSXZPOHN6SzByOVhqZ0ZuLThPcDFPODd0TmlWb1FNeHg2YzJpX2lORGVqOXpQT3Rsd2Y3bHdUNk9B?oc=5",
-  "source": "כלכליסט",
-  "source_id": "calcalist",
-  "title": "השקעת ענק של ניסאן בשלושה מפעלים בארה\"ב",
-  "subtitle": "",
-  "image": null,
-  "published": "2026-12-11T17:32:00+00:00",
-  "paywalled": false,
-  "headline_only": true,
-  "essence": "ניסאן מודיעה על השקעת ענק בשלושה מפעלים שלה בארה\"ב.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "ניסאן",
-    "type": "company",
-    "who": "יצרנית רכב יפנית"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZDFzMzBEbGVZelVFNzRTcHl1MUlSX0NxdjQ4dnU1cVRtR2I5RUFGQllaRGF2ZmRoUDBGRktPdFJIdHVrTVpHNk53VzlySC1hMnNJdVkxeFRZa3hmRFdWNGUwMA?oc=5",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZDFzMzBEbGVZelVFNzRTcHl1MUlSX0NxdjQ4dnU1cVRtR2I5RUFGQllaRGF2ZmRoUDBGRktPdFJIdHVrTVpHNk53VzlySC1hMnNJdVkxeFRZa3hmRFdWNGUwMA?oc=5",
-  "source": "כלכליסט",
-  "source_id": "calcalist",
-  "title": "עוד בכיר הייטק תורם לחשבון ההשקעה לילדים שייסד טראמפ",
-  "subtitle": "",
-  "image": null,
-  "published": "2026-12-11T17:01:00+00:00",
-  "paywalled": false,
-  "headline_only": true,
-  "essence": "בכיר נוסף בענף ההייטק תורם לחשבון ההשקעה לילדים שייסד טראמפ.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "דונלד טראמפ",
-    "type": "person",
-    "who": "נשיא ארה\"ב"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "מאקרו וכלכלה"
- },
- {
-  "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-65b4-ddd5-afe6-7ff65de70000",
-  "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-65b4-ddd5-afe6-7ff65de70000",
-  "source": "TheMarker",
-  "source_id": "themarker",
-  "title": "דיווח: וולוו במצב \"קריטי\"; העובדים זומנו לאסיפת חירום ביום שני",
-  "subtitle": "הדיווח בשוודיה הפיל את מניית יצרנית הרכב ב–14% במהלך יום המסחר אך מאז היא התאוששה ■ וולוו מסרה בתגובה כי היא נוקטת צעדים מתמשכים לריסון הוצאות וארגון מחדש",
-  "image": "https://img.haarets.co.il/bs/000001a2-65b6-d619-adb3-7dbeefae0000/1d/62/8dd4ff594b5aadac12704d69c763/458209.jpg?width=900",
-  "published": "2026-12-11T16:16:07+00:00",
-  "paywalled": true,
-  "headline_only": false,
-  "essence": "דיווח בשוודיה על מצב \"קריטי\" בוולוו הפיל את מניית החברה ב-14% במהלך יום המסחר, והעובדים זומנו לאסיפת חירום ביום שני.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "וולוו",
-    "type": "company",
-    "who": "יצרנית רכב שוודית"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://www.globes.co.il/news/article.aspx?did=1001567068",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001567068",
-  "source": "גלובס",
-  "source_id": "globes",
-  "title": "לא רוצים תאום ישראלי: ספוטיפיי סיכמה את 2026 והוציאה משתמשים מהכלים",
-  "subtitle": "אחד החידושים שהציגה השנה ספוטיפיי במסגרת סיכום השנה למשתמשים, היה איתור תאום מוזיקלי – אדם במדינה אחרת שחולק עמם העדפות שמיעה • אלא שהמהלך הזה לימד שגם תרבותית, אין לעולם מה להציע לנו מעבר למה שאנחנו כבר יודעים על עצמנו",
-  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1617208195/direct/shutterstock_1483917947_ibp3ag.jpg",
-  "published": "2026-12-11T15:45:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "ספוטיפיי השיקה בסיכום השנה את הפיצ'ר Audio Twin, שמחבר כל משתמש לתאום מוזיקלי במדינה אחרת, ומשתמשים בישראל גילו שהתאום שלהם נמצא בארץ.",
-  "summary": "הפיצ'ר איתר לכל משתמש אדם במדינה אחרת שחולק איתו חיבה משותפת לשני אמנים. יש שניסו לאתר את התאומים שלהם ברשתות החברתיות, ואחרים העדיפו תאום אחר. מעטים אך קולניים גילו שהתאום שלהם מתגורר בישראל, מה שעורר תגובות ברשתות. הסיכום השנתי מראה עד כמה העיסוק בעצמי חדר לתרבות: ארבעה מתוך ששת הפודקאסטים המובילים של השנה בפלטפורמה משתייכים בהגדרה רחבה לתחום הזה.",
-  "key_points": [
-   "Audio Twin מחבר משתמשים לאנשים עם טעם מוזיקלי דומה במדינות אחרות",
-   "ארבעה מתוך ששת הפודקאסטים המובילים של השנה משתייכים לתחום העיסוק בעצמי",
-   "חלק מהמשתמשים בישראל גילו שהתאום שלהם נמצא בארץ"
-  ],
-  "names": [
-   {
-    "name": "ספוטיפיי",
-    "type": "company",
-    "who": "שירות סטרימינג מוזיקלי"
-   }
-  ],
-  "why_it_matters": "הפיצ'ר מראה שחברות תוכן מנסות להפוך את המידע על המשתמשים לחוויה שיווקית, וגם שמשתמשים מתעניינים בעצמם יותר ממוזיקה.",
-  "topic": "מדיה ושיווק"
- },
- {
-  "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-657a-d13c-a9e6-6f7f32310000",
-  "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-657a-d13c-a9e6-6f7f32310000",
-  "source": "TheMarker",
-  "source_id": "themarker",
-  "title": "מביל גייטס ועד הארי ומייגן: פרצת ענק חשפה דרכונים של מיליונים",
-  "subtitle": "חוקר אבטחה עצמאי מצא פרצות אבטחה במערכות הגירה בשש מדינות, שדרכן משתמשים לא מורשים יכולים היו לגשת לרישומי דרכונים, אשרות ונסיעות",
-  "image": "https://img.haarets.co.il/bs/000001a2-65ae-d148-a9b7-e7becc700000/8e/02/0b7f083e4b13ac5667a7d33d4b08/415605.jpg?width=900",
-  "published": "2026-12-11T15:44:01+00:00",
-  "paywalled": true,
-  "headline_only": false,
-  "essence": "חוקר אבטחה עצמאי מצא פרצות במערכות הגירה בשש מדינות, שדרכן היה אפשר לגשת לרישומי דרכונים, אשרות ונסיעות של מיליונים, כולל אלה של מביל גייטס והארי ומייגן.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "מביל גייטס",
-    "type": "person",
-    "who": "מייסד מיקרוסופט"
-   },
-   {
-    "name": "הארי ומייגן",
-    "type": "person",
-    "who": "זוג בני המלוכה הבריטית לשעבר"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "הייטק וסטארטאפים"
  }
 ]
