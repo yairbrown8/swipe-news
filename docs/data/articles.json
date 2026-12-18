@@ -1,5 +1,39 @@
 [
  {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001568111",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568111",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "8 מיליארד שקל מעודפי בגבייה יעברו לקרן הפיצויים",
+  "subtitle": "שרת האוצר פירסמה תזכיר חוק, שיובא לאישור ועדת השרים לחקיקה ביום ראשון, להגדלת ההפרשה הכספית לקרן הפיצויים לשעת חירום • תקציבה של הקרן ממומן מגביית מס רכישה המוטל על עסקאות נדל\"ן כש־25% מהם מופרשים מהממשלה לקרן",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797169500/WhatsApp_Image_2026-12-13_at_15.41.36_ah605d.jpg",
+  "published": "2026-12-18T14:44:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "משרד האוצר מציע להעביר כ-8 מיליארד שקל מעודפי הגבייה לקרן הפיצויים לשעת חירום, בתקציב שנת 2026, לצורך פיצויים כמו אלה שנוצרו במבצעים הצבאיים מול איראן.",
+  "summary": "התזכיר יובא לאישור ועדת השרים לחקיקה ביום ראשון. הקרן ממומנת מגביית מס רכישה על עסקאות נדל\"ן, כאשר 25% מהם מופרשים מהממשלה. בדוח הכספי לשנת 2025 נכתב כי מול הוצאות של כמעט 10 מיליארד שקל, ההכנסות עמדו על 2 מיליארד שקל. מתחילת המלחמה ועד סוף השנה שעברה שולמו מהקרן 37 מיליארד שקל, ועוד 5 מיליארד שקל הוצאו השנה לאחר מבצע \"שאגת הארי\". לפי החוק שיעור ההפרשה הוא 15%, אך הוא שונה מספר פעמים: 0% ב-2022 וב-2023, 80% ב-2024, 100% ב-2025, ובמהלך 2026 חזר ל-25%. ההחלטה להגדיל את ההפרשה ל-100% ב-2026 נשענת על תוצאות הגרעון, שעמד בנובמבר על 3.3% מהתוצר לעומת יעד מקסימלי של 4.9%. מערכת הביטחון נמצאת בחריגה של כ-20 מיליארד שקל ביחס להוצאה שנקבעה בחוק.",
+  "key_points": [
+   "תוספת של כ-8 מיליארד שקל לקרן הפיצויים בשנת 2026",
+   "ההוצאות מהקרן מתחילת המלחמה ועד סוף 2025: 37 מיליארד שקל",
+   "הגרעון ב-12 החודשים עד נובמבר: 3.3% מהתוצר, לעומת יעד של 4.9%",
+   "מערכת הביטחון בחריגה של כ-20 מיליארד שקל ביחס לחוק"
+  ],
+  "names": [
+   {
+    "name": "משרד האוצר",
+    "type": "org",
+    "who": "הגוף שפרסם את תזכיר החוק"
+   },
+   {
+    "name": "קרן הפיצויים לשעת חירום",
+    "type": "org",
+    "who": "קרן ממשלתית שממומנת ממס רכישה על נדל\"ן, משמשת לפיצויים בשעת חירום"
+   }
+  ],
+  "why_it_matters": "לציבור ולעסקאות נדל\"ן: הגידול בהפרשה נשען על מס הרכישה, ולפי הדיווח הציבור משלם יותר מסים ומקבל פחות שירותים.",
+  "topic": "מאקרו וכלכלה"
+ },
+ {
   "id": "https://www.calcalistech.com/ctechnews/article/sk6tg3zb7e",
   "url": "https://www.calcalistech.com/ctechnews/article/sk6tg3zb7e",
   "source": "CTech",
@@ -8405,81 +8439,6 @@
    }
   ],
   "why_it_matters": "",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bd0NIaWl0VkJsU2lPNTU5STZyX0RSRm8zNFdzUFVrczdXNEhkOWJDWjVvcWVOUXdNZnpZOGFQM0RPZ3J2SkdqOW14em56VHJFOS00X1RCZDl3VVRkSGxSTzRfZ2Y5YmFISmZB?oc=5",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bd0NIaWl0VkJsU2lPNTU5STZyX0RSRm8zNFdzUFVrczdXNEhkOWJDWjVvcWVOUXdNZnpZOGFQM0RPZ3J2SkdqOW14em56VHJFOS00X1RCZDl3VVRkSGxSTzRfZ2Y5YmFISmZB?oc=5",
-  "source": "כלכליסט",
-  "source_id": "calcalist",
-  "title": "תחזית קודרת של גייטס: מתקפת סייבר מדי שבוע בשנה הקרובה",
-  "subtitle": "",
-  "image": null,
-  "published": "2026-12-11T15:32:00+00:00",
-  "paywalled": false,
-  "headline_only": true,
-  "essence": "מביל גייטס צופה מתקפת סייבר מדי שבוע בשנה הקרובה.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "מביל גייטס",
-    "type": "person",
-    "who": "מייסד מיקרוסופט"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tb1kxb0FmYU9sN2JlTUpxWnN5MkdjNklGTTNTSlBGSDBNVnVPU0M4a000WVJOVzFMeGNpNkpMYjM0NF9qcXM4M2tkWFJNZ2ZGeDVFOTBxYnRLWHBMSWo2T1NxTllueDVNM0E?oc=5",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tb1kxb0FmYU9sN2JlTUpxWnN5MkdjNklGTTNTSlBGSDBNVnVPU0M4a000WVJOVzFMeGNpNkpMYjM0NF9qcXM4M2tkWFJNZ2ZGeDVFOTBxYnRLWHBMSWo2T1NxTllueDVNM0E?oc=5",
-  "source": "כלכליסט",
-  "source_id": "calcalist",
-  "title": "הקיפאון נמשך: צניחה במכירת הדירות בספטמבר, הטבות המימון בשיא",
-  "subtitle": "",
-  "image": null,
-  "published": "2026-12-11T14:50:00+00:00",
-  "paywalled": false,
-  "headline_only": true,
-  "essence": "מכירת הדירות בישראל צנחה בספטמבר, בזמן שהטבות המימון לרוכשים הגיעו לשיא, כך שהקיפאון בשוק נמשך.",
-  "summary": "",
-  "key_points": [],
-  "names": [],
-  "why_it_matters": "",
-  "topic": "נדל\"ן"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/zh1a37ji2",
-  "url": "https://www.calcalistech.com/ctechnews/article/zh1a37ji2",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "“We'll start out with almost nothing”: Intel faces another year of server CPU shortages",
-  "subtitle": "CFO David Zinsner says Intel has depleted its finished-goods inventory and will need to rebuild supplies while expanding production. Even a doubling of Granite Rapids output will not fully close the gap with demand.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/18/BkTMZ9Ksle/BkTMZ9Ksle_0_1024_3000_1689_0_large.jpg",
-  "published": "2026-12-11T13:45:29.947849+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "אינטל מודיעה שמלאי המעבדים לשרתים כמעט אזל, ושהמחסור יימשך עד מחצית 2027, גם אחרי הכפלת הייצור של Granite Rapids.",
-  "summary": "בכנס Barclays אמר CFO של אינטל, דיוויד זינסנר, שהחברה נכנסת לשנה עם מלאי מוגמר כמעט ריק, ושהיא תכפיל את ייצור Granite Rapids, אבל זה עדיין לא יספיק לביקוש. המחסור צפוי להימשך במחצית הראשונה, והקלה צפויה במחצית השנייה, כשתגדל הקיבולת באורגון ותשתפר הזמינות של המצעים. הביקוש גדל לאורך 2026 בזכות שימוש גובר בסוכני AI ובעומסי הסקה, וחלק גדול ממנו כבר מכוסה בהסכמים ארוכי טווח. להגדלת הייצור מתוכננים תוספות ב-Intel 3 באירלנד ושכבות ייצור בארה\"ב.",
-  "key_points": [
-   "מלאי מעבדי השרת כמעט אזל לפני שנת 2027",
-   "הכפלת ייצור Granite Rapids עדיין לא תספיק",
-   "הקלה צפויה רק במחצית השנייה של 2027"
-  ],
-  "names": [
-   {
-    "name": "אינטל",
-    "type": "company",
-    "who": "יצרנית שבבים אמריקאית"
-   },
-   {
-    "name": "דיוויד זינסנר",
-    "type": "person",
-    "who": "CFO של אינטל"
-   }
-  ],
-  "why_it_matters": "המחסור בשבבי שרתים מגביל את יכולת מרכזי הנתונים להתרחב בזמן שהביקוש לבינה מלאכותית עולה, וזה משפיע על כל שרשרת האספקה.",
   "topic": "הייטק וסטארטאפים"
  }
 ]
