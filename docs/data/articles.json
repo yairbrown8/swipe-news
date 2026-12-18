@@ -1,5 +1,23 @@
 [
  {
+  "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmNPSy1MeFBzVjFIR2FzTi1jbGRRdjdoN0lzMVFLWVkwa25Wa29FZUpwc3FUUW5STlNzdzB2ZFhjb0FfMUZCaVRVQ3NGSTRnZU1XbnZHNDlWVzczbVhrTHJob29nTDJBUDRyaA?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmNPSy1MeFBzVjFIR2FzTi1jbGRRdjdoN0lzMVFLWVkwa25Wa29FZUpwc3FUUW5STlNzdzB2ZFhjb0FfMUZCaVRVQ3NGSTRnZU1XbnZHNDlWVzczbVhrTHJob29nTDJBUDRyaA?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "החשש להעברת שבבים לסין: ארה\"ב מכניסה 47 חברות לרשימה השחורה",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-18T18:13:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "essence": "ארה\"ב הכניסה 47 חברות לרשימה השחורה בחשש להעברת שבבים לסין, כך עולה מכותרת כלכליסט בלבד.",
+  "summary": "",
+  "key_points": [],
+  "names": [],
+  "why_it_matters": "",
+  "topic": "משפט ורגולציה"
+ },
+ {
   "id": "https://www.globes.co.il/news/article.aspx?did=1001568115",
   "url": "https://www.globes.co.il/news/article.aspx?did=1001568115",
   "source": "גלובס",
@@ -8350,39 +8368,5 @@
   ],
   "why_it_matters": "אם הבנקים יצמצמו את הגיוס של הצעירים, ייפגע המסלול שמכשיר את דור הבנקאים הבכירים של העתיד, והשאלה מי ילמד את המקצוע תיפתח מחדש.",
   "topic": "קריירה"
- },
- {
-  "id": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-6665-dcd2-a3ee-f66f5cc80000",
-  "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-6665-dcd2-a3ee-f66f5cc80000",
-  "source": "TheMarker",
-  "source_id": "themarker",
-  "title": "נטפליקס תשלם יותר מ–3.5 מיליארד דולר עבור זכויות המונדיאל בארה\"ב",
-  "subtitle": "ענקית הסטרימינג הבטיחה את זכויות השידור לטורנירי המונדיאל ב–2030 וב–2034 בארה\"ב, לאחר שגברה על פוקס ויוניוויז'ן",
-  "image": "https://img.haarets.co.il/bs/000001a2-666a-d770-afb7-e66fdc1b0000/57/24/5b5e345b4a23aace7899afa8a297/373482.jpg?width=900",
-  "published": "2026-12-11T18:56:23+00:00",
-  "paywalled": true,
-  "headline_only": false,
-  "essence": "נטפליקס תשלם יותר מ-3.5 מיליארד דולר על זכויות שידור למונדיאל בארה\"ב ב-2030 וב-2034, לאחר שגברה על פוקס ויוניוויז'ן.",
-  "summary": "",
-  "key_points": [],
-  "names": [
-   {
-    "name": "נטפליקס",
-    "type": "company",
-    "who": "ענקית הסטרימינג האמריקאית"
-   },
-   {
-    "name": "פוקס",
-    "type": "company",
-    "who": "רשת שידור אמריקאית שהתמודדה על הזכויות"
-   },
-   {
-    "name": "יוניוויז'ן",
-    "type": "company",
-    "who": "רשת שידור דוברת ספרדית שהתמודדה על הזכויות"
-   }
-  ],
-  "why_it_matters": "",
-  "topic": "מדיה ושיווק"
  }
 ]
