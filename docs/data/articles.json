@@ -1,5 +1,44 @@
 [
  {
+  "id": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+  "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+  "source": "TechCrunch",
+  "source_id": "techcrunch",
+  "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+  "subtitle": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
+  "published": "2026-12-18T22:30:13+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "נתוני השקעות אוניברסיטת קליפורניה מראים שתשואות Sequoia החזיקו מעמד בעוד רוב הקרנות האחרות לא, אך גם בקרן מובילה, קרנות הצמיחה נמצאות בתשואות חלשות יותר מקרנות השלב המוקדם.",
+  "summary": "UC השקיעה 322 מיליון דולר בקרן Sequoia Capital Global Growth III משנת 2018, שמוערכת כיום ב-3.71 דולר לכל דולר שהושקע, בתשואה שנתית של כ-26.8%. קרן US Venture XVI מ-2018 מוערכת ב-5.70 דולר לכל דולר, ו-US Venture XVII מ-2020 ב-3.84 דולר, בתשואה שנתית של כ-38.3% לאחר דמי ניהול. קרנות הצמיחה US Growth VIII ו-US Growth IX מוערכות ב-1.81 ו-1.38 דולר לכל דולר. לפי הנתונים, Sequoia הקטינה את ההתרחבות שבנתה בעשורים האחרונים, וסגרה את תוכנית ההאצה והסקאוט שלה ואת משרד לונדון. קרן GGV VII משנת 2019 מוערכת ב-1.02 דולר לכל דולר, והמדד הנוכחי הוא הערכה בלבד עד לסגירת הקרן.",
+  "key_points": [
+   "Sequoia US Venture XVI (2018): 5.70 דולר לכל דולר שהושקע",
+   "Sequoia Global Growth III (2018): 3.71 דולר לכל דולר, תשואה שנתית של כ-26.8%",
+   "קרנות הצמיחה US Growth VIII ו-IX: 1.81 ו-1.38 דולר לכל דולר",
+   "GGV VII (2019): 1.02 דולר לכל דולר, לפי הנתונים"
+  ],
+  "names": [
+   {
+    "name": "Sequoia Capital",
+    "type": "company",
+    "who": "קרן הון סיכון אמריקאית"
+   },
+   {
+    "name": "University of California",
+    "type": "org",
+    "who": "האוניברסיטה שפרסמה את נתוני ההשקעות של תיק ההון הפרטי שלה"
+   },
+   {
+    "name": "GGV",
+    "type": "company",
+    "who": "קרן הון סיכון שגשרה בין ארה\"ב לסין"
+   }
+  ],
+  "why_it_matters": "למשקיעים מוסדיים בקרנות הון סיכון: לפי הנתונים, קשה לזהות מנהלי קרנות שמספקים תשואות עקביות, וקרנות ותיקות אינן מבטיחות את הקרן הבאה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmNPSy1MeFBzVjFIR2FzTi1jbGRRdjdoN0lzMVFLWVkwa25Wa29FZUpwc3FUUW5STlNzdzB2ZFhjb0FfMUZCaVRVQ3NGSTRnZU1XbnZHNDlWVzczbVhrTHJob29nTDJBUDRyaA?oc=5",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmNPSy1MeFBzVjFIR2FzTi1jbGRRdjdoN0lzMVFLWVkwa25Wa29FZUpwc3FUUW5STlNzdzB2ZFhjb0FfMUZCaVRVQ3NGSTRnZU1XbnZHNDlWVzczbVhrTHJob29nTDJBUDRyaA?oc=5",
   "source": "כלכליסט",
