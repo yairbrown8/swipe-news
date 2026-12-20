@@ -1,5 +1,132 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/ozrcmahci",
+  "url": "https://www.calcalistech.com/ctechnews/article/ozrcmahci",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records",
+  "subtitle": "The group Handsome Boy Hacking Club says it extracted more than 300,000 records from the Israeli company's Salesforce system. There is currently no independent confirmation that the data originated from Vast Data.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/11/19/ry6Rc8jlZl/ry6Rc8jlZl_0_125_1200_676_0_large.jpg",
+  "published": "2026-12-20T21:03:46.411127+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "קבוצת ההאקרים Handsome Boy Hacking Club טוענת כי פרצה למערכת Vast Data וחשפה כ-300 אלף רשומות, אך הטענה טרם אומתה באופן עצמאי.",
+  "summary": "לפי ההודעה של הקבוצה, היא חילצה יותר מ-300 אלף רשומות ממערכת Salesforce של Vast Data. לפי מעקבים אחר תקיפות כופר, שם החברה הופיע באתר הדליפות של הקבוצה ב-18 בדצמבר, וכ-316,916 רשומות מזהות אישית מיוחסות לה. לפי DarkWebInformer, הקובץ שהוצע כ-374 מגה-בייט. עד כה אין אישור עצמאי כי המידע מקורו ב-Vast Data, וברור גם לא מה מכילות הרשומות, כמה אנשים עלולים להיפגע, והאם מדובר בנתוני לקוחות. Vast Data טרם פרסמה הודעה רשמית. החברה נוסדה ב-2016 על ידי Renen Hallak, ה-CEO, ופועלת בתחום תשתיות לאחסון ועיבוד נתונים לבינה מלאכותית. באפריל 2026 גייסה החברה בשווי של 30 מיליארד דולר, בהשתתפות Nvidia.",
+  "key_points": [
+   "הקבוצה טוענת כי חילצה יותר מ-300 אלף רשומות ממערכת Salesforce",
+   "הטענה טרם אומתה באופן עצמאי, ו-Vast Data לא פרסמה הודעה רשמית",
+   "לא ברור אילו נתונים כלולים ברשומות, וכמה לקוחות עלולים להיפגע",
+   "באפריל 2026 גייסה Vast Data בשווי של 30 מיליארד דולר"
+  ],
+  "names": [
+   {
+    "name": "Vast Data",
+    "type": "company",
+    "who": "חברת תשתיות AI ישראלית, שפעילותה כוללת אחסון ועיבוד נתונים"
+   },
+   {
+    "name": "Handsome Boy Hacking Club",
+    "type": "org",
+    "who": "קבוצת ההאקרים שטוענת לפריצה"
+   },
+   {
+    "name": "Renen Hallak",
+    "type": "person",
+    "who": "CEO של Vast Data"
+   }
+  ],
+  "why_it_matters": "למשקיעים ולשוק ההייטק: אם הטענה תאומת, פרצה כזו עשויה לפגוע באמון במאגרי נתונים של חברות AI מתקדמות.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/hbjqc4j0a",
+  "url": "https://www.calcalistech.com/ctechnews/article/hbjqc4j0a",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Israel's shipping administration says new Zim proposal still fails to protect national interests",
+  "subtitle": "The revised framework would give the Israeli entity 25 vessels and access to additional routes, but the Ministry of Transport's professional body says it does not guarantee the company's independence, profitability or ability to operate during a national emergency.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/02/15/rJdZ3OJdbl/rJdZ3OJdbl_0_0_2000_1123_0_large.jpg",
+  "published": "2026-12-20T20:06:12.709736+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "הרשות לשיפור השירותים במשרד התחבורה מתנגדת להצעה המתוקנת לרכישת Zim על ידי Hapag-Lloyd ו-FIMI, בעסקה בהיקף של 4.2 מיליארד דולר, וממליצה לדחות אותה.",
+  "summary": "לפי ההצעה המתוקנת, לישראל יוקצו 25 כלי שיט במקום 16, וכן גישה למסלולים נוספים, והחברה תשמור על כל הימאים הנוכחיים. FIMI תזרים 80 מיליון דולר הון, וממשלת גרמניה תעניק ערבות להתחייבויות Hapag-Lloyd כלפי Zim. לפי חוות הדעת של מנהלת הנמלים והספנות, השינויים לא מבטיחים את עצמאות החברה, רווחיותה או יכולתה לפעול בחירום לאומי, ולכן הרשות ממליצה לדחות את העסקה. הרשות ציינה כי ניתן לשקול את עמדתה אם יוגשו נתונים והבהרות נוספים, יחד עם חוות דעת משפטיות, כלכליות ומקצועיות. Zim נסחרת בבורסה בניו יורק, והמדינה מחזיקה במניה מיוחדת (golden share) המעניקה לה זכות וטו על העסקה. Hapag-Lloyd ו-FIMI חתמו בפברואר על הסכם לרכישת Zim בסך 4.2 מיליארד דולר.",
+  "key_points": [
+   "ההצעה המתוקנת מעניקה לחברה הישראלית 25 כלי שיט, לעומת 16 בהצעה הקודמת",
+   "FIMI תזרים 80 מיליון דולר הון, וממשלת גרמניה תעניק ערבות לחברת Hapag-Lloyd",
+   "הרשות ממליצה לדחות את העסקה, ואומרת שהשינויים לא מבטיחים עצמאות, רווחיות ויכולת פעולה בחירום",
+   "למדינה מניה מיוחדת שמעניקה זכות וטו על העסקה"
+  ],
+  "names": [
+   {
+    "name": "Zim",
+    "type": "company",
+    "who": "חברת שילוח ישראלית הנסחרת בניו יורק"
+   },
+   {
+    "name": "Hapag-Lloyd",
+    "type": "company",
+    "who": "חברת שילוח גרמנית, רוכשת את Zim יחד עם FIMI"
+   },
+   {
+    "name": "FIMI",
+    "type": "org",
+    "who": "קרן השקעות, רוכשת את Zim יחד עם Hapag-Lloyd"
+   },
+   {
+    "name": "הרשות לשיפור השירותים במשרד התחבורה",
+    "type": "org",
+    "who": "הגוף המקצועי במשרד התחבורה, שנתן את חוות הדעת"
+   }
+  ],
+  "why_it_matters": "למשקיעים ולשוק הספנות: החלטה נגד העסקה עשויה לעצור את רכישת Zim בשווי של מיליארדים, ולשנות את מבנה השוק.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
+  "id": "https://www.globes.co.il/news/article.aspx?did=1001568276",
+  "url": "https://www.globes.co.il/news/article.aspx?did=1001568276",
+  "source": "גלובס",
+  "source_id": "globes",
+  "title": "מהספרייה הלאומית ועד בתי מלון: מה עומד מאחורי אירועי הסייבר האחרונים",
+  "subtitle": "גל תקיפות סייבר בינלאומי מנצל חולשות ברכיבי מיקרוסופט ומשפיע גם על ארגונים בישראל • במקביל, דווח על חשש לדליפת פרטי לקוחות אירוקה ומנויי הספרייה הלאומית דרך ספקית הדיוור ActiveTrail, ועל הודעות פישינג לאורחי מלונות הכוללות פרטי הזמנות אמיתיים",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1723041143/COT_Pic/SHUTTERSTOCK_bt63ju.jpg",
+  "published": "2026-12-20T19:58:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "לפי Check Point, בדצמבר נרשמה עלייה של 30% בתקיפות סייבר בישראל לעומת דצמבר אשתקד, והגל מנצל חולשה קריטית ברכיב ASP.NET של Microsoft.",
+  "summary": "לפי מערך הסייבר הלאומי, הגל מנצל חולשות נפוצות במערכות ארגוניות, ובהן חולשה קריטית ברכיב ASP.NET שעליה דיווחה Microsoft בעדכון האבטחה של דצמבר 2026. מערך הסייבר הלאומי הפיץ התרעה לגבי החולשות לפני כשבוע, יחד עם הנחיה להטמיע את העדכונים, ופנה לארגונים שזוהו כחשופים. לדברי גיל מסינג, ראש המטה ב-Check Point, מדובר ברוח התקופה ולא באירוע בודד, ובאירועים האחרונים בולטת תקיפות שרשרת אספקה, שבהן פגיעה בספק אחד משפיעה על לקוחותיו הרבים. לפי נתוני Check Point, נרשמו בישראל 2,600 תקיפות בממוצע לארגון בשבוע. במקביל, אירוע אבטחה אצל ספקית הדיוור ActiveTrail העלה חשש לדליפת פרטי לקוחות של אירוקה ומנויי הספרייה הלאומית.",
+  "key_points": [
+   "עלייה של 30% בתקיפות בישראל בדצמבר לעומת דצמבר אשתקד",
+   "חולשה קריטית ברכיב ASP.NET של Microsoft מנוצלת באופן נרחב",
+   "מערך הסייבר הלאומי הפיץ התרעה ופנה לארגונים חשופים לפני כשבוע",
+   "אירוע אצל ספקית הדיוור ActiveTrail מעלה חשש לדליפת פרטי לקוחות"
+  ],
+  "names": [
+   {
+    "name": "Check Point",
+    "type": "company",
+    "who": "חברת סייבר ישראלית"
+   },
+   {
+    "name": "מערך הסייבר הלאומי",
+    "type": "org",
+    "who": "הגוף הממשלתי שהפיץ התרעה לארגונים"
+   },
+   {
+    "name": "Microsoft",
+    "type": "company",
+    "who": "הפיתוח של רכיב ASP.NET, שבו נמצאה החולשה"
+   },
+   {
+    "name": "גיל מסינג",
+    "type": "person",
+    "who": "ראש המטה ב-Check Point"
+   }
+  ],
+  "why_it_matters": "לארגונים ולצרכנים: עדכוני אבטחה מיידיים הם הדרך המרכזית להגן על מערכות, ובמיוחד מערכות שרשרת האספקה.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.ice.co.il/finance/news/article/1142108",
   "url": "https://www.ice.co.il/finance/news/article/1142108",
   "source": "אייס",
@@ -7652,134 +7779,5 @@
   ],
   "why_it_matters": "אם הרפורמה במזון תתקדם, המחירים של מוצרי היסוד עשויים לרדת, אבל היצרנים הגדולים יתנגדו לשינוי.",
   "topic": "צרכנות"
- },
- {
-  "id": "https://www.ice.co.il/finance/news/article/1141232",
-  "url": "https://www.ice.co.il/finance/news/article/1141232",
-  "source": "אייס",
-  "source_id": "ice",
-  "title": "ממכירות דירות והגירעון בארץ ועד תחזית הפד: הכלכלנים הבכירים מנתחים",
-  "subtitle": "בסקירת המאקרו השבועית מעריכים כלכלני לידר שוקי הון והכלכלן הראשי יונתן כץ כי הגירעון השנתי בישראל לא יעלה על 3.5%–3.7% תוצר על רקע גידול בהכנסות ממסים, ומזהירים מפני לחצים פיסקאליים והעלאות מסים אפשריות ב-2027, לצד האצה בפעילות העסקית בארץ וניציות מצד הפד בארה\"ב",
-  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_599/rsz_615_346_165120052026.jpg",
-  "published": "2026-12-13T20:40:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "לפי כלכלני לידר, הגירעון השנתי בישראל לא יעלה על 3.5%–3.7% תוצר, בזכות גידול של 13% בהכנסות ממסים מתחילת השנה.",
-  "summary": "הגירעון ב-12 החודשים עד נובמבר עמד על 3.3% תוצר. הוצאות המשרדים עלו ב-4.5% מתחילת השנה, כשהוצאות הביטחון גדלו ב-11.1%. לקראת 2027 מעריכים הכלכלנים שהגירעון יהיה מאתגר יותר, בשל הכנסות חד-פעמיות שלא יחזרו. לידר מציינת את המלצת רשות המסים להגדלת ההכנסות ב-30 מיליארד שקל בשנה הבאה, כולל ביטול פטורים ממע\"מ.",
-  "key_points": [
-   "גירעון של 3.3% תוצר ב-12 החודשים עד נובמבר",
-   "הכנסות ממסים עלו ב-13% מתחילת השנה",
-   "המלצה להגדלת ההכנסות ב-30 מיליארד שקל בשנה הבאה"
-  ],
-  "names": [
-   {
-    "name": "לידר שוקי הון",
-    "type": "company",
-    "who": "חברת השקעות ישראלית, מפרסמת סקירות מאקרו"
-   },
-   {
-    "name": "יונתן כץ",
-    "type": "person",
-    "who": "הכלכלן הראשי של לידר"
-   },
-   {
-    "name": "רשות המסים",
-    "type": "org",
-    "who": "הגוף שהמליץ להגדיל את ההכנסות ממסים"
-   }
-  ],
-  "why_it_matters": "ההכנסות ממסים מסייעות לעמוד ביעד הגירעון, אבל ההוצאה הביטחונית הגוברת מאיימת על היציבות התקציבית בשנים הבאות.",
-  "topic": "מאקרו וכלכלה"
- },
- {
-  "id": "https://www.ice.co.il/digital-140/news/article/1141238",
-  "url": "https://www.ice.co.il/digital-140/news/article/1141238",
-  "source": "אייס",
-  "source_id": "ice",
-  "title": "הבוטים עקפו את בני האדם בתנועה באינטרנט. עכשיו הם גם מחזיקים בכרטיס האשראי שלנו",
-  "subtitle": "יותר מ-53% מהתנועה באינטרנט כבר מתבצעת על ידי מכונות. מיליוני אנשים אימצו בחודשים האחרונים סוכני AI אישיים, וכמעט 40% ממשתמשי אחד הסוכנים המדוברים בעולם מחברים אליו כרטיס אשראי בתוך שלושה שבועות בלבד. בזמן שחברות משקיעות מיליונים בעיצוב אתרים ובשיפור חוויית המשתמש, סוג חדש של לקוח נכנס לחנויות הדיגיטליות ומשנה לחלוטין את חוקי המשחק",
-  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_15141312202666.jpg",
-  "published": "2026-12-13T20:17:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "יותר מ-53% מהתנועה באינטרנט כבר מתבצעת על ידי מכונות, ומוצרי סוכני AI אישיים מתחילים לבצע גם רכישות בכרטיסי אשראי.",
-  "summary": "לפי דוח Imperva מ-Thales, בשנת 2024 עקפה לראשונה התנועה האוטומטית את התנועה האנושית. מטא דיווחה כי בתוך שישה שבועות הגדירו יותר מ-10 מיליון אנשים סוכן אישי ב-Muse, וכרבע מהם השתמשו בו ביום נתון. לפי ריאיון ל-Business Insider בנובמבר, כמעט 40% ממשתמשי Instinct מחברים את כרטיס האשראי האישי שלהם. בספטמבר דיווחה החברה על קצב עסקאות שנתי של יותר ממיליארד דולר, כשהשירות עדיין היה זמין בהזמנה בלבד.",
-  "key_points": [
-   "יותר מ-53% מהתנועה באינטרנט אוטומטית",
-   "מעל 10 מיליון משתמשים ב-Muse בתוך שישה שבועות",
-   "כמעט 40% ממשתמשי Instinct מחברים כרטיס אשראי"
-  ],
-  "names": [
-   {
-    "name": "Imperva",
-    "type": "company",
-    "who": "חברת סייבר שמפרסמת דוח בוטים שנתי"
-   },
-   {
-    "name": "Thales",
-    "type": "company",
-    "who": "קבוצה בינלאומית שחברת Imperva שייכת לה"
-   },
-   {
-    "name": "מטא",
-    "type": "company",
-    "who": "הבעלים של Muse ושל וואטסאפ"
-   },
-   {
-    "name": "Instinct",
-    "type": "company",
-    "who": "סוכן AI אישי"
-   },
-   {
-    "name": "Business Insider",
-    "type": "org",
-    "who": "אתר חדשות אמריקאי שפרסם את הריאיון"
-   }
-  ],
-  "why_it_matters": "אם צרכנים ישתמשו בסוכנים לרכישה, חנויות ברשת יצטרכו להתאים את עצמן לבוטים, ולא לחסום אותם בלבד.",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7",
-  "url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
-  "subtitle": "Founded in January 2025, Wonderful has raised more than $800 million and reached a $5 billion valuation in its latest funding round.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/09/02/SkVGMy800zl/SkVGMy800zl_0_86_1200_676_0_large.jpg",
-  "published": "2026-12-13T19:44:01.053424+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "Wonderful, סטארטאפ ישראלי לבינה מלאכותית שנוסד בינואר 2025, הגדיל את ה-ARR שלו מ-1 מיליון דולר ל-125 מיליון דולר תוך 15 חודשים.",
-  "summary": "החברה גייסה למעלה מ-800 מיליון דולר, ובסבב האחרון הגיעה לשווי של 5 מיליארד דולר, בהובלת Insight Partners ובהשתתפות Salesforce. בספטמבר דיווחה על ARR של כ-70 מיליון דולר, וצפתה לעבור 100 מיליון עד סוף 2026. החברה התחילה בסוכני AI למוקדי שירות קוליים, ומציעה כיום מערכת הפעלה לארגונים. יש לה כ-650 עובדים, מחציתם בישראל, ולקוחות ישראליים כמו מכבי שירותי בריאות וחברת החשמל.",
-  "key_points": [
-   "ARR של 125 מיליון דולר תוך 15 חודשים",
-   "שווי של 5 מיליארד דולר בסבב האחרון",
-   "כ-650 עובדים, מחציתם בישראל"
-  ],
-  "names": [
-   {
-    "name": "Wonderful",
-    "type": "company",
-    "who": "סטארטאפ ישראלי לבינה מלאכותית, שנוסד ב-2025"
-   },
-   {
-    "name": "Insight Partners",
-    "type": "company",
-    "who": "קרן השקעות אמריקאית, הובילה את הסבב האחרון"
-   },
-   {
-    "name": "Salesforce",
-    "type": "company",
-    "who": "ענקית תוכנה אמריקאית, השתתפה בסבב"
-   },
-   {
-    "name": "מכבי שירותי בריאות",
-    "type": "company",
-    "who": "קופת חולים ישראלית, לקוחה של Wonderful"
-   }
-  ],
-  "why_it_matters": "צמיחה כזו בזמן קצר מעידה על ביקוש עצום לסוכני AI בארגונים, ומראה שחברות ישראליות יכולות להגיע לקנה מידה בינלאומי מהר.",
-  "topic": "הייטק וסטארטאפים"
  }
 ]
