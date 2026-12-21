@@ -1,5 +1,186 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/xv6wtid1j",
+  "url": "https://www.calcalistech.com/ctechnews/article/xv6wtid1j",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "New digital bank Esh enters Israeli market with promise to share profits with customers",
+  "subtitle": "After the collapse of its planned acquisition by Isracard, Esh is going independent, offering customers a share of the interest income generated from their deposits as it seeks to challenge established banks.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/06/30/By00cGNZ7Gg/By00cGNZ7Gg_1_83_1601_901_0_large.jpg",
+  "published": "2026-12-21T11:25:49.082019+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "הבנק הדיגיטלי Esh נפתח לציבור לאחר שבנק ישראל הסיר את ההגבלות מהרישיון שלו, והוא מציע לחלוק עם הלקוחות חלק מהכנסות הריבית, לאחר שמכירתו לישראכרט התפרקה.",
+  "summary": "לפי הדיווח, בנק ישראל השלים את הליך הרישוי והסיר את ההגבלות מהרישיון של Esh Israel Bank, ארבע שנים לאחר רישיון מותנה. המודל העסקי מבוסס על חלוקת הכנסות שוויונית: הבנק מעביר ללקוחות 50% מהכנסות הריבית על יתרות העו\"ש, ועד 80% מהכנסות הפקדונות. הבנק אינו גובה עמלות ניהול חשבון או דמי מנוי, ואינו מתנה פתיחת חשבון בהעברת משכורת. בשלב זה פתיחת חשבון מיידית זמינה בהזמנה מלקוח קיים, עם עד שלוש הזמנות לכל לקוח. לפי יו\"ר הבנק, פרופ' שמואל האוזר, החזון הוא לבנות בנק גדול, וייתכנו שותפויות שיאיצו את הצמיחה. ישראכרט פרשה מהסכם הרכישה, ולכן הבנק פועל כעצמאי, בלי בסיס הלקוחות הנרחב של חברת כרטיסי האשראי.",
+  "key_points": [
+   "בנק ישראל הסיר את ההגבלות מהרישיון של Esh, לאחר ארבע שנים מרישיון מותנה",
+   "הבנק מעביר ללקוחות 50% מהכנסות הריבית על יתרות העו\"ש",
+   "אין עמלות ניהול חשבון או דמי מנוי",
+   "פתיחת חשבון מיידית זמינה בהזמנה מלקוח קיים, עם עד שלוש הזמנות לכל לקוח"
+  ],
+  "names": [
+   {
+    "name": "Esh Israel Bank",
+    "type": "company",
+    "who": "בנק דיגיטלי ישראלי, שנפתח לציבור"
+   },
+   {
+    "name": "ישראכרט",
+    "type": "company",
+    "who": "חברת כרטיסי אשראי, שפרשה מהסכם לרכישת הבנק"
+   },
+   {
+    "name": "פרופ' שמואל האוזר",
+    "type": "person",
+    "who": "יו\"ר Esh Israel Bank"
+   },
+   {
+    "name": "קובי מלכין",
+    "type": "person",
+    "who": "מנכ\"ל Esh Israel Bank"
+   }
+  ],
+  "why_it_matters": "ללקוחות ולבנקים: מודל של שיתוף בהכנסות הריבית מציע חלופה לבנקים הוותיקים, אך ללא בסיס לקוחות של חברת כרטיסי אשראי.",
+  "topic": "שוק ההון"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/hkh11cuibql",
+  "url": "https://www.calcalistech.com/ctechnews/article/hkh11cuibql",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Israeli tech M&A crossed $35 billion in 2026. These were the biggest deals",
+  "subtitle": "The year's largest transactions included Amazon's agreement involving Decart, Proofpoint's $6.3 billion purchase of Varonis and Nuvei's $2.75 billion acquisition of Payoneer.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/01/SJxYzKu3yXl/SJxYzKu3yXl_0_41_3000_1689_0_large.jpg",
+  "published": "2026-12-21T10:54:00.259640+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "לפי CTech Data, חברות ישראליות היו מעורבות ב-104 מיזוגים ורכישות שהוכרזו ב-2026, בהיקף של לפחות 35.6 מיליארד דולר, כשהעסקאות הגדולות כוללות את Decart, Varonis ו-Payoneer.",
+  "summary": "הדירוג כולל רק עסקאות שהוכרזו ב-2026, ולא עסקאות שנסגרו השנה לאחר שהוכרזו ב-2025, כמו רכישת Wiz על ידי Google בכ-32 מיליארד דולר ורכישת CyberArk בכ-25 מיליארד דולר. Amazon הסכימה לרכוש את הטכנולוגיה מאחורי Decart, ואת הצוות שלה, בעסקה בשווי של כ-7.5 מיליארד דולר בתשלום במזומן ובמניות. Proofpoint תרכוש את Varonis, שנוסדה בישראל ונסחרת בנאסד\"ק, בעסקה במזומן בשווי של כ-6.3 מיליארד דולר, לפי 49.75 דולר למניה, עם סגירה צפויה בחצי הראשון של 2027. Nuvei תרכוש את Payoneer בכ-2.75 מיליארד דולר במזומן, לפי 7.40 דולר למניה, ותוציא אותה מהמסחר. Visa תרכוש את BioCatch בכ-2.4 מיליארד דולר במזומן.",
+  "key_points": [
+   "104 מיזוגים ורכישות של חברות ישראליות הוכרזו ב-2026, בהיקף של לפחות 35.6 מיליארד דולר",
+   "Amazon תרכוש את הטכנולוגיה של Decart בכ-7.5 מיליארד דולר",
+   "Proofpoint תרכוש את Varonis בכ-6.3 מיליארד דולר במזומן",
+   "Nuvei תרכוש את Payoneer בכ-2.75 מיליארד דולר ותוציא אותה מהמסחר"
+  ],
+  "names": [
+   {
+    "name": "Amazon",
+    "type": "company",
+    "who": "חברת הענן והמסחר האמריקאית, רוכשת את הטכנולוגיה של Decart"
+   },
+   {
+    "name": "Decart",
+    "type": "company",
+    "who": "סטארטאפ ישראלי בתחום ה-AI, שטכנולוגיית האופטימיזציה שלו נרכשת"
+   },
+   {
+    "name": "Proofpoint",
+    "type": "company",
+    "who": "חברת אבטחת סייבר אמריקאית, רוכשת את Varonis"
+   },
+   {
+    "name": "Varonis",
+    "type": "company",
+    "who": "חברת אבטחת מידע ואנליטיקה, נוסדה בישראל ונסחרת בנאסד\"ק"
+   },
+   {
+    "name": "Nuvei",
+    "type": "company",
+    "who": "חברת תשלומים קנדית, רוכשת את Payoneer"
+   },
+   {
+    "name": "Payoneer",
+    "type": "company",
+    "who": "חברת תשלומים בין-לאומיים לעסקים ולפרילנסרים"
+   }
+  ],
+  "why_it_matters": "למשקיעים ולשוק ההייטק: היקף המיזוגים מראה שחברות ישראליות נרכשות בעסקאות גדולות, ושוק הסייבר במיוחד מתמזג.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/skrauou11qx",
+  "url": "https://www.calcalistech.com/ctechnews/article/skrauou11qx",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Solo founder builds clinical trial AI in six months and sells it for millions",
+  "subtitle": "Doron Levy, 29, founded Fenix Health without raising outside capital and developed its AI platform single-handedly after his mother’s hospitalization. Bioforum has acquired the technology in a deal estimated to be worth low single-digit millions of dollars.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/21/ry5LluIWQe/ry5LluIWQe_0_0_1919_1081_0_large.jpg",
+  "published": "2026-12-21T10:03:29.161111+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Bioforum רוכשת את הטכנולוגיה של Fenix Health, סטארטאפ שהוקם לפני כחצי שנה בלי גיוס הון חיצוני, בעסקה שמוערכת בכמה מיליוני דולר נמוכים.",
+  "summary": "לפי הדיווח, Fenix Health פיתחה פלטפורמת AI שמחברת בין בתי חולים, חברות תרופות וחברות CRO שמנהלות ניסויים קליניים, ומבצעת אוטומציה לחלק גדול מהעבודה הידנית בהעברת נתונים. הפלטפורמה משולבת עם מערכות ניסויים קליניים קיימות, כגון Medidata Rave, Veeva ו-Viedoc, ומזהה ומתקנת אי-התאמות בנתונים בין הרשומות הרפואיות למאגרי הניסויים. לפי הדיווח, הפלטפורמה כבר בשימוש ב-Bioforum לאחר אימות על נתונים מהמערכת. במסגרת העסקה מתוכננת הובלת פיתוח מוצרי ה-AI של Bioforum על ידי דורון לוי, ושתי החברות כבר פועלות להרחבת השימוש ב-AI לתיעוד, לבקרת איכות ולביוסטטיסטיקה.",
+  "key_points": [
+   "Fenix Health הוקמה לפני כחצי שנה ללא גיוס הון חיצוני",
+   "הפלטפורמה מבצעת אוטומציה להעברת נתוני ניסויים קליניים בין בתי חולים לחברות התרופות",
+   "Bioforum רוכשת את הטכנולוגיה בעסקה שמוערכת בכמה מיליוני דולר נמוכים",
+   "הפלטפורמה כבר בשימוש ב-Bioforum"
+  ],
+  "names": [
+   {
+    "name": "Fenix Health",
+    "type": "company",
+    "who": "סטארטאפ ישראלי שפיתח פלטפורמת AI לניסויים קליניים"
+   },
+   {
+    "name": "Bioforum",
+    "type": "company",
+    "who": "חברת CRO עולמית לניהול נתונים קליניים וביוסטטיסטיקה"
+   },
+   {
+    "name": "דורון לוי",
+    "type": "person",
+    "who": "מייסד Fenix Health"
+   }
+  ],
+  "why_it_matters": "להייטק הרפואי ולסטארטאפים: פיתוח סולו של מוצר AI עשוי להגיע לעסקה תוך חודשים, גם בלי גיוס הון.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.ice.co.il/digital-140/news/article/1142174",
+  "url": "https://www.ice.co.il/digital-140/news/article/1142174",
+  "source": "אייס",
+  "source_id": "ice",
+  "title": "עין שלישית נערכת לייצור באירופה: מקימה חברה בת בגרמניה",
+  "subtitle": "החברה הביטחונית הישראלית מקימה חברה בת בגרמניה בעקבות התקדמות בשיתוף הפעולה עם יצרנית אירופית מובילה של כלי רכב קרביים משוריינים. החברה נערכת גם לאפשרות של ייצור באירופה, בהתאם לדרישת הלקוחה",
+  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_642/rsz_615_346_ice-20261221-ad2e4fdb.jpg",
+  "published": "2026-12-21T09:33:00+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "עין שלישית מקימה חברה בת בגרמניה בעקבות שיתוף פעולה עם יצרנית אירופית של כלי רכב משוריינים, והחברה נערכת גם לייצור באירופה.",
+  "summary": "לפי הדיווח, עין שלישית, שהוקמה ב-2010 ומתמחה במערכות אלקטרו-אופטיות עם בינה מלאכותית, מקימה חברה בת בגרמניה. מטרת הקמת החברה לקדם את פיתוח מערכת ההגנה מפני רחפנים Argus Shield, בכלי הרכב הקרביים של היצרנית האירופית, וההיערכות לייצור באירופה לפי דרישת הלקוחה. הניסויים שנערכו עם הלקוחה האירופית נתנו בסיס להמשך העבודה המשותפת. החברה הבת תנוהל על ידי יואל מוטולה, סמנכ\"ל הטכנולוגיות ואחד ממייסדי עין שלישית, ותגייס גם עובדים מקומיים. לא נחשפו זהות היצרנית, היקף ההשקעה או פוטנציאל ההכנסות, וטרם דווחה הזמנה מסחרית רחבת היקף.",
+  "key_points": [
+   "הקמת חברה בת בגרמניה בעקבות שיתוף פעולה עם יצרנית אירופית של כלי רכב משוריינים",
+   "המערכת Argus Shield נועדה להגן מפני רחפנים על כלי רכב קרביים",
+   "החברה נערכת לאפשרות של ייצור באירופה",
+   "טרם דווחה הזמנה מסחרית רחבת היקף"
+  ],
+  "names": [
+   {
+    "name": "עין שלישית",
+    "type": "company",
+    "who": "חברה ישראלית שפועלת במערכות אלקטרו-אופטיות עם AI, שהוקמה ב-2010"
+   },
+   {
+    "name": "Argus Shield",
+    "type": "company",
+    "who": "מערכת הגנה מפני רחפנים של עין שלישית"
+   },
+   {
+    "name": "יואל מוטולה",
+    "type": "person",
+    "who": "סמנכ\"ל הטכנולוגיות של עין שלישית, ינהל את החברה הבת"
+   },
+   {
+    "name": "ליאור סגל",
+    "type": "person",
+    "who": "מנכ\"ל עין שלישית"
+   }
+  ],
+  "why_it_matters": "לענף הביטחוני: הקמה של חברות בת באירופה עשויה להפוך את החברות הישראליות לשחקנים מקומיים בשוקי הביטחון האירופיים.",
+  "topic": "עסקים ותאגידים"
+ },
+ {
   "id": "https://www.ice.co.il/realestate/news/article/1142167",
   "url": "https://www.ice.co.il/realestate/news/article/1142167",
   "source": "אייס",
@@ -7505,180 +7686,5 @@
   ],
   "why_it_matters": "אם העסקה תיסגר, הממשלה תשמור על שליטה בשרשרת האספקה לחירום דרך זכות הזהב, והשאלה היא אם ההצעה המעודכנת תספיק כדי לאשר אותה.",
   "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
-  "url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "CrowdStrike on verge of acquiring 18-month-old Israeli cyber startup Novee in $350-400 million deal",
-  "subtitle": "The deal would mark another major Israeli acquisition for the American cybersecurity giant and an exceptionally fast exit for Novee, which has raised $51.5 million since its founding in 2025. The startup develops AI-powered technology for continuous penetration testing, simulating the tactics of real-world attackers to identify vulnerabilities before they are exploited.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/01/14/SJJE3lSBWe/SJJE3lSBWe_0_217_3000_1689_0_large.jpg",
-  "published": "2026-12-14T11:17:57.621041+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "CrowdStrike מתקרבת לרכישת Novee, סטארטאפ ישראלי לבדיקות חדירה מבוססות AI, בעסקה של 350 עד 400 מיליון דולר.",
-  "summary": "Novee נוסדה במאי 2025 וגייסה 51.5 מיליון דולר. המייסדים הם איידו גפן, גון חלמיש ועומר נינברג, ובין המשקיעים YL Ventures, Canaan Partners והמשקיע אורן זאב. החברה מפתחת סוכני AI שמדמים את דרכי הפעולה של תוקפים אמיתיים, ומאפשרת בדיקות חדירה מתמשכות במקום בדיקות תקופתיות. בשוק יש גם עסקאות נוספות: פאלו אלטו במגעים לרכישת Terra Security, חברה ישראלית נוספת בתחום.",
-  "key_points": [
-   "עסקה של 350 עד 400 מיליון דולר",
-   "Novee נוסדה במאי 2025 וגייסה 51.5 מיליון דולר",
-   "בדיקות חדירה מתמשכות בעזרת סוכני AI"
-  ],
-  "names": [
-   {
-    "name": "CrowdStrike",
-    "type": "company",
-    "who": "חברת סייבר אמריקאית"
-   },
-   {
-    "name": "Novee",
-    "type": "company",
-    "who": "סטארטאפ ישראלי לבדיקות חדירה מבוססות AI"
-   },
-   {
-    "name": "Palo Alto Networks",
-    "type": "company",
-    "who": "ענקית סייבר אמריקאית"
-   },
-   {
-    "name": "Terra Security",
-    "type": "company",
-    "who": "חברת סייבר ישראלית"
-   }
-  ],
-  "why_it_matters": "רכישות של סטארטאפים ישראליים בתחום הסייבר נמשכות במהירות, וזה מראה שהביקוש לכלי AI לאבטחה גדל במהירות.",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.ice.co.il/digital-140/news/article/1141376",
-  "url": "https://www.ice.co.il/digital-140/news/article/1141376",
-  "source": "אייס",
-  "source_id": "ice",
-  "title": "בזק בעסקה של 240 מיליון שקל: קו תקשורת תת ימי בין ישראל לאיטליה",
-  "subtitle": "המטרה: מנוע צמיחה נוסף הנשען על הביקושים הגלובליים לתשתיות דיגיטליות בעידן הבינה המלאכותית. תומר ראב\"ד, יו\"ר קבוצת בזק, על ההסכם המחייב עם Sparkle האיטלקית: \"הפרויקט מציב את ישראל בחזית הגלובלית, כנתיב נתונים אסטרטגי בין יבשות\"",
-  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_571/rsz_615_346_39ice11112025.jpg",
-  "published": "2026-12-14T11:06:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "בזק חתמה הסכם מחייב עם Sparkle האיטלקית להקמה, תפעול ומסחור של כבל תת-ימי חדש בין ישראל לאיטליה, בעסקה של כ-240 מיליון שקל.",
-  "summary": "המערכת החדשה תצטרף לכבל הקיים של בזק, שנחנך ב-2012 ותוכנן לנפחי תעבורה נמוכים יותר. לפי מתווה השותפות, Sparkle תהיה אחראית להקמת מערכת הכבלים ולניהולה, ואילו בזק אחראית להקמה ולחלק מהפעילות. פרויקט נוסף נמצא על הפרק לשנת 2028. החברה מעריכה שהפרויקט ייצור הזדמנויות עסקיות ופיננסיות.",
-  "key_points": [
-   "כ-240 מיליון שקל",
-   "כבל תת-ימי חדש בין ישראל לאיטליה",
-   "פרויקט נוסף על הפרק לשנת 2028"
-  ],
-  "names": [
-   {
-    "name": "בזק",
-    "type": "company",
-    "who": "חברת התקשורת הגדולה בישראל"
-   },
-   {
-    "name": "Sparkle",
-    "type": "company",
-    "who": "חברת תקשורת איטלקית"
-   }
-  ],
-  "why_it_matters": "הביקוש לתשתיות להעברת נתונים גדל בזכות שירותי ענן ובינה מלאכותית, וזה מעניק לבזק מקום בשרשרת התעבורה העולמית.",
-  "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/sizujtuh8",
-  "url": "https://www.calcalistech.com/ctechnews/article/sizujtuh8",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "F5 CEO says Zenity gives it a way to stop AI agents from taking the wrong actions",
-  "subtitle": "The Israeli startup, acquired in a $900 million deal earlier this month, analyzes agents' behavior and intent, while F5 can enforce decisions in the traffic flowing between agents and corporate systems.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/08/03/HyFJElRSGe/HyFJElRSGe_0_0_1280_721_0_large.jpg",
-  "published": "2026-12-14T10:08:22.993358+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "F5 רכשה את Zenity, סטארטאפ ישראלי שמנתח את התנהגות סוכני AI, בעסקה של 900 מיליון דולר, ובעזרתה היא יכולה לעצור פעולות שגויות של הסוכנים.",
-  "summary": "בכנס Barclays נמסר שחברה טכנולוגית גדולה משתמשת ב-Zenity לאבטחת עשרות אלפי סוכנים, וחברת תקשורת עושה זאת גם כן. Zenity מנתחת את התנהגות הסוכן ואת הכוונה שלו, ו-F5 יכולה לאכוף את ההחלטות בתעבורה שבין הסוכנים למערכות הארגון. הטענה היא שהשאלה אינה רק אם הפעולה מותרת טכנית, אלא גם אם היא עקבית עם מה שהסוכן התבקש לעשות. ההכרזה על הרכישה פורסמה ב-3 בדצמבר.",
-  "key_points": [
-   "עסקה של 900 מיליון דולר",
-   "אבטחת עשרות אלפי סוכנים אצל לקוח גדול",
-   "אכיפת החלטות בתעבורה בין הסוכנים למערכות"
-  ],
-  "names": [
-   {
-    "name": "F5",
-    "type": "company",
-    "who": "חברת אבטחה ותשתיות יישומים אמריקאית"
-   },
-   {
-    "name": "Zenity",
-    "type": "company",
-    "who": "סטארטאפ ישראלי לבקרת סוכני AI"
-   }
-  ],
-  "why_it_matters": "כשסוכני AI מבצעים מיליוני פעולות ביום, ארגונים צריכים כלים שיבדקו לא רק את ההרשאה אלא גם את ההקשר של הפעולה.",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.globes.co.il/news/article.aspx?did=1001567246",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001567246",
-  "source": "גלובס",
-  "source_id": "globes",
-  "title": "ביט כמעט הכפילה את גובה העמלה בתוך שנה, אבל האפליקציה עדיין הפסדית",
-  "subtitle": "בסוף השבוע הודיעה אפליקציית התשלומים על התייקרות נוספת והעלתה את גובה העמלה בפעם השנייה בשנה האחרונה ל־1.1% • למרות גל ההתייקרויות שנוגע ליותר ויותר לקוחות, בשוק מעריכים כי האפליקציה עדיין הפסדית • וגם: פרטים חדשים על המירוץ למנכ\"ל ביט",
-  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1735570154/direct/Yadin-Antebi_e7gjld.jpg",
-  "published": "2026-12-14T10:05:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "בנק הפועלים הודיע על העלאת עמלת קבלת הכספים באפליקציית ביט ל-1.1%, בפעם השנייה בשנה האחרונה, אף שהאפליקציה עדיין מפסידה.",
-  "summary": "לפי הבנק, הלקוחות המשלמים עמלה מהווים 9% בלבד ממשתמשי ביט. לפי דוחות בנק הפועלים, לביט 3.7 מיליון לקוחות נכון לרבעון השלישי. יש תקרה של 100 אלף שקל לקבלת כספים באפליקציה בשנה. תקרת היתרה שניתן לצבור בביט עלתה לאחרונה ל-50 אלף שקל,",
-  "key_points": [
-   "עמלה של 1.1% לקבלת כספים",
-   "3.7 מיליון לקוחות ביט נכון לרבעון השלישי",
-   "תקרה של 100 אלף שקל לקבלה בשנה"
-  ],
-  "names": [
-   {
-    "name": "בנק הפועלים",
-    "type": "company",
-    "who": "הבעלים של אפליקציית ביט"
-   },
-   {
-    "name": "ביט",
-    "type": "company",
-    "who": "אפליקציית תשלומים"
-   }
-  ],
-  "why_it_matters": "העלאות עמלה חוזרות על אפליקציה שעדיין מפסידה מעלות את השאלה אם היא תהפוך לרווחית בלי שהלקוחות יעזבו.",
-  "topic": "צרכנות"
- },
- {
-  "id": "https://www.ice.co.il/consumerism/news/article/1141354",
-  "url": "https://www.ice.co.il/consumerism/news/article/1141354",
-  "source": "אייס",
-  "source_id": "ice",
-  "title": "קרביץ במהלך עסקי רחב בישראל: נכנסת לשוק שמגלגל מיליארדים בשנה",
-  "subtitle": "קרביץ דיווחה כי כבר בתקופת ההשקה מכרה מאות מדפסות לבתי אב ולעסקים ברחבי הארץ, לצד חומרי גלם להדפסה. הכניסה לקטגוריה מלווה בהשקת מדפסות של המותג הבינלאומי Bambu Lab ובמעטפת שירות ומוצרים נלווים",
-  "image": "https://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_12211412202822.jpg",
-  "published": "2026-12-14T09:54:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "רשת קרביץ נכנסה לשוק מדפסות התלת-ממד עם השקת מדפסות של Bambu Lab, ולפי הדיווח מכרה כבר מאות מדפסות בתקופת ההשקה.",
-  "summary": "מחירי דגמי Bambu Lab מתחילים ב-890 שקל. שוק מדפסות התלת-ממד הביתיות עובר ירידת מחירים והנגשה לקהל רחב בעשור האחרון, ושוק המדפסות צומח בקצב שנתי מוערך של 15%–20%. ברשת נמסר שהכניסה לעולם הדפסת התלת-ממד היא מהלך טבעי עבור קרביץ, שכבר שנים מובילה את תחום הציוד.",
-  "key_points": [
-   "מחיר ההתחלה של Bambu Lab: 890 שקל",
-   "צמיחה שנתית מוערכת של 15%–20% בשוק המדפסות",
-   "מאות מדפסות נמכרו בתקופת ההשקה"
-  ],
-  "names": [
-   {
-    "name": "קרביץ",
-    "type": "company",
-    "who": "רשת ציוד ישראלית"
-   },
-   {
-    "name": "Bambu Lab",
-    "type": "company",
-    "who": "יצרנית מדפסות תלת-ממד"
-   }
-  ],
-  "why_it_matters": "כניסה של רשת קמעונאות גדולה לשוק מדפסות התלת-ממד יכולה להנגיש את הטכנולוגיה לבתים ולעסקים קטנים.",
-  "topic": "צרכנות"
  }
 ]
