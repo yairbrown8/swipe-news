@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KeXVhb0JwcDR3YUtTckZEeGpZQWFxbE5LTjlVYmtHTVY5M2ZaUTRBU2VYX0hYRDlZTDZoR1hIVEpZLUVOV1RBUS1zMXNxcEdSQS1raFR5c0ZITlIzazYwdkFFd3VqamNY?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KeXVhb0JwcDR3YUtTckZEeGpZQWFxbE5LTjlVYmtHTVY5M2ZaUTRBU2VYX0hYRDlZTDZoR1hIVEpZLUVOV1RBUS1zMXNxcEdSQS1raFR5c0ZITlIzazYwdkFFd3VqamNY?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "הלחץ של טראמפ עבד: יפן תשלם 57% יותר על הצבת הכוחות האמריקאיים בשטחה",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-25T17:25:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mVUpBQnhWRUEzOU0tSTJpejZqN0ZzeGdBa1hjRVExN1c3MlBaZ1NZV2ZTQS1icE0zQThzQmgzVmxnLUx4V2FNNGR3b2dnOWZETU5VeEUwZjFWNmZmVG5HeHVyVXhiMmIzdU5qLQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mVUpBQnhWRUEzOU0tSTJpejZqN0ZzeGdBa1hjRVExN1c3MlBaZ1NZV2ZTQS1icE0zQThzQmgzVmxnLUx4V2FNNGR3b2dnOWZETU5VeEUwZjFWNmZmVG5HeHVyVXhiMmIzdU5qLQ?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "טלטלה בבעלת טיקטוק: ראש חטיבת ה-AI לשעבר עזב את החברה וחזר לארה\"ב",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-25T16:09:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ }
+]
