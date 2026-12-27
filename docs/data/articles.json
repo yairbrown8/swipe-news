@@ -1,5 +1,122 @@
 [
  {
+  "id": "https://www.calcalistech.com/ctechnews/article/y1omexmcg",
+  "url": "https://www.calcalistech.com/ctechnews/article/y1omexmcg",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Oracle names Ilya Sutskever’s Safe Superintelligence among AI labs choosing its cloud",
+  "subtitle": "The company says a growing group of AI developers is using Oracle Cloud Infrastructure, alongside businesses deploying AI for drug development, financial services and energy exploration.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/29/BJ0M1nD2ll/BJ0M1nD2ll_0_52_2001_1126_0_large.jpg",
+  "published": "2026-12-27T13:22:25.925054+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Oracle מפרסמת כי Safe Superintelligence נמנית על מעבדות AI שבחרו בענן שלה, לצד חברות שמפעילות AI לפיתוח תרופות ולשירותים פיננסיים.",
+  "summary": "לפי מכתב שפורסם ב-24 בדצמבר מטעם ה-CFO של Oracle, החברה הוסיפה לקוחות תשתית AI רבים ברבעון השני, ובהם מעבדות AI, ביניהן Safe Superintelligence, River AI ו-Advanced Machine Intelligence Labs, מבלי לחשוף את היקף ההתקשרויות או את הפרויקטים. לפי המכתב, לקוחות חדשים משתמשים בתשתית הענן להרצת הסקת מסקנות (inference) עבור שירותים פיננסיים, פיתוח תרופות, תיעוד ביקורי מטופלים, אוטומציה של שירות לקוחות ועיבוד נתוני סייסמיקה לחיפושי אנרגיה. ההסקה, שבה מודלים מאומנים מייצרים תשובות ומבצעים משימות, הופכת למקור חשוב יותר של ביקוש למחשוב. Oracle סיפקה 77 פרויקטים בשבעה מדינות בחצי הראשון של שנת הכספים, ורשמה חוזי תשתית ענן חדשים בהיקף של 42 מיליארד דולר ברבעון, רובם עם תשלומים מקדמה מלקוחות. לפי הדיווח, הפרסום אינו מעיד על קשר בין פעילות סימני המסחר של SSI לבין ההתקשרות עם Oracle.",
+  "key_points": [
+   "Oracle מפרסמת כי Safe Superintelligence נמנית על לקוחותיה מבין מעבדות ה-AI",
+   "החברה רשמה חוזי תשתית ענן חדשים בהיקף של 42 מיליארד דולר ברבעון",
+   "ההסקה הופכת למקור ביקוש מרכזי, לצד האימון של מודלים גדולים",
+   "Oracle סיפקה 77 פרויקטים בשבעה מדינות בחצי הראשון של שנת הכספים"
+  ],
+  "names": [
+   {
+    "name": "Oracle",
+    "type": "company",
+    "who": "חברת תוכנה וענן אמריקאית, מפעילה את OCI"
+   },
+   {
+    "name": "Safe Superintelligence",
+    "type": "company",
+    "who": "מעבדת AI שנוסדה על ידי איליה סוצקבר, בחרה בענן של Oracle"
+   }
+  ],
+  "why_it_matters": "למשקיעים בתשתיות הענן: לקוחות ה-AI מגוונים יותר מאימון מודלים גדולים בלבד, וההסקה הופכת לשוק נפרד.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://www.calcalistech.com/ctechnews/article/aklqke8ih",
+  "url": "https://www.calcalistech.com/ctechnews/article/aklqke8ih",
+  "source": "CTech",
+  "source_id": "ctech",
+  "title": "Ilya Sutskever's Safe Superintelligence is in settlement talks over its SSI logo",
+  "subtitle": "An Alabama healthcare software company is challenging the AI startup's attempt to register its stylized SSI mark, arguing that the names could confuse customers. The two sides told the US trademark board this month that they are discussing a settlement.",
+  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/05/24/SJaLH9leMg/SJaLH9leMg_0_55_3000_1689_0_large.jpg",
+  "published": "2026-12-27T12:43:43.196877+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "Safe Superintelligence נמצאת במגעי פשרה בסכסוך על סימן הלוגו שלה, לאחר שחברת תוכנה רפואית מאלבמה טענה כי הסימן עלול לבלבל לקוחות.",
+  "summary": "הסכסוך נמצא בפני ועדת הערעורים על סימני מסחר בלשכת הפטנטים והסימנים האמריקאית (USPTO), והוגש במרץ על ידי The SSI Group, חברת טכנולוגיות בריאות שבסיסה במובייל, אלבמה. החברה טוענת כי רישום הסימן של Safe Superintelligence עלול ליצור בלבול עם סימני ה-SSI הוותיקים שלה, שמשמשים לחיוב רפואי, ניהול תביעות ותוכנה קשורה, ומשרתת את תעשיית הבריאות מאז לפחות 1993. Safe Superintelligence דחתה את הטענה במענה מ-6 במאי, וטענה כי השירותים שונים באופן מהותי, וכי טענת ראשי התיבות של התובעת נחלשה בשל מספר החברות האחרות שמשתמשות בהם. ב-7 בדצמבר ביקשו שתי החברות הארכה של 60 יום, וציינו כי הן מנהלות דיוני פשרה. ההחלטה לגופו של עניין טרם התקבלה, והמחלוקת מוגבלת לסימן המעוצב SSI.",
+  "key_points": [
+   "The SSI Group טוענת לבלבול עם סימני SSI הוותיקים שלה בתחום הבריאות",
+   "Safe Superintelligence דחתה את הטענה וטענה כי השירותים שונים באופן מהותי",
+   "הצדדים ביקשו הארכה של 60 יום לדיוני פשרה",
+   "טרם התקבלה החלטה לגופו של עניין"
+  ],
+  "names": [
+   {
+    "name": "Safe Superintelligence",
+    "type": "company",
+    "who": "חברת AI שמפתחת בינה-על בטוחה, מבקשת לרשום את הסימן SSI"
+   },
+   {
+    "name": "The SSI Group",
+    "type": "company",
+    "who": "חברת טכנולוגיות בריאות ממובייל, אלבמה, מתנגדת לרישום"
+   },
+   {
+    "name": "USPTO",
+    "type": "org",
+    "who": "לשכת הפטנטים והסימנים האמריקאית, ועדת הערעורים שבה מתנהל הסכסוך"
+   }
+  ],
+  "why_it_matters": "למשקיעים ולחברות טכנולוגיה: סכסוכי סימני מסחר עם חברות ותיקות עלולים להשפיע על שם המוצר והשיווק בשוק העסקי.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
+  "id": "https://en.globes.co.il/en/article-1001569084",
+  "url": "https://en.globes.co.il/en/article-1001569084",
+  "source": "Globes English",
+  "source_id": "globes_en",
+  "title": "Israel’s defense firms cannot fill thousands of jobs",
+  "subtitle": "While the tech sector is implementing repeated rounds of layoffs, defense companies are struggling to hire the personnel to keep up with rapidly growing orders.",
+  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1745919653/direct/PULS_qk7ys7.jpg",
+  "published": "2026-12-27T12:32:09+00:00",
+  "paywalled": false,
+  "headline_only": false,
+  "essence": "חברות הביטחון בישראל מתקשות לאייש אלפי משרות בזמן שחברות ההייטק מבצעות סבבי פיטורים, ו-Elbit מתכננת לגייס 2,000 עובדים נוספים בשנה הבאה.",
+  "summary": "חברות הביטחון גדלות במהירות ומחפשות עובדים בהיקף גדול, בעוד חברות ההייטק מבצעות סבבי פיטורים חוזרים. הביקוש חל על שלוש הענקיות Elbit Systems, Israel Aerospace Industries (IAI) ו-Rafael Advanced Defense Systems, וכן על חברות צעירות כמו Esh-Tech, ועל חברות ותיקות כמו Asio, שהוקמה לפני 23 שנה והגדילה את מצבת העובדים בכ-60% ב-2026. לאחר עסקה בהיקף של כ-5 מיליארד דולר עם הצבא הגרמני, שהיא לפי הדיווח העסקה הגדולה בהיסטוריה של ישראל, גייסה Elbit 2,000 עובדים נוספים ב-2026, והמצבת הגיעה לכ-24,000 עובדים. החברה מתכננת לגייס 2,000 נוספים בשנה הבאה. לפי Elbit, קשה לאתר כיום עובדי ייצור כמו מפעילי מחרטה ו-CNC. לפי IAI, הצמיחה נובעת מגידול העסקים ומהצורך להגדיל מסירות באיכות גבוהה, והגיוס של עובדי ייצור הוא קושי עולמי, ולא ייחודי לישראל. לפי Rafael, קיים אתגר דומה בגיוס עובדים ידניים.",
+  "key_points": [
+   "Elbit מתכננת לגייס 2,000 עובדים נוספים בשנה הבאה, ומצבתה הגיעה לכ-24,000",
+   "עסקה בהיקף של כ-5 מיליארד דולר עם הצבא הגרמני",
+   "חברות ביטחון מתקשות לגייס עובדי ייצור, כמו מפעילי מחרטה ו-CNC",
+   "Asio הגדילה את מצבת העובדים בכ-60% ב-2026"
+  ],
+  "names": [
+   {
+    "name": "Elbit Systems",
+    "type": "company",
+    "who": "חברת ביטחון ישראלית גדולה"
+   },
+   {
+    "name": "Israel Aerospace Industries",
+    "type": "company",
+    "who": "חברת תעופה וביטחון ישראלית"
+   },
+   {
+    "name": "Rafael",
+    "type": "company",
+    "who": "חברת ביטחון ישראלית"
+   },
+   {
+    "name": "Asio",
+    "type": "company",
+    "who": "חברה ותיקה שהגדילה את מצבת העובדים ב-2026"
+   }
+  ],
+  "why_it_matters": "למחפשי עבודה בהייטק ולמשקיעים בביטחון: הביקוש לעובדים בתעשיית הביטחון גבוה במקביל לפיטורים בהייטק, והמהנדסים הם מוקד התחרות.",
+  "topic": "הייטק וסטארטאפים"
+ },
+ {
   "id": "https://www.calcalistech.com/ctechnews/article/uqe5az7w6",
   "url": "https://www.calcalistech.com/ctechnews/article/uqe5az7w6",
   "source": "CTech",
@@ -6618,167 +6735,6 @@
    }
   ],
   "why_it_matters": "למשקיעים ולשוק ההייטק: תביעה ייצוגית נגד חברה ציבורית בתחום ה-AI עשויה להשפיע על אמון המשקיעים בדיווחים של חברות טכנולוגיה.",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.globes.co.il/news/article.aspx?did=1001568183",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568183",
-  "source": "גלובס",
-  "source_id": "globes",
-  "title": "לאחר העסקה ההיסטורית עם גרמניה: תותחי אלביט בדרך לגבול רוסיה",
-  "subtitle": "פינלנד אישרה רכישת תותחי אטמוס של אלביט מערכות, בעסקה שהיקפה לא נחשף • המערכת הישראלית הייתה היחידה שעמדה בכל הדרישות המבצעיות של הצבא הפיני • העסקה מצטרפת לשורת רכישות ביטחוניות באירופה, על רקע המלחמה באוקראינה והחשש הגובר מרוסיה",
-  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1613344369/old/1401145.jpg",
-  "published": "2026-12-20T13:27:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "פינלנד אישרה רכישה של תותחי ATMOS של אלביט מערכות, שיחליפו את תותחי הצי המקומי המיושנים, בעסקה שהיקפה לא פורסם.",
-  "summary": "לפי הדיווח, ATMOS הייתה המערכת היחידה שעמדה בכל הדרישות המבצעיות בתנאי המכרז של צבא פינלנד, ונחשבה לפתרון הכי כלכלי. המערכת יכולה לירות את כל הפגזים בעלי אישור נאט\"ו בקוטר 155 מ\"מ, בטווח של יותר מ-40 ק\"מ עם קליעים סטנדרטיים. העסקה נסגרה כארבעה חודשים לאחר שנחשף כי פינלנד וישראל חתמו בחשאי על מזכר הבנות לשיתוף פעולה ביטחוני, שיעמוד בתוקף עד 2034. העסקה הגדולה ביותר בין המדינות נחתמה בנובמבר 2023, כשפינלנד רכשה את מערכת קלע דוד של רפאל בכ-317 מיליון אירו.",
-  "key_points": [
-   "ATMOS הייתה המערכת היחידה שעמדה בכל הדרישות המבצעיות במכרז",
-   "המערכת יורה פגזי 155 מ\"מ לטווח של יותר מ-40 ק\"מ",
-   "מזכר ההבנות הביטחוני בין פינלנד לישראל בתוקף עד 2034",
-   "פינלנד רכשה את קלע דוד של רפאל ב-2023 בכ-317 מיליון אירו"
-  ],
-  "names": [
-   {
-    "name": "אלביט מערכות",
-    "type": "company",
-    "who": "חברת ביטחון ישראלית, יצרנית ATMOS"
-   },
-   {
-    "name": "רפאל",
-    "type": "company",
-    "who": "חברת ביטחון ישראלית, יצרנית קלע דוד"
-   },
-   {
-    "name": "ממשלת פינלנד",
-    "type": "org",
-    "who": "הגוף שאישר את רכישת תותחי ATMOS"
-   }
-  ],
-  "why_it_matters": "לענף הביטחוני: העסקה מצטרפת לשורת רכישות ביטחוניות באירופה, על רקע המלחמה באוקראינה.",
-  "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://www.globes.co.il/news/article.aspx?did=1001568167",
-  "url": "https://www.globes.co.il/news/article.aspx?did=1001568167",
-  "source": "גלובס",
-  "source_id": "globes",
-  "title": "ב־20 מיליון שקל: טרמינל איקס רוכשת שליטה במותג תוספי תזונה",
-  "subtitle": "טרמינל איקס רוכשת 51% ממניות גום (GOOM), המתמחה בתוספי תזונה בצורת סוכריות גומי, לפי שווי של כ־30 מיליון שקל • זו העסקה הגדולה ביותר של החברה במסגרת אסטרטגיית רכישת המותגים העצמאיים, שכבר אחראים לכ־30% מהכנסותיה • הרכישה מגיעה על רקע תוכניות החברה להרחיב את פעילותה בתחום ולהתחרות בשחקניות בינלאומיות",
-  "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797772327/%D7%A0%D7%99%D7%A8_%D7%94%D7%95%D7%A8%D7%95%D7%91%D7%99%D7%A5_%D7%9E%D7%A0%D7%9B%D7%9C_%D7%98%D7%A8%D7%9E%D7%99%D7%A0%D7%9C_%D7%90%D7%99%D7%A7%D7%A1_%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%93%D7%99%D7%9E%D7%94_%D7%98%D7%9C%D7%99%D7%90%D7%A0%D7%A1%D7%A7%D7%99_2_uuube7.jpg",
-  "published": "2026-12-20T12:48:00+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "טרמינל איקס, מקבוצת פוקס, רוכשת 51% ממניות GOOM, מותג תוספי תזונה בצורת סוכריות גומי, בעסקה של כ-19.8 מיליון שקל לפי שווי של כ-30 מיליון שקל.",
-  "summary": "זו העסקה הגדולה ביותר של טרמינל איקס במסגרת אסטרטגיית רכישת מותגים עצמאיים, שאחראים לכ-30% מהכנסותיה. מאז 2022 רכשה החברה שליטה בשישה מותגים ישראליים, בהשקעה מצטברת של כ-39 מיליון שקל. ברבעון השלישי של 2026 צמחו הכנסות הקבוצה ב-14.3% לכ-153 מיליון שקל, והרווח הנקי עלה בכ-41% ל-9.1 מיליון שקל. לדברי מנכ\"ל טרמינל איקס, ניר הורוביץ, החברה צפויה לבצע רכישות נוספות עד סוף השנה. בספטמבר בוטלה עסקה לרכישת שליטה ברשת סוהו, כשלושה שבועות לאחר חתימת מזכר ההבנות, בעקבות פערים במשא ומתן.",
-  "key_points": [
-   "הרכישה מסתכמת ב-19.8 מיליון שקל עבור 51%, לפי שווי של כ-30 מיליון שקל",
-   "מגזר המותגים העצמאיים מהווה כ-30% מהכנסות הקבוצה",
-   "הכנסות הקבוצה ברבעון השלישי של 2026 עלו ב-14.3% לכ-153 מיליון שקל",
-   "החברה צפויה לבצע רכישות נוספות עד סוף 2026"
-  ],
-  "names": [
-   {
-    "name": "טרמינל איקס",
-    "type": "company",
-    "who": "חברה מקבוצת פוקס, שרוכשת מותגים עצמאיים"
-   },
-   {
-    "name": "GOOM",
-    "type": "company",
-    "who": "מותג ישראלי של תוספי תזונה בצורת סוכריות גומי"
-   },
-   {
-    "name": "ניר הורוביץ",
-    "type": "person",
-    "who": "מנכ\"ל טרמינל איקס"
-   }
-  ],
-  "why_it_matters": "למשקיעים ולשוק הצריכה: החברה מגדילה את מגזר המותגים העצמאיים שלה, שכבר תורם חלק גדול מהרווח התפעולי.",
-  "topic": "עסקים ותאגידים"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/s1n11fbr117e",
-  "url": "https://www.calcalistech.com/ctechnews/article/s1n11fbr117e",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "Google Cloud looks to turn 10 Israeli cyber startups into enterprise partners through new program",
-  "subtitle": "Google is offering the companies joint sales, technical and marketing support, including access to its enterprise customers and Cloud Marketplace. The first Cyber Motion cohort includes startups developing security tools for AI agents, cloud infrastructure and autonomous defense, as the company prepares to recruit a second group.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/23/SJ309IwpWl/SJ309IwpWl_0_57_961_541_0_large.jpg",
-  "published": "2026-12-20T12:29:29.489850+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "Google Cloud משיקה את Cyber Motion, תוכנית שמחברת 10 סטארטאפים ישראליים לשותפות מכירה, פיתוח ושיווק, בעיקר בתחום אבטחת סוכני AI.",
-  "summary": "לפי הדיווח, לחברות שבתוכנית מוצעים תמיכה משותפת במכירות ובשיווק, גישה ללקוחות ארגוניים ול-Cloud Marketplace, תמיכה טכנית בבניית המוצרים על הענן, ופגישה עם מומחי AI של Google. המחזור הראשון כולל את AIR Security, Act Security, Onyx Security, Zafran Security, Tenzai, Gambit Security, Frame Security, Pi Security, Legion Security ו-Above Security. AIR Security מגינה על שרשרת האספקה של סוכני AI, ו-Onyx Security מזהה ושולטת בסוכנים שפועלים בארגונים. Google כבר מכינה מחזור שני, ומזמינה סטארטאפים ישראליים בשלב מוקדם להגיש מועמדות. לפי בועז מעוז, מנהל Google Cloud בישראל, אבטחת סייבר הופכת לחלק מרכזי יותר של החדשנות הארגונית.",
-  "key_points": [
-   "התוכנית כוללת שותפות במכירות, בפיתוח המוצר ובשיווק",
-   "המחזור הראשון כולל 10 סטארטאפים ישראליים בתחום האבטחה",
-   "חלק מהחברות מפתחות כלים לאבטחת סוכני AI",
-   "Google מכינה מחזור שני לסטארטאפים בשלב מוקדם"
-  ],
-  "names": [
-   {
-    "name": "Google Cloud",
-    "type": "company",
-    "who": "שירותי הענן של Google"
-   },
-   {
-    "name": "AIR Security",
-    "type": "company",
-    "who": "סטארטאפ ישראלי שמגן על שרשרת האספקה של סוכני AI"
-   },
-   {
-    "name": "Onyx Security",
-    "type": "company",
-    "who": "סטארטאפ ישראלי שמזהה ושולט בסוכני AI בארגונים"
-   },
-   {
-    "name": "בועז מעוז",
-    "type": "person",
-    "who": "מנהל Google Cloud בישראל"
-   }
-  ],
-  "why_it_matters": "להייטק ולסטארטאפים: התוכנית פותחת לסטארטאפים הישראליים דרך מכירה ישירה ללקוחות ארגוניים גדולים.",
-  "topic": "הייטק וסטארטאפים"
- },
- {
-  "id": "https://www.calcalistech.com/ctechnews/article/6d92o6fod",
-  "url": "https://www.calcalistech.com/ctechnews/article/6d92o6fod",
-  "source": "CTech",
-  "source_id": "ctech",
-  "title": "Cato Networks targets up to $9 billion valuation in 2027 IPO",
-  "subtitle": "Business Insider reports that the Israeli cybersecurity company could file for a U.S. listing as early as the first quarter of 2027. The target would be up to 88% above its last private valuation, while Cato says it has nothing to share at this time.",
-  "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/07/06/B12iGPNK3/B12iGPNK3_0_13_2000_1126_0_large.jpg",
-  "published": "2026-12-20T12:16:16.598593+00:00",
-  "paywalled": false,
-  "headline_only": false,
-  "essence": "Cato Networks מכוונת להנפקה בארה\"ב ב-2027 בשווי של עד 9 מיליארד דולר, כ-88% מעל שווייה הפרטי האחרון.",
-  "summary": "לפי Business Insider, שמצטט שני אנשים המקורבים לחברה, Cato עשויה להגיש בקשה לרישום בארה\"ב כבר ברבעון הראשון של 2027, עם יעד שווי של 8 עד 9 מיליארד דולר. לפי הדיווח, לוחות הזמנים והשווי עשויים להשתנות. מטעם החברה נמסר כי אין לה מה לשתף בשלב זה. בסבב הגיוס מיוני 2025 הוערכה החברה ביותר מ-4.8 מיליארד דולר, ומאז הגיעה ההכנסה השנתית החוזרת (ARR) ל-415 מיליון דולר ביולי 2026, בצמיחה של 42%. לפי החישוב, שווי של 8 עד 9 מיליארד דולר מייצג כ-19 עד 22 מכפילים להכנסה השנתית. החברה פועלת בתחום ה-SASE, המשלב רשתות ארגוניות ואבטחת סייבר בפלטפורמת ענן.",
-  "key_points": [
-   "יעד שווי ההנפקה הוא עד 9 מיליארד דולר, לעומת למעלה מ-4.8 מיליארד בסבב הקודם",
-   "ARR של 415 מיליון דולר ביולי 2026, בצמיחה של 42%",
-   "הנפקה אפשרית ברבעון הראשון או השני של 2027",
-   "החברה מציעה פתרון משולב לרשתות ולאבטחה בענן"
-  ],
-  "names": [
-   {
-    "name": "Cato Networks",
-    "type": "company",
-    "who": "חברת סייבר ישראלית, פועלת בתחום ה-SASE"
-   },
-   {
-    "name": "Business Insider",
-    "type": "org",
-    "who": "אתר חדשות כלכלי אמריקאי, שפרסם את הדיווח"
-   },
-   {
-    "name": "שלמה קרמר",
-    "type": "person",
-    "who": "שותף מייסד ומנכ\"ל Cato Networks"
-   }
-  ],
-  "why_it_matters": "להייטק ולמשקיעים: הנפקה של חברת סייבר ישראלית בשווי כזה תהיה מבחן לשוק ההון האמריקאי לחברות ישראליות.",
   "topic": "הייטק וסטארטאפים"
  }
 ]
