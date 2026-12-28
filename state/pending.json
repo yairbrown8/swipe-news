@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KU3gxYlZWbzhoeVlnREZycUZBTmZqS2YxNFhkQlBHRWd6N1U5NWx2bTNzWU1oYnAtQTlQbEJPcEctTnlhWTlqbXRQYVNoRTFhUnB3SEpPcnJPMGVOQmtISldOUWVNV0h3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KU3gxYlZWbzhoeVlnREZycUZBTmZqS2YxNFhkQlBHRWd6N1U5NWx2bTNzWU1oYnAtQTlQbEJPcEctTnlhWTlqbXRQYVNoRTFhUnB3SEpPcnJPMGVOQmtISldOUWVNV0h3?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "בלי אוצרות נפט: מה מחפש טראמפ בקובה?",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-28T20:24:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbGNIUTdvV1Q2V2g0SHBwcUo4UURPMzZvNTFTTjk5MmQ1QmJyYklPZmFzWUEyZW53TkZURXhodVBKM25oT3dLRzFDSHBGTG13eDlScHJCS2tQem8ycTNKcmQtQmdSVjNVQ3djdWRmaXVWeU83djByZGNva1M1YjYzY25rcGJFSUlkaVpGRkxR?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbGNIUTdvV1Q2V2g0SHBwcUo4UURPMzZvNTFTTjk5MmQ1QmJyYklPZmFzWUEyZW53TkZURXhodVBKM25oT3dLRzFDSHBGTG13eDlScHJCS2tQem8ycTNKcmQtQmdSVjNVQ3djdWRmaXVWeU83djByZGNva1M1YjYzY25rcGJFSUlkaVpGRkxR?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "חטיבת רא\"ם",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-28T20:01:02+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3NGUlVZUG1Xb3JEa2ZGVHpjV2p0bzE0aU5lQ0NoT3VRTDdZTkNsUUVXWnA1cUQ1T2IxLW9LMmdmeHJjaXA0MXRlS19YWkc0U3h0TXIwZ01MTGZDZ2hNWEdaeVAycW43N3pTRUFMYzgwSTZ6dDVmSDZmbk56Sm9MQ1dweXFzMzVNNGc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3NGUlVZUG1Xb3JEa2ZGVHpjV2p0bzE0aU5lQ0NoT3VRTDdZTkNsUUVXWnA1cUQ1T2IxLW9LMmdmeHJjaXA0MXRlS19YWkc0U3h0TXIwZ01MTGZDZ2hNWEdaeVAycW43N3pTRUFMYzgwSTZ6dDVmSDZmbk56Sm9MQ1dweXFzMzVNNGc?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "איתי קרוק",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-28T19:47:03+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZk5MUV9kTXlOTGVSV0Z2WXVLQWx4QXRCZFlaYjdUcXpyTmtIS3ZUYjc0U0otTzBXbWdvaEN4TU03M2pnTFhNZ0Y1TUFLR1YyRW1pVkFCNWt1UU50YUlYalY3TkY5ZGt5MEJrQw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZk5MUV9kTXlOTGVSV0Z2WXVLQWx4QXRCZFlaYjdUcXpyTmtIS3ZUYjc0U0otTzBXbWdvaEN4TU03M2pnTFhNZ0Y1TUFLR1YyRW1pVkFCNWt1UU50YUlYalY3TkY5ZGt5MEJrQw?oc=5",
+  "source": "כלכליסט",
+  "source_id": "calcalist",
+  "title": "דליפת מידע? עשרות חשבונות חדשים בפולימרקט הימרו על התקיפה בקובה",
+  "subtitle": "",
+  "image": null,
+  "published": "2026-12-28T19:37:00+00:00",
+  "paywalled": false,
+  "headline_only": true,
+  "text": ""
+ }
+]
